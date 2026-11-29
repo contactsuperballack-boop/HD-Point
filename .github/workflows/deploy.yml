@@ -27,6 +27,7 @@ jobs:
       - name: Build
         run: npm run build
         env:
+          SITE_BASE: /HD-Point   # GitHub Pages serves this repo from /HD-Point/; remove if you add a custom domain
           PUBLIC_SUBMIT_URL: ${{ vars.PUBLIC_SUBMIT_URL }}
           PUBLIC_TURNSTILE_SITEKEY: ${{ vars.PUBLIC_TURNSTILE_SITEKEY }}
           PUBLIC_NEWSLETTER_URL: ${{ vars.PUBLIC_NEWSLETTER_URL }}

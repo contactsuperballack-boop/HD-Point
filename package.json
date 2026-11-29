@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "node engine/logos.js && astro build",
     "preview": "astro preview",
     "blog": "node engine/run.js",
     "blog:mock": "node engine/run.js --mock",
@@ -12,7 +12,8 @@
     "watch": "python3 engine/watch.py",
     "samples": "node engine/samples.js",
     "logo": "python3 brand/build_logo.py",
-    "approve": "node engine/approve.js"
+    "approve": "node engine/approve.js",
+    "logos": "node engine/logos.js"
   },
   "dependencies": {
     "astro": "^5.0.0",

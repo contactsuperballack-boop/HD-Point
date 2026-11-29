@@ -1,0 +1,10 @@
+---
+// The company's own logo on a light tile (logos are drawn for light backgrounds), or its initials if none was found.
+const { company, size = 'md', label = false } = Astro.props;
+---
+<span class:list={['colo', `colo--${size}`]} title={company.name}>
+  {company.logo
+    ? <img src={company.logo} alt={label ? '' : `${company.name} logo`} loading="lazy" decoding="async" />
+    : <b aria-hidden={label ? 'true' : undefined}>{company.initials}</b>}
+  {label && <span class="colo__name">{company.name}</span>}
+</span>

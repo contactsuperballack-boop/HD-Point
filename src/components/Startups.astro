@@ -1,0 +1,39 @@
+---
+// "Startups we follow": a slow logo ticker, then one card per company with its latest story.
+import CompanyLogo from './CompanyLogo.astro';
+import { companies, companyForPost } from '../data/companies';
+import { visiblePosts } from '../data/posts';
+
+const { heading = 'Startups we follow', intro = true } = Astro.props;
+const posts = await visiblePosts();
+const latest = (id) => posts.find((p) => companyForPost(p.id)?.id === id);
+const items = companies.map((c) => ({ c, post: latest(c.id) }));
+---
+{items.length > 0 && (
+  <section class="startups" aria-labelledby="startups-h">
+    <div class="sec-head" data-reveal>
+      <h2 id="startups-h" class="sec-title">{heading}</h2>
+      {intro && <p class="sec-sub">Companies we check in on. When one of them publishes something new, we read it and write it up with sources.</p>}
+    </div>
+    <div class="marquee" data-speed="40" aria-hidden="true">
+      <div class="marquee__track"><div class="marquee__group">
+        {items.map(({ c }) => <CompanyLogo company={c} label />)}
+      </div></div>
+    </div>
+    <ul class="cogrid" data-stagger="90">
+      {items.map(({ c, post }) => (
+        <li class="cocard" data-reveal>
+          <div class="cocard__top">
+            <CompanyLogo company={c} size="lg" />
+            <a class="cocard__visit" href={c.url} rel="noopener" target="_blank" aria-label={`Visit ${c.name} (opens in a new tab)`}>{c.host} <span aria-hidden="true">↗</span></a>
+          </div>
+          <h3 class="cocard__name">{c.product && c.maker ? <>{c.product}<span class="cocard__maker"> by {c.maker}</span></> : c.name}</h3>
+          <p class="cocard__blurb">{c.blurb ?? post?.data.summary ?? ''}</p>
+          {post
+            ? <a class="cocard__story" href={`/posts/${post.id}/`}><span>Latest story</span>{post.data.title}</a>
+            : <p class="cocard__story cocard__story--none"><span>Latest story</span>Coming soon</p>}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
