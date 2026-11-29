@@ -6,6 +6,7 @@ on:
 permissions:
   contents: write
   issues: write
+  id-token: write   # lets the run sign in to AWS (Bedrock) without stored keys
 concurrency:
   group: blog-run
   cancel-in-progress: false
@@ -28,9 +29,19 @@ jobs:
       - name: Read watched company pages
         continue-on-error: true   # a site being down must not stop the run
         run: python engine/watch.py
+      # Bedrock switch: set the repo variable LLM_PROVIDER to "bedrock" (Settings > Secrets and variables > Actions > Variables)
+      # and add the secret AWS_ROLE_ARN. Leave LLM_PROVIDER unset to keep using ANTHROPIC_API_KEY.
+      - name: Sign in to AWS
+        if: vars.LLM_PROVIDER == 'bedrock'
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION || 'eu-north-1' }}
       - name: Run pipeline
         run: node engine/run.js
         env:
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'anthropic' }}
+          BEDROCK_PROFILE: ${{ vars.BEDROCK_PROFILE || 'eu' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Export infographic PNGs and report PDFs
         continue-on-error: true   # a failed export must not block publishing the post
@@ -72,4 +83,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue create --title "Blog run failed ($(date -u +%F))" --body "See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Common causes: missing or invalid ANTHROPIC_API_KEY, API quota, or every candidate story failing."
+          gh issue create --title "Blog run failed ($(date -u +%F))" --body "See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Common causes: missing or invalid ANTHROPIC_API_KEY (or, on Bedrock, a wrong AWS_ROLE_ARN, no model access, or the model not offered in AWS_REGION), API quota, or every candidate story failing."

@@ -94,6 +94,13 @@ Posts from other outlets are rewritten from facts and link back to the original.
 `siteUrl` (for example https://your-domain.com, no trailing slash) is needed for RSS, sitemap, canonical links, social previews, the digest and social posting. `contactEmail` and `social.profiles` appear in the footer.
 GitHub > Settings > Variables (public, used at build): PUBLIC_SUBMIT_URL, PUBLIC_TURNSTILE_SITEKEY, PUBLIC_NEWSLETTER_URL, PUBLIC_NEWSLETTER_FIELD (default `email`), PUBLIC_ANALYTICS_SRC, PUBLIC_ANALYTICS_ID.
 GitHub > Settings > Secrets: ANTHROPIC_API_KEY, SOCIAL_WEBHOOK_URL (optional).
+
+**Run Claude on Amazon Bedrock instead (bills your AWS account/credits).** In AWS, create an IAM role that GitHub can assume through OIDC (provider `token.actions.githubusercontent.com`, audience `sts.amazonaws.com`, trust scoped to `repo:contactsuperballack-boop/HD-Point:*`) with `bedrock:InvokeModel` on Anthropic models and inference profiles. Then in GitHub > Settings > Secrets and variables > Actions:
+- Secret `AWS_ROLE_ARN`: the role's ARN.
+- Variable `LLM_PROVIDER` = `bedrock` (delete it to go back to ANTHROPIC_API_KEY).
+- Optional variables: `AWS_REGION` (default `eu-north-1`), `BEDROCK_PROFILE` (default `eu`; `global` or `us` also work).
+
+The model comes from `config.json` (`claude-haiku-5-5` becomes `eu.anthropic.claude-haiku-5-5`). Locally: `LLM_PROVIDER=bedrock AWS_REGION=eu-north-1 npm run blog` with AWS credentials in your environment.
 Anything left empty simply switches that feature off. Nothing shows as a dead box.
 
 ## Weekly digest
