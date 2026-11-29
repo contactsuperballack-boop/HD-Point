@@ -1,6 +1,8 @@
 // Zero-dependency Claude call.
-// Two providers, picked by LLM_PROVIDER:
+// Three providers, picked by LLM_PROVIDER:
 //   anthropic (default) - api.anthropic.com, needs ANTHROPIC_API_KEY
+//   gemini              - Google Gemini API (has a free tier), needs GEMINI_API_KEY.
+//                         Model from GEMINI_MODEL (default gemini-3.5-flash-lite); config.json's model is ignored.
 //   bedrock             - Amazon Bedrock, billed to AWS. Needs AWS credentials in the
 //                         environment (AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, optional
 //                         AWS_SESSION_TOKEN), as set by aws-actions/configure-aws-credentials,
@@ -11,6 +13,7 @@ export const provider = () => (process.env.LLM_PROVIDER || 'anthropic').toLowerC
 
 // Returns a reason string if the chosen provider is missing what it needs, else null.
 export function missingCredentials() {
+  if (provider() === 'gemini') return process.env.GEMINI_API_KEY ? null : 'LLM_PROVIDER=gemini but GEMINI_API_KEY is not set';
   if (provider() === 'bedrock') {
     if (!process.env.AWS_ACCESS_KEY_ID || !process.env.AWS_SECRET_ACCESS_KEY) return 'LLM_PROVIDER=bedrock but AWS credentials are not set';
     if (!awsRegion()) return 'LLM_PROVIDER=bedrock but AWS_REGION is not set';
@@ -20,7 +23,36 @@ export function missingCredentials() {
 }
 
 export async function ask(model, system, user) {
-  return provider() === 'bedrock' ? askBedrock(model, system, user) : askAnthropic(model, system, user);
+  const p = provider();
+  const call = p === 'bedrock' ? askBedrock : p === 'gemini' ? askGemini : askAnthropic;
+  // One retry after a pause if the provider says we are going too fast or it is busy (free tiers do this).
+  try { return await call(model, system, user); }
+  catch (e) {
+    if (!/LLM error[^0-9]*(429|503)/.test(e.message)) throw e;
+    await new Promise(r => setTimeout(r, 30000));
+    return call(model, system, user);
+  }
+}
+
+// ---- Google Gemini ----
+
+async function askGemini(_model, system, user) {
+  const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: system }] },
+      contents: [{ role: 'user', parts: [{ text: user }] }],
+      generationConfig: { maxOutputTokens: 8192 } // thinking tokens count against this too
+    })
+  });
+  if (!res.ok) throw new Error('LLM error (gemini ' + model + ') ' + res.status + ' ' + (await res.text()));
+  const data = await res.json();
+  const parts = data.candidates?.[0]?.content?.parts || [];
+  const text = parts.filter(p => p.text && !p.thought).map(p => p.text).join('\n');
+  if (!text) throw new Error('LLM error (gemini ' + model + ') empty reply: ' + JSON.stringify(data).slice(0, 500));
+  return text;
 }
 
 async function askAnthropic(model, system, user) {
