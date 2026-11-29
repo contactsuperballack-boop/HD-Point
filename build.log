@@ -1,0 +1,72 @@
+
+> ai-blog-engine@0.2.0 build
+> node engine/logos.js && astro build
+
+logo ignite: https://ignite-live-beta.vercel.app/assets/logo.webp
+logo veltrum: https://veltrumtech.com/favicon.ico?favicon.3df1de91.ico
+logo bassitech: https://bassi-tech.vercel.app/favicon.svg
+logo smartel: https://www.smartelco.org/Logo.svg
+logo chassis: https://chassis.thedatavessel.com/apple-touch-icon.png
+logo zyvoltis: https://zyvoltis.com/apple-touch-icon.png
+[2m22:14:15[22m [34m[content][39m Syncing content
+[2m22:14:15[22m [34m[content][39m Synced content
+[2m22:14:15[22m [34m[types][39m Generated [2m805ms[22m
+[2m22:14:15[22m [34m[build][39m output: [34m"static"[39m
+[2m22:14:15[22m [34m[build][39m mode: [34m"static"[39m
+[2m22:14:15[22m [34m[build][39m directory: [34m/home/runner/work/HD-Point/HD-Point/dist/[39m
+[2m22:14:15[22m [34m[build][39m Collecting build info...
+[2m22:14:15[22m [34m[build][39m [32m✓ Completed in 818ms.[39m
+[2m22:14:15[22m [34m[build][39m Building static entrypoints...
+[2m22:14:16[22m [34m[vite][39m [32m✓ built in 1.20s[39m
+[2m22:14:16[22m [34m[build][39m [32m✓ Completed in 1.23s.[39m
+
+[42m[30m generating static routes [39m[49m
+[2m22:14:16[22m [32m▶[39m src/pages/about.astro
+[2m22:14:16[22m   [34m└─[39m [2m/about/index.html[22m [2m(+7ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/corrections.astro
+[2m22:14:16[22m   [34m└─[39m [2m/corrections/index.html[22m [2m(+7ms)[22m 
+[2m22:14:16[22m [35mλ[39m src/pages/data/claims.json.ts
+[2m22:14:16[22m   [34m└─[39m [2m/data/claims.json[22m [2m(+2ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/data/index.astro
+[2m22:14:16[22m   [34m└─[39m [2m/data/index.html[22m [2m(+6ms)[22m 
+[2m22:14:16[22m [35mλ[39m src/pages/data/posts.json.ts
+[2m22:14:16[22m   [34m└─[39m [2m/data/posts.json[22m [2m(+2ms)[22m 
+[2m22:14:16[22m [35mλ[39m src/pages/digest.xml.ts
+[2m22:14:16[22m   [34m└─[39m [2m/digest.xml[22m [2m(+1ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/digest/[id].astro
+[2m22:14:16[22m [32m▶[39m src/pages/digest/index.astro
+[2m22:14:16[22m   [34m└─[39m [2m/digest/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/events.astro
+[2m22:14:16[22m   [34m└─[39m [2m/events/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/how-we-verify.astro
+[2m22:14:16[22m   [34m└─[39m [2m/how-we-verify/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/index.astro
+[2m22:14:16[22m   [34m└─[39m [2m/index.html[22m [2m(+7ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/posts/[id].astro
+[2m22:14:16[22m   [34m├─[39m [2m/posts/smartel-agritech-provides-iot-driven-hydroponic-systems/index.html[22m [2m(+3ms)[22m 
+[2m22:14:16[22m   [34m├─[39m [2m/posts/africa-s-ai-native-startups-where-the-funding-sits-and-what-is-being-b/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m   [34m├─[39m [2m/posts/ignite-sets-out-six-on-demand-ai-services-delivered-remotely-from-afri/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m   [34m├─[39m [2m/posts/abuja-s-veltrum-technologies-lists-three-products-from-an-ai-workspace/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m   [34m├─[39m [2m/posts/bassitech-an-abuja-consultancy-points-to-a-12-week-ai-skills-programme/index.html[22m [2m(+4ms)[22m 
+[2m22:14:16[22m   [34m├─[39m [2m/posts/smartel-agritech-says-its-soil-free-farming-systems-use-up-to-90-less-/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m   [34m└─[39m [2m/posts/abuja-city-walk-sets-out-a-five-pillar-plan-for-a-mixed-use-urban-dist/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/privacy.astro
+[2m22:14:16[22m   [34m└─[39m [2m/privacy/index.html[22m [2m(+1ms)[22m 
+[2m22:14:16[22m [35mλ[39m src/pages/robots.txt.ts
+[2m22:14:16[22m   [34m└─[39m [2m/robots.txt[22m [2m(+1ms)[22m 
+[2m22:14:16[22m [35mλ[39m src/pages/rss.xml.ts
+[2m22:14:16[22m   [34m└─[39m [2m/rss.xml[22m [2m(+1ms)[22m 
+[2m22:14:16[22m [35mλ[39m src/pages/sitemap.xml.ts
+[2m22:14:16[22m   [34m└─[39m [2m/sitemap.xml[22m [2m(+1ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/submit.astro
+[2m22:14:16[22m   [34m└─[39m [2m/submit/index.html[22m [2m(+1ms)[22m 
+[2m22:14:16[22m [32m▶[39m src/pages/topics/[slug].astro
+[2m22:14:16[22m   [34m├─[39m [2m/topics/ai/index.html[22m [2m(+3ms)[22m 
+[2m22:14:16[22m   [34m├─[39m [2m/topics/innovation/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m   [34m├─[39m [2m/topics/climate/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m   [34m├─[39m [2m/topics/lifestyle/index.html[22m [2m(+2ms)[22m 
+[2m22:14:16[22m   [34m└─[39m [2m/topics/startups/index.html[22m [2m(+4ms)[22m 
+[2m22:14:17[22m [32m✓ Completed in 96ms.
+[39m
+[2m22:14:17[22m [34m[build][39m 21 page(s) built in [1m2.16s[22m
+[2m22:14:17[22m [34m[build][39m [1mComplete![22m
