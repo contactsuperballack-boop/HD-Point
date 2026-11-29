@@ -60,7 +60,10 @@ jobs:
         run: |
           git config user.name "blog-bot"
           git config user.email "blog-bot@users.noreply.github.com"
-          git add -A src/content src/data public/assets review-queue.json social social-log.json watch-cache watch-state.json
+          # Add only the paths that exist: a run that made no social kit has no social/ folder, and git add stops on a missing path.
+          for p in src/content src/data public/assets review-queue.json social social-log.json watch-cache watch-state.json; do
+            [ -e "$p" ] && git add -A "$p"
+          done
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
