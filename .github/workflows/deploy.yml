@@ -18,7 +18,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: withastro/action@v3
+      # Plain npm steps instead of withastro/action: the repo has no lockfile, and that action refuses to run without one.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install
+        run: npm install --no-audit --no-fund
+      - name: Build
+        run: npm run build
         env:
           PUBLIC_SUBMIT_URL: ${{ vars.PUBLIC_SUBMIT_URL }}
           PUBLIC_TURNSTILE_SITEKEY: ${{ vars.PUBLIC_TURNSTILE_SITEKEY }}
@@ -26,6 +33,9 @@ jobs:
           PUBLIC_NEWSLETTER_FIELD: ${{ vars.PUBLIC_NEWSLETTER_FIELD }}
           PUBLIC_ANALYTICS_SRC: ${{ vars.PUBLIC_ANALYTICS_SRC }}
           PUBLIC_ANALYTICS_ID: ${{ vars.PUBLIC_ANALYTICS_ID }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
