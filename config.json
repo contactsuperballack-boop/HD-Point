@@ -205,7 +205,9 @@
       "type": "page",
       "topics": [
         "innovation"
-      ]
+      ],
+      "logo": "https://www.smartelco.org/Logo.svg",
+      "blurb": "Soil-free hydroponic farming systems for communities in climate-arid regions."
     },
     {
       "id": "chassis",
@@ -213,8 +215,21 @@
       "url": "https://chassis.thedatavessel.com",
       "type": "page",
       "topics": [
-        "ai"
-      ]
+        "startups"
+      ],
+      "product": "Chassis",
+      "maker": "The Data Vessel",
+      "blurb": "Chassis, a team workspace from The Data Vessel: \"Bringing chaos into order.\""
+    },
+    {
+      "id": "zyvoltis",
+      "name": "Zyvoltis EV",
+      "url": "https://zyvoltis.com",
+      "type": "page",
+      "topics": [
+        "startups"
+      ],
+      "blurb": "Abuja company that deploys, owns and maintains smart EV charging stations for hotels, malls and fuel stations."
     },
     {
       "id": "citywalk",
@@ -250,7 +265,7 @@
     "headline": "Active verb, the company or product name, a number only if it is sourced. No clickbait, no hype words."
   },
   "hero": {
-    "kicker": "AI & Innovation \u00b7 Est. 2026",
+    "kicker": "AI & Innovation · Est. 2026",
     "title": "AI & Innovation across Africa"
   },
   "fullText": true

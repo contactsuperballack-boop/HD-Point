@@ -6,6 +6,9 @@ import Newsletter from '../../components/Newsletter.astro';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SourcingMeter from '../../components/SourcingMeter.astro';
+import CompanyLogo from '../../components/CompanyLogo.astro';
+import KeyFigures from '../../components/KeyFigures.astro';
+import { companyForPost, keyFigures } from '../../data/companies';
 import { visiblePosts } from '../../data/posts';
 import { fmtDate } from '../../data/format';
 import { topicLabel } from '../../data/topics';
@@ -16,28 +19,37 @@ export async function getStaticPaths() {
 }
 const { post } = Astro.props;
 const { Content } = await render(post);
+const company = companyForPost(post.id);
+const figures = keyFigures(post.id);
+const abs = (p) => (Astro.site ? new URL(import.meta.env.BASE_URL.replace(/\/$/, '') + p, Astro.site).href : undefined);
 const d = post.data;
 // Social previews need a PNG; export.py creates it. Only reference it if it exists.
 const ogImage = fs.existsSync(`public/assets/${post.id}/hero.png`) ? `/assets/${post.id}/hero.png` : undefined;
 const fixes = (corrections as any[]).filter((c) => c.slug === post.id).sort((a, b) => b.date.localeCompare(a.date));
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'NewsArticle', headline: d.title, description: d.summary, datePublished: d.date.toISOString(),
-  publisher: { '@type': 'Organization', name: cfg.siteName, ...(Astro.site ? { logo: { '@type': 'ImageObject', url: new URL('/brand/logo.png', Astro.site).href } } : {}) },
-  ...(ogImage && Astro.site ? { image: [new URL(ogImage, Astro.site).href] } : {}),
-  ...(Astro.site ? { mainEntityOfPage: new URL(`/posts/${post.id}/`, Astro.site).href } : {}),
+  publisher: { '@type': 'Organization', name: cfg.siteName, ...(Astro.site ? { logo: { '@type': 'ImageObject', url: abs('/brand/logo.png') } } : {}) },
+  ...(ogImage && Astro.site ? { image: [abs(ogImage)] } : {}),
+  ...(Astro.site ? { mainEntityOfPage: abs(`/posts/${post.id}/`) } : {}),
 };
 ---
 <Base title={d.title} description={d.summary} image={ogImage} type="article" jsonLd={jsonLd}>
   <article class="narrow pt-12 pb-8">
-    <p class="meta">
+    {company && (
+      <a class="cobadge appear appear--soft" style="--d:.05s" href={company.url} rel="noopener" target="_blank">
+        <CompanyLogo company={company} size="sm" /><span>About <b>{company.name}</b></span><span aria-hidden="true">↗</span>
+      </a>
+    )}
+    <p class="meta appear appear--soft" style="--d:.1s">
       {topicLabel(d.topic)}, {fmtDate(d.date)}, {d.read} min read
       {d.sponsored && <span class="chip">Sponsored</span>}
       {d.draft && <span class="chip draft">Draft, not public</span>}
     </p>
     {fixes.map((c) => <div class="notice correction"><strong>Correction, {fmtDate(new Date(c.date))}:</strong> {c.summary}</div>)}
-    <h1>{d.title}</h1>
-    <p class="dek">{d.summary}</p>
-    <div class="mb-10"><SourcingMeter verified={d.verified} stated={d.stated} legend /></div>
+    <h1 class="appear appear--rise" style="--d:.18s">{d.title}</h1>
+    <p class="dek appear appear--soft" style="--d:.32s">{d.summary}</p>
+    <div class="mb-10 appear appear--soft" style="--d:.42s"><SourcingMeter verified={d.verified} stated={d.stated} legend /></div>
+    <KeyFigures figures={figures} company={company} />
     <div class="prose"><Content /></div>
     <p><button type="button" class="share" data-title={d.title}>Share this post</button></p>
   </article>
