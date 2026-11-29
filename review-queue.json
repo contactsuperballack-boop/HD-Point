@@ -40,5 +40,37 @@
     "fails": [],
     "warnings": [],
     "at": "2026-10-24T07:15:48.291Z"
+  },
+  {
+    "slug": "explore-chassis-by-datavessel-labs-inc",
+    "qaPass": false,
+    "fails": [
+      "number not in fact sheet: 3",
+      "uncited bullet: - Teams can use the free Starter plan or",
+      "uncited paragraph 5"
+    ],
+    "warnings": [],
+    "at": "2026-11-29T11:03:50.671Z"
+  },
+  {
+    "slug": "smartel-agritech-provides-iot-driven-hydroponic-systems",
+    "qaPass": true,
+    "fails": [],
+    "warnings": [],
+    "at": "2026-11-29T11:03:55.959Z"
+  },
+  {
+    "slug": "explore-bassitech-solutions-and-digital-services",
+    "qaPass": false,
+    "fails": [
+      "number not in fact sheet: 3",
+      "number not in fact sheet: 4",
+      "uncited bullet: * The Digital Wings Initiative is a 12-w",
+      "uncited paragraph 3",
+      "uncited paragraph 4",
+      "uncited paragraph 9"
+    ],
+    "warnings": [],
+    "at": "2026-11-29T11:03:59.958Z"
   }
 ]

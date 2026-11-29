@@ -1,0 +1,35 @@
+{
+  "slug": "explore-chassis-by-datavessel-labs-inc",
+  "title": "Explore Chassis by Datavessel Labs Inc.",
+  "type": "startup_feature",
+  "topic": "ai",
+  "region": "",
+  "date": "2026-11-29T11:03:50.671Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Chassis is built by Datavessel Labs Inc.",
+      "sourceUrl": "https://chassis.thedatavessel.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "The Starter plan is free and supports up to 25 members.",
+      "value": 25,
+      "unit": "members",
+      "label": "Member limit",
+      "sourceUrl": "https://chassis.thedatavessel.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "The Team plan costs 4 dollars per member per month.",
+      "value": 4,
+      "unit": "USD",
+      "label": "Price per member per month",
+      "sourceUrl": "https://chassis.thedatavessel.com",
+      "basis": "company-stated"
+    }
+  ]
+}

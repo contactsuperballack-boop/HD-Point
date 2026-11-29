@@ -1,0 +1,41 @@
+{
+  "slug": "explore-bassitech-solutions-and-digital-services",
+  "title": "Explore BassiTech Solutions and Digital Services",
+  "type": "startup_feature",
+  "topic": "innovation",
+  "region": "Nigeria",
+  "date": "2026-11-29T11:03:59.958Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "BassiTech Solutions is led by Anas Abubakar Bassi, a Computer Engineer holding a B.Eng from Ahmadu Bello University, Zaria.",
+      "sourceUrl": "https://bassi-tech.vercel.app/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "The Digital Wings Initiative is a 12-week, AI-focused digital skills programme designed for 100 young people in Taraba State.",
+      "value": 12,
+      "unit": "weeks",
+      "label": "programme duration",
+      "sourceUrl": "https://bassi-tech.vercel.app/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "The Digital Wings Initiative serves 100 youth participants in Taraba State.",
+      "value": 100,
+      "unit": "people",
+      "label": "participants",
+      "sourceUrl": "https://bassi-tech.vercel.app/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "BassiTech Solutions provides technology consulting, software and system design, digital skills programmes, and project development.",
+      "sourceUrl": "https://bassi-tech.vercel.app/",
+      "basis": "company-stated"
+    }
+  ]
+}

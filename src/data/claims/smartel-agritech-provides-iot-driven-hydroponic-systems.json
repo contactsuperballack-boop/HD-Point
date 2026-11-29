@@ -1,0 +1,32 @@
+{
+  "slug": "smartel-agritech-provides-iot-driven-hydroponic-systems",
+  "title": "Smartel Agritech provides IoT-driven hydroponic systems",
+  "type": "startup_feature",
+  "topic": "climate",
+  "region": "",
+  "date": "2026-11-29T11:03:55.959Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Smartel Agritech develops IoT-driven hydroponic systems for horticulture and fodder.",
+      "sourceUrl": "https://www.smartelco.org",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "Smartel's hydroponic systems use up to 90 percent less water compared to traditional farming methods.",
+      "value": 90,
+      "unit": "percent",
+      "label": "water reduction",
+      "sourceUrl": "https://www.smartelco.org",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "Smartel offers a 70/30 revenue-sharing model to create job opportunities and increase incomes for smallholder farmers.",
+      "sourceUrl": "https://www.smartelco.org",
+      "basis": "company-stated"
+    }
+  ]
+}
