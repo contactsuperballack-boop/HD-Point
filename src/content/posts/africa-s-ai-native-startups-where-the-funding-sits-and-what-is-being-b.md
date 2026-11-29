@@ -7,7 +7,7 @@ date: 2026-10-30T19:41:48.122Z
 type: ecosystem
 region: "Africa"
 sponsored: false
-draft: true
+draft: false
 verified: 12
 stated: 2
 topic: ai

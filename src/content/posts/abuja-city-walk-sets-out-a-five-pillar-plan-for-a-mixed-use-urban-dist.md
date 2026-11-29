@@ -7,7 +7,7 @@ date: 2026-10-30T19:41:48.029Z
 type: local_news
 region: "Nigeria"
 sponsored: false
-draft: true
+draft: false
 verified: 0
 stated: 6
 topic: lifestyle

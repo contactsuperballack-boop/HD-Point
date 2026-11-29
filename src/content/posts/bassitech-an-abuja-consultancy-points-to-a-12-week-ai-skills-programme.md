@@ -7,7 +7,7 @@ date: 2026-10-30T19:41:48.050Z
 type: startup_feature
 region: "Nigeria"
 sponsored: false
-draft: true
+draft: false
 verified: 0
 stated: 8
 topic: innovation
