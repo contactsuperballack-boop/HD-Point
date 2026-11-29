@@ -6,10 +6,13 @@ import { selectAssets } from './selector.js';
 import { draftArticle } from './draft.js';
 import { runQa } from './qa.js';
 import { publish, slugify, POSTS_DIR } from './publish.js';
+import { missingCredentials, provider } from './llm.js';
 
 const cfg = JSON.parse(fs.readFileSync('config.json', 'utf8'));
 const mock = process.argv.includes('--mock');
-if (!mock && !process.env.ANTHROPIC_API_KEY) { console.error('FAIL: ANTHROPIC_API_KEY is not set'); process.exit(1); }
+const credProblem = mock ? null : missingCredentials();
+if (credProblem) { console.error('FAIL: ' + credProblem); process.exit(1); }
+if (!mock) console.log('LLM provider: ' + provider());
 const seen = new Set(fs.existsSync(POSTS_DIR) ? fs.readdirSync(POSTS_DIR).map(f => f.replace('.md', '')) : []);
 
 let items = loadSubmissions(mock ? ['inbox/examples'] : undefined);

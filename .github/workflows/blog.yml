@@ -6,6 +6,7 @@ on:
 permissions:
   contents: write
   issues: write
+  id-token: write   # lets the run sign in to AWS (Bedrock) without stored keys
 concurrency:
   group: blog-run
   cancel-in-progress: false
@@ -28,10 +29,24 @@ jobs:
       - name: Read watched company pages
         continue-on-error: true   # a site being down must not stop the run
         run: python engine/watch.py
+      # Model switch: the repo variable LLM_PROVIDER (Settings > Secrets and variables > Actions > Variables) picks who runs the AI.
+      #   unset or gemini -> Google Gemini (free tier), secret HD_POINT_GEMINI_API_KEY, optional variable GEMINI_MODEL
+      #   anthropic  -> Anthropic API, secret ANTHROPIC_API_KEY
+      #   bedrock    -> Claude on Amazon Bedrock, secret AWS_ROLE_ARN, optional variables AWS_REGION, BEDROCK_PROFILE
+      - name: Sign in to AWS
+        if: vars.LLM_PROVIDER == 'bedrock'
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION || 'eu-north-1' }}
       - name: Run pipeline
         run: node engine/run.js
         env:
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          BEDROCK_PROFILE: ${{ vars.BEDROCK_PROFILE || 'eu' }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.HD_POINT_GEMINI_API_KEY || secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       - name: Export infographic PNGs and report PDFs
         continue-on-error: true   # a failed export must not block publishing the post
         run: python engine/export.py
@@ -72,4 +87,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue create --title "Blog run failed ($(date -u +%F))" --body "See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Common causes: missing or invalid ANTHROPIC_API_KEY, API quota, or every candidate story failing."
+          gh issue create --title "Blog run failed ($(date -u +%F))" --body "See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Common causes: missing or invalid ANTHROPIC_API_KEY or GEMINI_API_KEY, a free-tier daily limit reached (or, on Bedrock, a wrong AWS_ROLE_ARN, no model access, or the model not offered in AWS_REGION), API quota, or every candidate story failing."
