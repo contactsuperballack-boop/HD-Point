@@ -95,11 +95,11 @@ Posts from other outlets are rewritten from facts and link back to the original.
 GitHub > Settings > Variables (public, used at build): PUBLIC_SUBMIT_URL, PUBLIC_TURNSTILE_SITEKEY, PUBLIC_NEWSLETTER_URL, PUBLIC_NEWSLETTER_FIELD (default `email`), PUBLIC_ANALYTICS_SRC, PUBLIC_ANALYTICS_ID.
 GitHub > Settings > Secrets: ANTHROPIC_API_KEY, SOCIAL_WEBHOOK_URL (optional).
 
-**Run on Google Gemini's free tier instead.** Create an API key at https://aistudio.google.com/apikey, then in GitHub > Settings > Secrets and variables > Actions add the secret `GEMINI_API_KEY` and the variable `LLM_PROVIDER` = `gemini`. Optional variable `GEMINI_MODEL` (default `gemini-3.5-flash-lite`). Free-tier prompts may be used by Google to improve its products; HD Point only sends public news text.
+**Run on Google Gemini's free tier instead.** Create an API key at https://aistudio.google.com/apikey, then in GitHub > Settings > Secrets and variables > Actions add the secret `HD_POINT_GEMINI_API_KEY`. The daily run uses Gemini by default; set the variable `LLM_PROVIDER` to `anthropic` or `bedrock` to switch. Optional variable `GEMINI_MODEL` (default `gemini-3.5-flash-lite`). Free-tier prompts may be used by Google to improve its products; HD Point only sends public news text.
 
 **Run Claude on Amazon Bedrock instead (bills your AWS account/credits).** In AWS, create an IAM role that GitHub can assume through OIDC (provider `token.actions.githubusercontent.com`, audience `sts.amazonaws.com`, trust scoped to `repo:contactsuperballack-boop/HD-Point:*`) with `bedrock:InvokeModel` on Anthropic models and inference profiles. Then in GitHub > Settings > Secrets and variables > Actions:
 - Secret `AWS_ROLE_ARN`: the role's ARN.
-- Variable `LLM_PROVIDER` = `bedrock` (delete it to go back to ANTHROPIC_API_KEY).
+- Variable `LLM_PROVIDER` = `bedrock` (delete it to go back to Gemini).
 - Optional variables: `AWS_REGION` (default `eu-north-1`), `BEDROCK_PROFILE` (default `eu`; `global` or `us` also work).
 
 The model comes from `config.json` (`claude-haiku-5-5` becomes `eu.anthropic.claude-haiku-5-5`). Locally: `LLM_PROVIDER=bedrock AWS_REGION=eu-north-1 npm run blog` with AWS credentials in your environment.
