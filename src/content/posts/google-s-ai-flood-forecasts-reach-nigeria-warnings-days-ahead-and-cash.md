@@ -50,13 +50,13 @@ The forecasts are available through Flood Hub and also appear in Google Search w
 
 ![Infographic summarising: Google says its AI predicts river floods up to seven days before they strike and urban flash floods up to 24 hours before they hit. Google says its flood forecasting now covers areas across 150 countries where more than 2 billion people live. The forecasts are available thro](/assets/google-s-ai-flood-forecasts-reach-nigeria-warnings-days-ahead-and-cash/infographic.svg)
 
-[Open the infographic full size](/assets/google-s-ai-flood-forecasts-reach-nigeria-warnings-days-ahead-and-cash/infographic.svg) · [Download PNG](/assets/google-s-ai-flood-forecasts-reach-nigeria-warnings-days-ahead-and-cash/infographic.png)
+<p class="asset-actions"><a class="icon-btn" href="/assets/google-s-ai-flood-forecasts-reach-nigeria-warnings-days-ahead-and-cash/infographic.svg" target="_blank" rel="noopener" aria-label="Open the infographic" title="Open the infographic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><a class="icon-btn" href="/assets/google-s-ai-flood-forecasts-reach-nigeria-warnings-days-ahead-and-cash/infographic.png" download aria-label="Download the infographic as PNG" title="Download the infographic as PNG"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></p>
 
 ## Slide deck
 
 <iframe src="/assets/google-s-ai-flood-forecasts-reach-nigeria-warnings-days-ahead-and-cash/deck.html" title="Slide deck: Google's AI flood forecasts reach Nigeria: warnings days ahead and cash before the water rises" loading="lazy" style="width:100%;aspect-ratio:16/9;border:1px solid #C9CDE0"></iframe>
 
-[Open the deck full screen](/assets/google-s-ai-flood-forecasts-reach-nigeria-warnings-days-ahead-and-cash/deck.html)
+<p class="asset-actions"><a class="icon-btn" href="/assets/google-s-ai-flood-forecasts-reach-nigeria-warnings-days-ahead-and-cash/deck.html" target="_blank" rel="noopener" aria-label="Open the slide deck" title="Open the slide deck"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
 
 ## Sources
 - <span id="src-c1">[c1]</span> Company-stated: https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai/

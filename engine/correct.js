@@ -1,5 +1,5 @@
 // Record a correction:  node engine/correct.js <post-slug> "What was wrong and what is now correct"
-// The note appears at the top of the post and on /corrections/, and counts against auto-publishing in engine/gate.js.
+// The note appears at the top of the post, and counts against auto-publishing in engine/gate.js.
 import fs from 'node:fs';
 
 const [slug, ...rest] = process.argv.slice(2);

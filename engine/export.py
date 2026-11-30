@@ -9,6 +9,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS, POSTS = ROOT / 'public' / 'assets', ROOT / 'src' / 'content' / 'posts'
+DOWNLOAD_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>'
 FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap">'
 
 
@@ -45,7 +46,7 @@ def main():
                     page.locator('svg').first.screenshot(path=str(png))
                     done += 1
                 if png.exists():
-                    patch(slug, '<!--dl:infographic-->', f'· [Download PNG](/assets/{slug}/infographic.png)')
+                    patch(slug, '<!--dl:infographic-->', f'<a class="icon-btn" href="/assets/{slug}/infographic.png" download aria-label="Download the infographic as PNG" title="Download PNG">{DOWNLOAD_ICON}</a>')
                 if rep.exists() and not pdf.exists():
                     page.goto(rep.as_uri(), wait_until='load')
                     page.pdf(path=str(pdf), format='A4', print_background=True, prefer_css_page_size=True)

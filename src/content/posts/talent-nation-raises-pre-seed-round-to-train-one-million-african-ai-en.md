@@ -40,7 +40,7 @@ Companies are adopting AI quickly, but many struggle to find engineers who can b
 
 ![Infographic summarising: Talent Nation, a startup founded by Nigerian serial entrepreneur Iyinoluwa Aboyeji and South African-born entrepreneur Kesiah Valkin, has raised an undisclosed pre-seed round. It aims to train and deploy one million AI engineers from Africa into businesses worldwide over the](/assets/talent-nation-raises-pre-seed-round-to-train-one-million-african-ai-en/infographic.svg)
 
-[Open the infographic full size](/assets/talent-nation-raises-pre-seed-round-to-train-one-million-african-ai-en/infographic.svg) · [Download PNG](/assets/talent-nation-raises-pre-seed-round-to-train-one-million-african-ai-en/infographic.png)
+<p class="asset-actions"><a class="icon-btn" href="/assets/talent-nation-raises-pre-seed-round-to-train-one-million-african-ai-en/infographic.svg" target="_blank" rel="noopener" aria-label="Open the infographic" title="Open the infographic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><a class="icon-btn" href="/assets/talent-nation-raises-pre-seed-round-to-train-one-million-african-ai-en/infographic.png" download aria-label="Download the infographic as PNG" title="Download the infographic as PNG"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></p>
 
 ## Full report
 

@@ -1,3 +1,4 @@
+import { formatFigure } from './format.js';
 import { barChart } from './assets.js';
 import { chartable } from './selector.js';
 import { SITE_NAME } from './brand.js';
@@ -11,7 +12,7 @@ export function buildSlides(f) {
   const body = [];
   body.push(`<p class="brand">${esc(SITE_NAME)}</p><h1>${esc(f.title)}</h1><p class="meta">${esc(TYPE[f.storyType] || f.storyType)}, ${esc(f.region || 'Africa')}</p>${f.sponsored ? '<p class="spons">Sponsored / featured submission</p>' : ''}`);
   const num = f.claims.find(c => typeof c.value === 'number');
-  if (num) body.push(`<p class="big">${num.value.toLocaleString('en')} <span>${esc(num.unit || '')}</span></p><p class="lab">${esc(num.label || '')}</p><p class="claim">${esc(num.text)}</p><p>${badge(num)} <span class="ref">${num.id}</span></p>`);
+  if (num) body.push(`<p class="big">${esc(formatFigure(num.value, num.unit).figure)} <span>${esc(formatFigure(num.value, num.unit).rest)}</span></p><p class="lab">${esc(num.label || '')}</p><p class="claim">${esc(num.text)}</p><p>${badge(num)} <span class="ref">${num.id}</span></p>`);
   f.claims.filter(c => c !== num).slice(0, 4).forEach(c => body.push(`<p class="claim lg">${esc(c.text)}</p><p>${badge(c)} <span class="ref">${c.id}</span></p>`));
   if (chartable(f)) body.push(`<div class="chart">${barChart(f)}</div>`);
   const urls = [...new Set(f.claims.map(c => c.sourceUrl))];

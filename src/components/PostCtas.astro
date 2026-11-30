@@ -1,0 +1,28 @@
+---
+// Calls to action for a post: links the pipeline found on the company's own pages (frontmatter "ctas"),
+// else the product or company site from config.json > watch. Rendered as a compact row or a closing box.
+import cfg from '../../config.json';
+const { ctas = [], company, variant = 'row', sourceUrl } = Astro.props;
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+const watch = company ? ((cfg as any).watch ?? []).find((w) => w.id === company.id) : null;
+let list = ctas.length ? ctas : (watch?.ctas ?? []);
+if (!list.length && company) list = [{ label: company.product ? `Try ${company.product}` : `Visit ${company.name.replace(/\s+by\s+.*$/i, '')}`, url: company.url }];
+if (!list.length && sourceUrl) list = [{ label: `Read the source on ${host(sourceUrl)}`, url: sourceUrl }];
+const arrow = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>';
+const name = company ? (company.product || company.name) : '';
+---
+{list.length > 0 && (variant === 'box' ? (
+  <aside class="cta-box" aria-label="Take the next step">
+    <div>
+      <p class="cta-q">{name ? `See ${name} for yourself` : 'Go to the source'}</p>
+      <p class="cta-sub">{company ? `Links go to ${company.host}.` : 'Opens the original report.'}</p>
+    </div>
+    <div class="pctas">
+      {list.map((c, i) => <a class={`pcta${i === 0 ? ' primary' : ''}`} href={c.url} rel="noopener" target="_blank" data-track-cta={c.label}>{c.label}<Fragment set:html={arrow} /></a>)}
+    </div>
+  </aside>
+) : (
+  <div class="pctas">
+    {list.slice(0, 2).map((c, i) => <a class={`pcta${i === 0 ? ' primary' : ''}`} href={c.url} rel="noopener" target="_blank" data-track-cta={c.label}>{c.label}<Fragment set:html={arrow} /></a>)}
+  </div>
+))}

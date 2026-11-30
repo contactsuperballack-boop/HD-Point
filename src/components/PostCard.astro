@@ -1,22 +1,22 @@
 ---
-import SourcingMeter from './SourcingMeter.astro';
 import CompanyLogo from './CompanyLogo.astro';
 import { topicLabel } from '../data/topics';
 import { companyForPost } from '../data/companies';
+import { fmtDate } from '../data/format';
 const { post, lead = false } = Astro.props;
 const d = post.data;
 const label = topicLabel(d.topic);
 const company = companyForPost(post.id);
 const text = `${d.title} ${d.summary} ${label} ${d.region} ${company?.name ?? ''}`.toLowerCase();
 ---
-<li class:list={['card group relative flex flex-col overflow-hidden rounded-2xl border border-rule bg-surface', lead && 'card--lead md:col-span-2 md:flex-row']} data-text={text} data-reveal="scale">
+<li class:list={['card group relative flex flex-col overflow-hidden rounded-2xl border border-rule bg-surface', lead ? 'card--feature lg:col-span-3' : 'lg:col-span-2']} data-text={text} data-reveal="scale">
   {d.image && (
-    <div class:list={['card__media relative overflow-hidden border-b border-rule', lead && 'md:w-3/5 md:flex-none md:border-b-0 md:border-r']}>
+    <div class="card__media relative overflow-hidden border-b border-rule">
       <img class="block h-full w-full object-cover object-left" src={d.image} alt="" width="1200" height="630" loading={lead ? 'eager' : 'lazy'} />
       {company && <span class="card__logo"><CompanyLogo company={company} size="sm" /></span>}
     </div>
   )}
-  <div class:list={['flex flex-1 flex-col gap-3 p-6', lead && 'md:justify-center md:p-10']}>
+  <div class:list={['flex flex-1 flex-col gap-3', lead ? 'p-7 md:p-8' : 'p-6']}>
     <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold uppercase tracking-widest text-muted">
       <span class="text-ink">{label}</span>
       <span aria-hidden="true">/</span>
@@ -24,12 +24,12 @@ const text = `${d.title} ${d.summary} ${label} ${d.region} ${company?.name ?? ''
       {d.sponsored && <span class="rounded-full border border-stated px-2 py-0.5 text-xs text-ink">Sponsored</span>}
       {d.draft && <span class="rounded-full border border-accent px-2 py-0.5 text-xs text-accent">Draft</span>}
     </p>
-    <h2 class:list={['card__title font-head font-bold leading-tight text-ink', lead ? 'text-4xl md:text-5xl' : 'text-2xl']}>
+    <h2 class:list={['card__title font-head font-bold leading-tight text-ink', lead ? 'text-3xl md:text-[2.15rem]' : 'text-2xl']}>
       <a class="stretch text-ink no-underline" href={`/posts/${post.id}/`}>{d.title}</a>
     </h2>
     <p class:list={['line-clamp-3 text-muted', lead ? 'text-base' : 'text-sm']}>{d.summary}</p>
     <div class="mt-auto flex items-center justify-between gap-3 pt-2">
-      <SourcingMeter verified={d.verified} stated={d.stated} compact />
+      <span class="text-xs font-semibold uppercase tracking-widest text-muted">{company ? company.name : fmtDate(d.date)}</span>
       <span class="card__arrow" aria-hidden="true">→</span>
     </div>
   </div>

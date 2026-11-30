@@ -56,7 +56,7 @@ Awarri says it is launching a locally trained, voice-first AI assistant that con
 
 <iframe src="/assets/nigeria-s-n-atlas-an-open-source-language-model-for-yoruba-hausa-igbo-/deck.html" title="Slide deck: Nigeria's N-ATLAS: an open-source language model for Yoruba, Hausa, Igbo and Nigerian English" loading="lazy" style="width:100%;aspect-ratio:16/9;border:1px solid #C9CDE0"></iframe>
 
-[Open the deck full screen](/assets/nigeria-s-n-atlas-an-open-source-language-model-for-yoruba-hausa-igbo-/deck.html)
+<p class="asset-actions"><a class="icon-btn" href="/assets/nigeria-s-n-atlas-an-open-source-language-model-for-yoruba-hausa-igbo-/deck.html" target="_blank" rel="noopener" aria-label="Open the slide deck" title="Open the slide deck"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
 
 ## Full report
 

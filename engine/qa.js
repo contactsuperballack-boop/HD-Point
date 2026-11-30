@@ -1,3 +1,4 @@
+import { styleFindings } from './writing.js';
 // Gate: any failure => never auto-published, goes to review queue. Warnings are style notes for the reviewer.
 const CITE = /\[c\d+\]/;
 const isRule = l => /^\s*\|?[\s:|-]+\|?\s*$/.test(l) && l.includes('-');
@@ -41,5 +42,6 @@ export function runQa(f, article, cfg, dek = '') {
     words += line.split(/\s+/).filter(Boolean).length;
     if (words > 320 && !warned) { warnings.push('a section runs past 320 words without a subheading'); warned = true; }
   }
+  styleFindings(dek + '\n' + article.replace(/\[c\d+\]/g, '')).forEach(w => warnings.push(w));
   return { pass: fails.length === 0, fails, warnings };
 }

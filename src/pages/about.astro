@@ -2,29 +2,30 @@
 import Base from '../layouts/Base.astro';
 import cfg from '../../config.json';
 ---
-<Base title="About" description={`About ${cfg.siteName}: AI products, model launches, skills and AI-native startups across Nigeria and Africa.`}>
+<Base title="About" description={`About ${cfg.siteName}: AI, innovation, climate, lifestyle and startup news from Nigeria and across Africa, with every claim linked to its source.`}>
   <div class="narrow">
   <h1 class="pagetitle">About {cfg.siteName}</h1>
-  <p class="lead">{cfg.siteName} covers AI, innovation, climate, lifestyle and startups, with a focus on Nigeria and the rest of Africa. Every claim in a post links to its source, and we show how well each claim is sourced.</p>
+  <p class="lead">{cfg.siteName} reports on AI, innovation, climate, lifestyle and startups in Nigeria and across Africa. Every claim in a post links to the page it came from.</p>
 
   <article class="prose pageprose">
     <h2>What we publish</h2>
     <ul>
       <li>AI: new models, products and tools, and the people building them.</li>
-      <li>Innovation: smart solutions and new ideas from Nigeria and across Africa.</li>
+      <li>Innovation: new products and ideas from Nigeria and across Africa.</li>
       <li>Climate: how the climate is changing and what that means for food systems, farming and the people who depend on them.</li>
       <li>Lifestyle: culture, creativity and the way we live.</li>
       <li>Startups: founders, funding and the companies shaping African tech.</li>
       <li>Featured posts: stories submitted by companies. Each one is labelled.</li>
     </ul>
 
-    <h2>How posts are made</h2>
-    <p>Every post starts as a list of claims, and each claim links to a source. We use AI to help draft the post and to build the charts, infographics, slide decks and reports from that same list. Nothing in those formats comes from anywhere else. <a href="/how-we-verify/">How we verify</a> explains the checks in full.</p>
+    <h2>Our mission</h2>
+    <p>Africa's tech story moves fast, and much of it is told by the companies themselves. Our job is to make it easy to follow and easy to check: who built what, where, when, and with how much money, each fact linked to its source.</p>
+    <p>We want founders, investors, students and policymakers in Lagos, Abuja, Nairobi and beyond to find the companies and numbers that matter, and to reach the products themselves in one click.</p>
 
-    <h2>Featured submissions</h2>
+    <h2 id="submissions">Featured submissions</h2>
     <p>Startups can send us details on the <a href="/submit/">submission page</a>. We read every submission, and we do not publish everything we receive. A featured post is labelled as such. Unless an independent source backs a claim, it is shown as what the company says.</p>
 
-    <h2>Corrections and contact</h2>
+    <h2 id="corrections">Corrections and contact</h2>
     <p>If you find a mistake, tell us and we will check it. When we correct a post, we note the correction at the top of it.</p>
     {cfg.contactEmail && <p>Email: <a href={`mailto:${cfg.contactEmail}`}>{cfg.contactEmail}</a></p>}
   </article>

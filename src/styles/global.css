@@ -271,7 +271,7 @@
   .cobadge{display:inline-flex;align-items:center;gap:.7rem;margin-bottom:1.2rem;padding:.35rem .9rem .35rem .35rem;border:1px solid var(--rule);border-radius:999px;background:var(--surface);color:var(--muted);text-decoration:none;font-size:.92rem;transition:border-color .2s,color .2s}
   .cobadge b{color:var(--ink);font-weight:600}.cobadge:hover{border-color:var(--field);color:var(--ink)}
   .figs{margin:0 0 2.6rem;padding:1.2rem;border:1px solid var(--rule);border-radius:20px;background:linear-gradient(180deg,var(--surface-2),var(--surface))}
-  .figs__head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+  .figs__head{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin-bottom:1rem;min-width:0}
   .figs__basis{font:600 .72rem var(--font-text);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
   .figs__grid{display:grid;gap:1px;grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr));border-radius:14px;overflow:hidden;background:var(--rule)}
   .fig{display:grid;align-content:start;gap:.35rem;padding:1.1rem 1.2rem;background:var(--bg)}
@@ -295,3 +295,70 @@
     .hero__media img{transform:none}
   }
 }
+
+/* ---------- Footer: standard split layout ---------- */
+.site-foot { max-width: 72rem; margin: 7rem auto 0; padding: 3.5rem 1.25rem 2.5rem; border-top: 1px solid var(--color-rule); }
+.foot-grid { display: grid; gap: 2.5rem; grid-template-columns: 1fr 1fr; }
+@media (min-width: 768px) { .foot-grid { grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; } }
+.foot-brand { grid-column: 1 / -1; }
+@media (min-width: 768px) { .foot-brand { grid-column: auto; } }
+.foot-logo { font-family: var(--font-head); font-size: 1.5rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--color-ink); text-decoration: none; }
+.foot-brand p { margin-top: .75rem; max-width: 22rem; font-size: .9rem; line-height: 1.55; color: var(--color-muted); }
+.foot-social { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.25rem; list-style: none; padding: 0; }
+.foot-social a { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border: 1px solid var(--color-rule); border-radius: 999px; color: var(--color-muted); transition: color .2s, border-color .2s, background .2s; }
+.foot-social a:hover { color: var(--color-ink); border-color: var(--color-ink); }
+.foot-h { font-family: var(--font-head); font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: var(--color-muted); }
+.foot-col ul { list-style: none; padding: 0; margin: .9rem 0 0; display: grid; gap: .6rem; }
+.foot-col a { color: var(--color-ink); text-decoration: none; font-size: .95rem; }
+.foot-col a:hover { color: var(--color-accent); }
+.foot-bar { display: flex; flex-direction: column; gap: .5rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--color-rule); font-size: .82rem; color: var(--color-muted); }
+@media (min-width: 768px) { .foot-bar { flex-direction: row; justify-content: space-between; align-items: center; } }
+.foot-bar a { color: var(--color-muted); text-decoration: none; }
+.foot-bar a:hover { color: var(--color-ink); }
+
+/* ---------- Icon buttons for post assets (open / download) ---------- */
+.prose .asset-actions { display: flex; justify-content: flex-end; gap: .5rem; margin: -.5rem 0 2rem; }
+.icon-btn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--color-rule); border-radius: 999px; color: var(--color-ink) !important; text-decoration: none !important; background: transparent; transition: background .2s, border-color .2s; }
+.icon-btn:hover { border-color: var(--color-ink); background: color-mix(in oklab, var(--color-ink) 8%, transparent); }
+
+/* ---------- Calls to action in posts ---------- */
+.pctas { display: flex; flex-wrap: wrap; gap: .65rem; }
+.pcta { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .55rem 1.1rem; border-radius: 10px; font: 700 .95rem var(--font-display); letter-spacing: .06em; text-transform: uppercase; text-decoration: none !important; border: 1px solid var(--field); color: var(--ink) !important; transition: transform .2s, border-color .2s; white-space: nowrap; }
+.pcta:hover { transform: translateY(-1px); border-color: var(--ink); }
+.pcta.primary { background: var(--chrome); color: var(--on-brand) !important; border-color: transparent; }
+.cta-box { margin: 2.25rem 0; padding: 1.25rem 1.4rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+.cta-box .cta-q { margin: 0; font: 700 1.25rem/1.25 var(--font-display); text-transform: uppercase; letter-spacing: .03em; }
+.cta-box .cta-sub { margin: .2rem 0 0; font-size: .85rem; color: var(--muted); }
+
+/* ---------- Data page ---------- */
+.dstats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 2rem 0 2.5rem; }
+@media (min-width: 768px) { .dstats { grid-template-columns: repeat(4, 1fr); } }
+.dstat { padding: 1.25rem 1.4rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); display: grid; gap: .25rem; }
+.dstat b { font: 800 2.6rem/1 var(--font-display); color: var(--ink); }
+.dstat span { font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+.dgrid { display: grid; gap: 1rem; margin-top: 1rem; }
+@media (min-width: 900px) { .dgrid { grid-template-columns: repeat(3, 1fr); } }
+.dpanel { padding: 1.4rem 1.5rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); }
+.dh { font: 700 1.15rem/1.2 var(--font-display); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 1.1rem; }
+.dh small { font: 500 .78rem var(--font-text); text-transform: none; letter-spacing: 0; color: var(--muted); margin-left: .4rem; }
+.hbars { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.hbars li { display: grid; grid-template-columns: minmax(5.5rem, 9rem) 1fr auto; align-items: center; gap: .75rem; padding: .2rem .25rem; border-radius: 6px; outline: none; }
+.hbars li:hover, .hbars li:focus-visible { background: var(--surface-2); }
+.hb__l { font-size: .88rem; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hb__t { height: 14px; background: var(--rule); border-radius: 4px; overflow: hidden; }
+.hb__b { display: block; height: 100%; width: var(--w); background: var(--ink); border-radius: 0 4px 4px 0; transform-origin: left; transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+.js [data-reveal]:not(.is-in) .hb__b { transform: scaleX(0); }
+.hb__v { font: 700 .95rem var(--font-display); color: var(--ink); min-width: 2.5rem; text-align: right; font-variant-numeric: tabular-nums; }
+.dnote { margin: 1rem 0 0; font-size: .82rem; color: var(--muted); }
+.dtip { position: absolute; transform: translate(-50%, -100%); padding: .35rem .6rem; border-radius: 6px; background: var(--ink); color: var(--bg); font-size: .8rem; pointer-events: none; z-index: 50; white-space: nowrap; }
+.figwall { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.figwall a { display: grid; gap: .4rem; height: 100%; padding: 1.25rem 1.3rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); text-decoration: none; color: var(--ink); transition: border-color .2s, transform .2s; }
+.figwall a:hover { border-color: var(--ink); transform: translateY(-2px); }
+.fw__top { min-height: 1.75rem; display: flex; align-items: center; }
+.fw__topic { font-size: .72rem; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+.fw__val { font: 800 2.4rem/1 var(--font-display); letter-spacing: -.01em; }
+.fw__val small { font: 600 1rem var(--font-display); color: var(--muted); }
+.fw__label { font-size: .9rem; color: var(--ink); }
+.fw__post { font-size: .78rem; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: .3rem; }
+table.data td.num, table.data th.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.data td.nowrap { white-space: nowrap; }
