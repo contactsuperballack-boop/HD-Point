@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://contactsuperballack-boop.github.io/HD-Point/sitemap.xml
