@@ -14,7 +14,7 @@ const { figures = [], company } = Astro.props;
     <div class="figs__grid" data-count-group>
       {figures.map((f) => { const v = figureParts(f.value, f.unit); return (
         <div class="fig">
-          <span class="fig__val"><span data-count={f.value} data-decimals={v.decimals} data-prefix={v.prefix} data-suffix={v.suffix}>{v.figure}</span>{v.rest && <small> {v.rest}</small>}</span>
+          <span class="fig__val"><span data-count={v.count} data-decimals={v.decimals} data-prefix={v.prefix} data-suffix={v.suffix}>{v.figure}</span>{v.rest && <small> {v.rest}</small>}</span>
           <span class="fig__label">{f.label}</span>
           <a class="fig__src" href={`#src-${f.id}`}>Source</a>
         </div>

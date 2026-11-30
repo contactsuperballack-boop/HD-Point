@@ -1,0 +1,86 @@
+{
+  "slug": "village-capital-puts-450k-into-trade-lenda-and-airsmat-its-first-niger",
+  "title": "Village Capital puts $450K into Trade Lenda and AirSmat, its first Nigerian bets",
+  "type": "funding",
+  "topic": "startups",
+  "region": "Nigeria",
+  "date": "2026-11-30T23:49:40.612Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Village Capital's Africa Ecosystem Catalysts Facility deployed $450,000 across two Nigerian startups, Trade Lenda and AirSmat.",
+      "value": 450000,
+      "unit": "dollars",
+      "label": "Invested in Nigeria",
+      "sourceUrl": "https://techcabal.com/?p=196056",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "The facility is a $4 million vehicle launched in July 2025 and backed by the Dutch Entrepreneurial Development Bank (FMO) and the Netherlands Enterprise Agency (RVO).",
+      "value": 4,
+      "unit": "million dollars",
+      "label": "Facility size",
+      "sourceUrl": "https://techcabal.com/?p=196056",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "Trade Lenda offers digital business loans, embedded finance and Sharia-compliant financing to more than 260,000 SMEs and farmers in five of Nigeria's six geopolitical zones.",
+      "value": 260000,
+      "unit": "SMEs and farmers",
+      "label": "Trade Lenda customers",
+      "sourceUrl": "https://techcabal.com/?p=196056",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Women make up 66% of Trade Lenda's customers.",
+      "value": 66,
+      "unit": "percent",
+      "label": "Trade Lenda customers who are women",
+      "sourceUrl": "https://techcabal.com/?p=196056",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "The investment helped Trade Lenda secure an additional $2 million in local debt at lower rates.",
+      "sourceUrl": "https://techcabal.com/?p=196056",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "AirSmat turns agricultural waste into biochar-based fertiliser and will use the money to finish and commission a commercial factory.",
+      "sourceUrl": "https://techcabal.com/?p=196056",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "Africa Fintech Foundry, a local ecosystem partner, helped source both Nigerian investments.",
+      "sourceUrl": "https://techcabal.com/?p=196056",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "African startups raised $9 million in early-stage funding in the first half of 2026, down from $25 million a year earlier.",
+      "value": 9,
+      "unit": "million dollars",
+      "label": "Early-stage funding, first half 2026",
+      "sourceUrl": "https://techcabal.com/?p=196056",
+      "basis": "verified"
+    },
+    {
+      "id": "c9",
+      "text": "African startups raised about $1.36 billion in the first half of 2026, but only 190 companies secured rounds of at least $100,000.",
+      "sourceUrl": "https://www.techinafrica.com/african-ai-startups-grow-as-early-stage-funding-pipeline-shrinks/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the TechCabal report",
+      "url": "https://techcabal.com/?p=196056"
+    }
+  ]
+}

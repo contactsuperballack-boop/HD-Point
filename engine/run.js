@@ -13,6 +13,21 @@ const mock = process.argv.includes('--mock');
 const credProblem = mock ? null : missingCredentials();
 if (credProblem) { console.error('FAIL: ' + credProblem); process.exit(1); }
 if (!mock) console.log('LLM provider: ' + provider());
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+// What we have already published per company website, so a watched page can't produce a near-copy of an earlier post.
+const priorByHost = new Map();
+for (const f of fs.existsSync('src/data/claims') ? fs.readdirSync('src/data/claims') : []) {
+  try {
+    const d = JSON.parse(fs.readFileSync('src/data/claims/' + f, 'utf8'));
+    for (const c of d.claims || []) {
+      const h = host(c.sourceUrl); if (!h) continue;
+      const e = priorByHost.get(h) || { claims: [], last: '' };
+      e.claims.push(c.text); if ((d.date || '') > e.last) e.last = d.date || '';
+      priorByHost.set(h, e);
+    }
+  } catch {}
+}
+const COOLDOWN_DAYS = cfg.companyCooldownDays ?? 14;
 const seen = new Set(fs.existsSync(POSTS_DIR) ? fs.readdirSync(POSTS_DIR).map(f => f.replace('.md', '')) : []);
 
 let items = loadSubmissions(mock ? ['inbox/examples'] : undefined);
@@ -35,12 +50,25 @@ console.log(`${items.length} candidate(s)  autoPublish=${cfg.autoPublish}`);
 let made = 0, errors = 0;
 for (const item of items) {
   try {
+    if (item.origin === 'watch' && item.watchKind !== 'article') {
+      const prior = priorByHost.get(host(item.url));
+      if (prior) {
+        const ageDays = prior.last ? (Date.now() - Date.parse(prior.last)) / 864e5 : Infinity;
+        if (item.watchKind === 'profile' || ageDays < COOLDOWN_DAYS) {
+          console.log(`SKIP (already covered ${host(item.url)}${isFinite(ageDays) ? `, ${Math.round(ageDays)}d ago` : ''})`);
+          if (!mock) { archive(item, 'processed'); discard(item); }
+          continue;
+        }
+        item.prior = prior.claims.slice(-40);
+      }
+    }
     if (cfg.fullText !== false && !mock && isFeed(item)) {
       const text = await fetchArticleText(item.url);
       if (text.length > (item.summary || '').length + 300) item.text = text;
     }
     const f = await extractFactSheet(item, cfg);
     const errs = validateFactSheet(f);
+    if (item.prior && (f.claims || []).length < 3) errs.push('fewer than 3 new facts about an already-covered company');
     if (errs.length) { console.log('SKIP (bad fact sheet):', errs.join('; ')); if (!mock) { archive(item, 'rejected', errs.join('\n')); discard(item); } if (isFeed(item)) seenUrls.add(normalizeUrl(item.url)); continue; }
     if (seen.has(slugify(f.title))) { console.log('SKIP (duplicate):', f.title); if (!mock) { archive(item, 'processed'); discard(item); } if (isFeed(item)) seenUrls.add(normalizeUrl(item.url)); continue; }
     const assets = selectAssets(f, cfg);

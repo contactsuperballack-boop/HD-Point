@@ -323,7 +323,7 @@
 
 /* ---------- Calls to action in posts ---------- */
 .pctas { display: flex; flex-wrap: wrap; gap: .65rem; }
-.pcta { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .55rem 1.1rem; border-radius: 10px; font: 700 .95rem var(--font-display); letter-spacing: .06em; text-transform: uppercase; text-decoration: none !important; border: 1px solid var(--field); color: var(--ink) !important; transition: transform .2s, border-color .2s; white-space: nowrap; }
+.pcta { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .55rem 1.1rem; border-radius: 10px; font: 700 .95rem var(--font-display); letter-spacing: .06em; text-transform: uppercase; text-decoration: none !important; border: 1px solid var(--field); color: var(--ink) !important; transition: transform .2s, border-color .2s; max-width: 100%; }
 .pcta:hover { transform: translateY(-1px); border-color: var(--ink); }
 .pcta.primary { background: var(--chrome); color: var(--on-brand) !important; border-color: transparent; }
 .cta-box { margin: 2.25rem 0; padding: 1.25rem 1.4rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--surface); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }

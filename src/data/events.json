@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "title": "Tech Revolution Africa 2027",
+    "date": "2027-01-28",
+    "endDate": "2027-01-29",
+    "city": "Lagos",
+    "country": "Nigeria",
+    "format": "In person",
+    "url": "https://techrevolutionafrica.org/",
+    "description": "Two days of keynotes, panels and networking for startups, corporates and public-sector teams at the Landmark Event Centre, Victoria Island."
+  },
+  {
+    "title": "Africa Tech Summit Nairobi 2027",
+    "date": "2027-02-10",
+    "endDate": "2027-02-11",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "format": "In person",
+    "url": "https://www.africatechsummit.com/nairobi/register/",
+    "description": "Ninth edition at Sarit Expo Centre, Westlands, with four tracks (Money & DeFi, AI & Digital, Climate Tech & Investment, Startups), a Founders Day on 9 February and the Africa Tech Summit Awards on 11 February."
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "slug": "enza-capital-closes-21m-of-a-60m-fund-for-african-ai-startups",
+  "title": "Enza Capital closes $21M of a $60M fund for African AI startups",
+  "type": "funding",
+  "topic": "ai",
+  "region": "Africa",
+  "date": "2026-11-30T23:49:29.262Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Enza Capital announced a $21 million first close of Enza Capital III LP, a fund for AI startups across Africa, on 11 November 2026.",
+      "value": 21,
+      "unit": "million dollars",
+      "label": "First close",
+      "sourceUrl": "https://thecondia.com/enza-capital-african-ai-fund",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "The fund targets $60 million, with a hard cap of $80 million and a final close expected about one year after the announcement.",
+      "value": 60,
+      "unit": "million dollars",
+      "label": "Fund target",
+      "sourceUrl": "https://thecondia.com/enza-capital-african-ai-fund",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "Enza will not fund companies building frontier models; it will back startups that adapt AI to African languages, data and infrastructure.",
+      "sourceUrl": "https://dealroom.co/news/168931-enza-capital-launches-dedicated-africa-ai-fund-builds-on-58m-portfolio/",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "AI-native startups received less than 2% of the $1.36 billion African startups raised in the first half of 2026, according to figures cited by Semafor.",
+      "value": 2,
+      "unit": "percent",
+      "label": "AI-native share, H1 2026",
+      "sourceUrl": "https://dealroom.co/news/168931-enza-capital-launches-dedicated-africa-ai-fund-builds-on-58m-portfolio/",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "Investors have put about $46.8 million into African AI startups so far in 2026, mostly into fintech and risk intelligence companies.",
+      "value": 46.8,
+      "unit": "million dollars",
+      "label": "Into African AI startups, 2026",
+      "sourceUrl": "https://thecondia.com/enza-capital-african-ai-fund",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "Enza Capital's portfolio includes SeamlessHR, Money254, Sendy, Gigmile and Peach Payments.",
+      "sourceUrl": "https://thecondia.com/enza-capital-african-ai-fund",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "Lua, which builds software for managing AI agents, raised $5.8 million in seed funding led by Norrsken22.",
+      "sourceUrl": "https://thecondia.com/lua-seed-funding-norrsken22-ai-agents/",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "South Africa-founded Refiant AI raised $5 million to build smaller, more efficient AI models.",
+      "sourceUrl": "https://techcabal.com/2026/04/09/refiant-ai-raise-5-million/",
+      "basis": "verified"
+    },
+    {
+      "id": "c9",
+      "text": "South African startup Verascient raised $1.2 million in pre-seed funding for its enterprise AI agent platform.",
+      "sourceUrl": "https://www.techafricanews.com/2026/08/25/south-african-ai-startup-verascient-raises-1-2m-enterprise-platform/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the full story on Condia",
+      "url": "https://thecondia.com/enza-capital-african-ai-fund"
+    }
+  ]
+}
