@@ -5,6 +5,7 @@ import { infographic } from './infographic.js';
 import { reportHtml } from './report.js';
 import { autoPublishStatus } from './gate.js';
 import { styleFor } from './styles.js';
+import { openLink } from './icons.js';
 
 export const slugify = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70);
 export const POSTS_DIR = 'src/content/posts';
@@ -32,12 +33,12 @@ export function publish(f, article, assetList, qa, cfg) {
   body += article.replace(/\[(c\d+)\]/g, (_, id) => `[[${id}]](#src-${id})`) + '\n\n';
   if (assetList.includes('infographic')) {
     fs.writeFileSync(`${dir}/infographic.svg`, infographic(f));
-    body += `![${alt}](/assets/${slug}/infographic.svg)\n\n[Open the infographic full size](/assets/${slug}/infographic.svg) <!--dl:infographic-->\n\n`;
+    body += `![${alt}](/assets/${slug}/infographic.svg)\n\n<p class="asset-actions">${openLink(`/assets/${slug}/infographic.svg`, 'infographic')}<!--dl:infographic--></p>\n\n`;
   }
   if (assetList.includes('chart')) { fs.writeFileSync(`${dir}/chart.svg`, barChart(f)); body += `![Chart](/assets/${slug}/chart.svg)\n\n`; }
   if (assetList.includes('deck')) {
     fs.writeFileSync(`${dir}/deck.html`, deckHtml(f));
-    body += `## Slide deck\n\n<iframe src="/assets/${slug}/deck.html" title="Slide deck: ${q(f.title)}" loading="lazy" style="width:100%;aspect-ratio:16/9;border:1px solid #C9CDE0"></iframe>\n\n[Open the deck full screen](/assets/${slug}/deck.html)\n\n`;
+    body += `## Slide deck\n\n<iframe src="/assets/${slug}/deck.html" title="Slide deck: ${q(f.title)}" loading="lazy" style="width:100%;aspect-ratio:16/9;border:1px solid #C9CDE0"></iframe>\n\n<p class="asset-actions">${openLink(`/assets/${slug}/deck.html`, 'slide deck')}</p>\n\n`;
   }
   if (assetList.includes('report')) {
     fs.writeFileSync(`${dir}/report.html`, reportHtml(f));
@@ -48,15 +49,16 @@ export function publish(f, article, assetList, qa, cfg) {
   body += `## Sources\n` + f.claims.map(c => `- <span id="src-${c.id}">[${c.id}]</span> ${c.basis === 'verified' ? 'Verified' : 'Company-stated'}: ${c.sourceUrl}`).join('\n') + '\n\n*AI-assisted. Every claim above is linked to a source.*\n';
   const verified = f.claims.filter(c => c.basis === 'verified').length;
   const read = Math.max(1, Math.round(article.trim().split(/\s+/).length / 200));
+  const ctas = (f.ctas || []).length ? `ctas: ${JSON.stringify(f.ctas.map(c => ({ label: c.label, url: c.url })))}\n` : '';
   const image = assetList.includes('hero') ? `image: "/assets/${slug}/thumb.svg"\n` : '';
   const date = new Date().toISOString();
   const summary = f.dek || f.claims[0].text;
   const description = summary.length <= 155 ? summary : summary.slice(0, 154).replace(/\s+\S*$/, '') + '…';
-  const fm = `---\ntitle: "${q(f.title)}"\nsummary: "${q(summary)}"\ndescription: "${q(description)}"\nstyle: ${styleFor(f.storyType)}\ndate: ${date}\ntype: ${f.storyType}\nregion: "${q(f.region || '')}"\nsponsored: ${!!f.sponsored}\ndraft: ${!live}\nverified: ${verified}\nstated: ${f.claims.length - verified}\ntopic: ${f.topic || 'innovation'}\nhome: ${f.home === false ? 'false' : 'true'}\nassets: [${assetList.join(', ')}]\nread: ${read}\n${image}${live ? 'autoPublished: true\n' : ''}---\n\n`;
+  const fm = `---\ntitle: "${q(f.title)}"\nsummary: "${q(summary)}"\ndescription: "${q(description)}"\nstyle: ${styleFor(f.storyType)}\ndate: ${date}\ntype: ${f.storyType}\nregion: "${q(f.region || '')}"\nsponsored: ${!!f.sponsored}\ndraft: ${!live}\nverified: ${verified}\nstated: ${f.claims.length - verified}\ntopic: ${f.topic || 'innovation'}\nhome: ${f.home === false ? 'false' : 'true'}\nassets: [${assetList.join(', ')}]\nread: ${read}\n${ctas}${image}${live ? 'autoPublished: true\n' : ''}---\n\n`;
   fs.writeFileSync(`${POSTS_DIR}/${slug}.md`, fm + body);
   // Structured claims, one file per post: the source of the public dataset on /data/.
   fs.mkdirSync('src/data/claims', { recursive: true });
-  fs.writeFileSync(`src/data/claims/${slug}.json`, JSON.stringify({ slug, title: f.title, type: f.storyType, topic: f.topic || 'innovation', region: f.region || '', date, sponsored: !!f.sponsored, claims: f.claims.map(({ id, text, value, unit, label, sourceUrl, basis }) => ({ id, text, value, unit, label, sourceUrl, basis })) }, null, 2) + '\n');
+  fs.writeFileSync(`src/data/claims/${slug}.json`, JSON.stringify({ slug, title: f.title, type: f.storyType, topic: f.topic || 'innovation', region: f.region || '', date, sponsored: !!f.sponsored, claims: f.claims.map(({ id, text, value, unit, label, sourceUrl, basis }) => ({ id, text, value, unit, label, sourceUrl, basis })), ctas: f.ctas || [] }, null, 2) + '\n');
   if (!live) {
     const queue = fs.existsSync('review-queue.json') ? JSON.parse(fs.readFileSync('review-queue.json', 'utf8')) : [];
     queue.push({ slug, qaPass: qa.pass, fails: qa.fails, warnings: qa.warnings || [], at: new Date().toISOString() });

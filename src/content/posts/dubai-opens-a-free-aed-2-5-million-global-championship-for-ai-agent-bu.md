@@ -54,13 +54,13 @@ Participation in the championship is free of charge. [[c12]](#src-c12)
 
 ![Infographic summarising: Dubai has launched the Create AI Agents Championship, a global competition for practical and scalable AI-agent solutions to real-world challenges, with a total prize pool of more than AED 2.5 million. Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai, a](/assets/dubai-opens-a-free-aed-2-5-million-global-championship-for-ai-agent-bu/infographic.svg)
 
-[Open the infographic full size](/assets/dubai-opens-a-free-aed-2-5-million-global-championship-for-ai-agent-bu/infographic.svg) · [Download PNG](/assets/dubai-opens-a-free-aed-2-5-million-global-championship-for-ai-agent-bu/infographic.png)
+<p class="asset-actions"><a class="icon-btn" href="/assets/dubai-opens-a-free-aed-2-5-million-global-championship-for-ai-agent-bu/infographic.svg" target="_blank" rel="noopener" aria-label="Open the infographic" title="Open the infographic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><a class="icon-btn" href="/assets/dubai-opens-a-free-aed-2-5-million-global-championship-for-ai-agent-bu/infographic.png" download aria-label="Download the infographic as PNG" title="Download the infographic as PNG"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></p>
 
 ## Slide deck
 
 <iframe src="/assets/dubai-opens-a-free-aed-2-5-million-global-championship-for-ai-agent-bu/deck.html" title="Slide deck: Dubai opens a free, AED 2.5 million global championship for AI-agent builders" loading="lazy" style="width:100%;aspect-ratio:16/9;border:1px solid #C9CDE0"></iframe>
 
-[Open the deck full screen](/assets/dubai-opens-a-free-aed-2-5-million-global-championship-for-ai-agent-bu/deck.html)
+<p class="asset-actions"><a class="icon-btn" href="/assets/dubai-opens-a-free-aed-2-5-million-global-championship-for-ai-agent-bu/deck.html" target="_blank" rel="noopener" aria-label="Open the slide deck" title="Open the slide deck"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
 
 ## Sources
 - <span id="src-c1">[c1]</span> Company-stated: https://www.businesswire.com/news/home/20261008883373/en/Dubai-Launches-Global-Create-AI-Agents-Championship-with-Prize-Pool-Exceeding-AED-2.5-Million

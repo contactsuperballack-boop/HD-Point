@@ -1,18 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
-import SourcingMeter from '../components/SourcingMeter.astro';
 import cfg from '../../config.json';
 import { TYPE_LABEL } from '../data/format';
 ---
 <Base title="How we verify" description="How every claim on this site is sourced, labelled and checked before a post is published.">
   <div class="narrow">
   <h1 class="pagetitle">How we verify</h1>
-  <p class="lead">Every claim on this site links to a source, and every post shows how well its claims are sourced.</p>
+  <p class="lead">Every claim on this site links to a source, and anything a company says about itself is labelled as the company's own statement.</p>
 
   <article class="prose pageprose">
     <h2>Two labels</h2>
-    <p>Each post has a row of squares, one per claim.</p>
-    <SourcingMeter verified={3} stated={2} legend />
+    <p>Each claim in a post links to its entry in the Sources list at the end, where it carries one of two labels.</p>
     <ul>
       <li><strong>Verified:</strong> an independent source supports the claim, and we link to it.</li>
       <li><strong>Company says:</strong> the claim comes from the company itself and we have not independently checked it. We write these as the company's statement.</li>
@@ -35,13 +33,13 @@ import { TYPE_LABEL } from '../data/format';
       : <p>A person reads every post before it goes live.</p>}
 
     <h2>Charts, infographics, decks and reports</h2>
-    <p>These are built from the same list of claims as the article, so they cannot show a number the article does not support. Each one marks claims as Verified or Company says in the same way.</p>
+    <p>These are built from the same list of claims as the article, so they cannot show a number the article does not support.</p>
 
     <h2>AI assistance</h2>
     <p>We use AI to help draft posts and build these formats. AI can make mistakes, which is why the checks above exist and why every claim links to its source, so you can check it yourself.</p>
 
     <h2>Corrections</h2>
-    <p>If you spot an error, <a href="/about/">tell us</a>. We correct the post, note the correction at the top of it, and list it on the <a href="/corrections/">corrections page</a>.</p>
+    <p>If you spot an error, <a href="/about/#corrections">tell us</a>. We correct the post and note the correction at the top of it.</p>
   </article>
   </div>
 </Base>

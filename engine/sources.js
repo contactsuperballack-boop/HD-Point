@@ -35,7 +35,7 @@ export function loadWatchCandidates(dir = 'watch-cache') {
     const p = path.join(dir, f); let d;
     try { d = JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; }
     if (!d.url || !d.title) return null;
-    return { kind: 'news', origin: 'watch', source: d.name, title: d.title, url: d.url, publishedAt: d.publishedAt, summary: String(d.text || '').slice(0, 3500), feedFilter: 'none', topics: d.topics || [], watchKind: d.kind, path: p, file: f };
+    return { kind: 'news', origin: 'watch', source: d.name, title: d.title, url: d.url, publishedAt: d.publishedAt, summary: String(d.text || '').slice(0, 3500), feedFilter: 'none', topics: d.topics || [], watchKind: d.kind, links: Array.isArray(d.links) ? d.links.filter(l => l && l.url && l.label).slice(0, 12) : [], path: p, file: f };
   }).filter(Boolean);
 }
 

@@ -1,57 +1,148 @@
 ---
 import Base from '../../layouts/Base.astro';
+import CompanyLogo from '../../components/CompanyLogo.astro';
 import { visiblePosts } from '../../data/posts';
 import { claimSets } from '../../data/claims';
+import { companies, companyForPost } from '../../data/companies';
+import { topicLabel } from '../../data/topics';
 import { fmtDate, TYPE_LABEL } from '../../data/format';
+import { figureParts } from '../../../engine/format.js';
 
 const posts = (await visiblePosts()).filter((p) => !p.data.draft);
-const sets = claimSets().filter((c) => posts.some((p) => p.id === c.slug));
+const bySlug = new Map(claimSets().map((c) => [c.slug, c]));
+const sets = posts.map((p) => bySlug.get(p.id)).filter(Boolean);
 const total = sets.reduce((n, c) => n + c.claims.length, 0);
-const verified = sets.reduce((n, c) => n + c.claims.filter((x) => x.basis === 'verified').length, 0);
-const regions = [...new Set(posts.map((p) => p.data.region || 'Africa'))].sort();
-const types = [...new Set(posts.map((p) => p.data.type))].sort();
+const countries = new Set(posts.map((p) => p.data.region || 'Africa'));
+
+// Bar data: one series each, so a single hue and no legend (the heading names it).
+const tally = (keyOf) => {
+  const m = new Map();
+  posts.forEach((p) => { const k = keyOf(p); m.set(k, (m.get(k) || 0) + 1); });
+  return [...m.entries()].sort((a, b) => b[1] - a[1]);
+};
+const byTopic = tally((p) => topicLabel(p.data.topic));
+const byCountry = tally((p) => p.data.region || 'Africa').slice(0, 8);
+const byType = tally((p) => TYPE_LABEL[p.data.type] ?? p.data.type);
+
+// Money figures by country, for the funding chart (only claims in a currency).
+// Taken from the one story with the most such figures, so the bars compare like with like.
+const moneyOf = (s) => s.claims.filter((c) => typeof c.value === 'number' && c.label && /million (us )?dollars|million usd/i.test(c.unit || '')).map((c) => ({ label: c.label, value: c.value, slug: s.slug }));
+const money = sets.map(moneyOf).sort((a, b) => b.length - a.length)[0] ?? [];
+// The figures behind the stories: every numeric claim, written with symbols.
+const moneySlug = money.length > 1 ? money[0].slug : '';
+const figures = posts.filter((p) => p.id !== moneySlug).flatMap((p) => (bySlug.get(p.id)?.claims ?? [])
+  .filter((c) => typeof c.value === 'number' && c.label)
+  .map((c) => ({ ...figureParts(c.value, c.unit), label: c.label, post: p, company: companyForPost(p.id) })))
+  .slice(0, 12);
+
 const rows = posts.slice(0, 200);
+const types = byType.map(([t]) => t);
+const regions = [...countries].sort();
 ---
-<Base title="Data" description="Open data behind every post: each claim, its source, and whether it is verified or company-stated.">
+<Base title="Data" description="The numbers behind HD Point: what we cover, where, and the key figures from every story, each linked to its post.">
   <h1 class="pagetitle">Data</h1>
-  <p class="lead">Every post on this site is built from a list of claims. Here is that list as open data: each claim, its source link, and whether it is verified or only what the company says. Check the source before you rely on any claim.</p>
+  <p class="lead">The numbers behind our coverage: what we write about, where it happens, and the key figures each story reports. Every figure links back to the post and its source.</p>
 
-  <p class="datastats"><strong>{posts.length}</strong> posts, <strong>{total}</strong> claims, <strong>{verified}</strong> of them verified by an independent source.</p>
-  <p>
-    <a class="btn" href="/data/posts.json" download>Download posts (JSON)</a>
-    <a class="btn alt" href="/data/claims.json" download>Download claims (JSON)</a>
-  </p>
+  <div class="dstats" data-count-group>
+    <div class="dstat"><b data-count={posts.length}>{posts.length}</b><span>Stories published</span></div>
+    <div class="dstat"><b data-count={total}>{total}</b><span>Sourced claims</span></div>
+    <div class="dstat"><b data-count={companies.length}>{companies.length}</b><span>Startups followed</span></div>
+    <div class="dstat"><b data-count={countries.size}>{countries.size}</b><span>Places covered</span></div>
+  </div>
 
-  {posts.length === 0 ? <p class="empty">No published posts yet.</p> : (<>
-    <div class="filters">
-      <label>Type <select id="ftype"><option value="">All</option>{types.map((t) => <option value={t}>{TYPE_LABEL[t] ?? t}</option>)}</select></label>
-      <label>Country <select id="fregion"><option value="">All</option>{regions.map((r) => <option value={r}>{r}</option>)}</select></label>
-    </div>
-    <div class="tablewrap">
-      <table class="data">
-        <thead><tr><th>Date</th><th>Post</th><th>Type</th><th>Country</th><th>Verified</th><th>Company says</th></tr></thead>
-        <tbody>
-          {rows.map((p) => (
-            <tr data-type={p.data.type} data-region={p.data.region || 'Africa'}>
-              <td>{fmtDate(p.data.date)}</td>
-              <td><a href={`/posts/${p.id}/`}>{p.data.title}</a>{p.data.sponsored && <span class="chip">Sponsored</span>}</td>
-              <td>{TYPE_LABEL[p.data.type] ?? p.data.type}</td>
-              <td>{p.data.region || 'Africa'}</td>
-              <td>{p.data.verified}</td>
-              <td>{p.data.stated}</td>
-            </tr>
+  {money.length > 1 && (
+    <section class="dpanel" data-reveal>
+      <h2 class="dh">Reported AI startup funding by country <small>US$ millions</small></h2>
+      <ul class="hbars">
+        {money.sort((a, b) => b.value - a.value).map((m) => { const max = Math.max(...money.map((x) => x.value)); return (
+          <li tabindex="0" data-tip={`${m.label}: $${m.value.toLocaleString('en')}M`}>
+            <span class="hb__l">{m.label}</span>
+            <span class="hb__t"><span class="hb__b" style={`--w:${(m.value / max) * 100}%`}></span></span>
+            <span class="hb__v">${m.value.toLocaleString('en')}M</span>
+          </li>
+        ); })}
+      </ul>
+      <p class="dnote">From <a href={`/posts/${money[0].slug}/`}>our landscape report</a>.</p>
+    </section>
+  )}
+
+  <div class="dgrid">
+    {[['Stories by topic', byTopic], ['Stories by place', byCountry], ['Stories by format', byType]].map(([title, list]) => { const max = Math.max(1, ...list.map((x) => x[1])); return (
+      <section class="dpanel" data-reveal>
+        <h2 class="dh">{title}</h2>
+        <ul class="hbars">
+          {list.map(([k, n]) => (
+            <li tabindex="0" data-tip={`${k}: ${n} ${n === 1 ? 'story' : 'stories'}`}>
+              <span class="hb__l">{k}</span>
+              <span class="hb__t"><span class="hb__b" style={`--w:${(n / max) * 100}%`}></span></span>
+              <span class="hb__v">{n}</span>
+            </li>
           ))}
-        </tbody>
-      </table>
-    </div>
-  </>)}
+        </ul>
+      </section>
+    ); })}
+  </div>
 
+  {figures.length > 0 && (
+    <section class="mt-14" aria-labelledby="figs-h">
+      <h2 id="figs-h" class="sec-title mb-6">Key figures from our stories</h2>
+      <ul class="figwall" data-stagger="60">
+        {figures.map((f) => (
+          <li data-reveal>
+            <a href={`/posts/${f.post.id}/`}>
+              <span class="fw__top">{f.company ? <CompanyLogo company={f.company} size="sm" /> : <span class="fw__topic">{topicLabel(f.post.data.topic)}</span>}</span>
+              <span class="fw__val">{f.figure}{f.rest && <small> {f.rest}</small>}</span>
+              <span class="fw__label">{f.label}</span>
+              <span class="fw__post">{f.post.data.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="mt-14" aria-labelledby="all-h">
+    <h2 id="all-h" class="sec-title">All stories</h2>
+    {posts.length === 0 ? <p class="empty">No published posts yet.</p> : (<>
+      <div class="filters">
+        <label>Format <select id="ftype"><option value="">All</option>{types.map((t) => <option value={t}>{t}</option>)}</select></label>
+        <label>Place <select id="fregion"><option value="">All</option>{regions.map((r) => <option value={r}>{r}</option>)}</select></label>
+      </div>
+      <div class="tablewrap">
+        <table class="data">
+          <thead><tr><th>Date</th><th>Story</th><th>Format</th><th>Place</th><th class="num">Claims</th></tr></thead>
+          <tbody>
+            {rows.map((p) => (
+              <tr data-type={TYPE_LABEL[p.data.type] ?? p.data.type} data-region={p.data.region || 'Africa'}>
+                <td class="nowrap">{fmtDate(p.data.date)}</td>
+                <td><a href={`/posts/${p.id}/`}>{p.data.title}</a>{p.data.sponsored && <span class="chip">Sponsored</span>}</td>
+                <td>{TYPE_LABEL[p.data.type] ?? p.data.type}</td>
+                <td>{p.data.region || 'Africa'}</td>
+                <td class="num">{bySlug.get(p.id)?.claims.length ?? 0}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>)}
+  </section>
+
+  <div class="dtip" id="dtip" role="status" hidden></div>
   <script is:inline>
     (function () {
-      var t = document.getElementById('ftype'), r = document.getElementById('fregion'); if (!t) return;
-      var rows = [].slice.call(document.querySelectorAll('table.data tbody tr'));
-      function apply() { rows.forEach(function (tr) { tr.hidden = !((!t.value || tr.dataset.type === t.value) && (!r.value || tr.dataset.region === r.value)); }); }
-      t.addEventListener('change', apply); r.addEventListener('change', apply);
+      var t = document.getElementById('ftype'), r = document.getElementById('fregion');
+      if (t) {
+        var rows = [].slice.call(document.querySelectorAll('table.data tbody tr'));
+        var apply = function () { rows.forEach(function (tr) { tr.hidden = !((!t.value || tr.dataset.type === t.value) && (!r.value || tr.dataset.region === r.value)); }); };
+        t.addEventListener('change', apply); r.addEventListener('change', apply);
+      }
+      // Hover / focus tooltip for the bars. The value is also printed beside each bar, so nothing depends on it.
+      var tip = document.getElementById('dtip');
+      function show(el) { var b = el.getBoundingClientRect(); tip.textContent = el.dataset.tip; tip.hidden = false; tip.style.left = (b.left + window.scrollX + b.width / 2) + 'px'; tip.style.top = (b.top + window.scrollY - 8) + 'px'; }
+      document.querySelectorAll('[data-tip]').forEach(function (el) {
+        el.addEventListener('mouseenter', function () { show(el); }); el.addEventListener('focus', function () { show(el); });
+        el.addEventListener('mouseleave', function () { tip.hidden = true; }); el.addEventListener('blur', function () { tip.hidden = true; });
+      });
     })();
   </script>
 </Base>

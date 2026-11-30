@@ -5,7 +5,8 @@ import corrections from '../../data/corrections.json';
 import Newsletter from '../../components/Newsletter.astro';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import SourcingMeter from '../../components/SourcingMeter.astro';
+import PostCtas from '../../components/PostCtas.astro';
+import { claimSets } from '../../data/claims';
 import CompanyLogo from '../../components/CompanyLogo.astro';
 import KeyFigures from '../../components/KeyFigures.astro';
 import { companyForPost, keyFigures } from '../../data/companies';
@@ -21,6 +22,7 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const company = companyForPost(post.id);
 const figures = keyFigures(post.id);
+const firstSource = claimSets().find((c) => c.slug === post.id)?.claims[0]?.sourceUrl;
 const abs = (p) => (Astro.site ? new URL(import.meta.env.BASE_URL.replace(/\/$/, '') + p, Astro.site).href : undefined);
 const d = post.data;
 // Social previews need a PNG; export.py creates it. Only reference it if it exists.
@@ -48,13 +50,16 @@ const jsonLd = {
     {fixes.map((c) => <div class="notice correction"><strong>Correction, {fmtDate(new Date(c.date))}:</strong> {c.summary}</div>)}
     <h1 class="appear appear--rise" style="--d:.18s">{d.title}</h1>
     <p class="dek appear appear--soft" style="--d:.32s">{d.summary}</p>
-    <div class="mb-10 appear appear--soft" style="--d:.42s"><SourcingMeter verified={d.verified} stated={d.stated} legend /></div>
+    <div class="mb-10 appear appear--soft" style="--d:.42s"><PostCtas ctas={d.ctas} company={company} sourceUrl={firstSource} /></div>
     <KeyFigures figures={figures} company={company} />
     <div class="prose"><Content /></div>
+    <PostCtas ctas={d.ctas} company={company} sourceUrl={firstSource} variant="box" />
     <p><button type="button" class="share" data-title={d.title}>Share this post</button></p>
   </article>
   <Newsletter place="post" />
   <script is:inline>
+    // Show the closing call to action right after the article body, above the Sources list.
+    (function () { var box = document.querySelector('.cta-box'), src = document.querySelector('.prose h2#sources'); if (box && src) src.parentNode.insertBefore(box, src); })();
     document.querySelectorAll('.share').forEach(function (b) {
       b.addEventListener('click', function () {
         var u = location.href, t = b.dataset.title;

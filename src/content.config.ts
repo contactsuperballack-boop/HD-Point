@@ -21,6 +21,7 @@ const posts = defineCollection({
     style: z.string().optional(),
     image: z.string().optional(),
     autoPublished: z.boolean().default(false),
+    ctas: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
   }),
 });
 

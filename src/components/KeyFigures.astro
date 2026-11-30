@@ -2,26 +2,21 @@
 // The numbers a post presents, as count-up cards headed by the company's logo. Values stay in the HTML,
 // so readers without JavaScript (or with reduced motion) see the real figures.
 import CompanyLogo from './CompanyLogo.astro';
+import { figureParts } from '../../engine/format.js';
 const { figures = [], company } = Astro.props;
-const UNIT = { percent: '%', pct: '%', '%': '%' };
-const fmt = (f) => {
-  const suffix = UNIT[f.unit] ?? '';
-  const dec = Number.isInteger(f.value) ? 0 : 1;
-  return { suffix, dec, text: f.value.toLocaleString('en-US', { maximumFractionDigits: dec }) + suffix, unitWord: suffix ? '' : (f.unit || '') };
-};
 ---
 {figures.length > 0 && (
   <section class="figs" aria-label="Key figures" data-reveal>
     <header class="figs__head">
       {company && <CompanyLogo company={company} size="sm" label />}
-      <span class="figs__basis">{figures.every((f) => f.basis === 'verified') ? 'Verified figures' : 'Figures as stated'}</span>
+      <span class="figs__basis">Key figures</span>
     </header>
     <div class="figs__grid" data-count-group>
-      {figures.map((f) => { const v = fmt(f); return (
+      {figures.map((f) => { const v = figureParts(f.value, f.unit); return (
         <div class="fig">
-          <span class="fig__val"><span data-count={f.value} data-decimals={v.dec} data-suffix={v.suffix}>{v.text}</span>{v.unitWord && <small> {v.unitWord}</small>}</span>
+          <span class="fig__val"><span data-count={f.value} data-decimals={v.decimals} data-prefix={v.prefix} data-suffix={v.suffix}>{v.figure}</span>{v.rest && <small> {v.rest}</small>}</span>
           <span class="fig__label">{f.label}</span>
-          <a class="fig__src" href={`#src-${f.id}`}>{f.basis === 'verified' ? 'Verified' : 'Company says'} [{f.id}]</a>
+          <a class="fig__src" href={`#src-${f.id}`}>Source</a>
         </div>
       ); })}
     </div>

@@ -56,13 +56,13 @@ Okerekeocha says he wants to train thousands of African AI filmmakers over the n
 
 ![Infographic summarising: Nigerian filmmakers and digital creators are using AI to cut costs, expand storytelling possibilities and compete globally, industry insiders told Forbes Africa. In March 2026, a YouTube-backed workshop in Lagos introduced filmmakers including Biodun Stephen and Omoni Oboli ](/assets/ai-in-nollywood-how-nigerian-filmmakers-are-using-ai-tools-and-the-que/infographic.svg)
 
-[Open the infographic full size](/assets/ai-in-nollywood-how-nigerian-filmmakers-are-using-ai-tools-and-the-que/infographic.svg) · [Download PNG](/assets/ai-in-nollywood-how-nigerian-filmmakers-are-using-ai-tools-and-the-que/infographic.png)
+<p class="asset-actions"><a class="icon-btn" href="/assets/ai-in-nollywood-how-nigerian-filmmakers-are-using-ai-tools-and-the-que/infographic.svg" target="_blank" rel="noopener" aria-label="Open the infographic" title="Open the infographic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><a class="icon-btn" href="/assets/ai-in-nollywood-how-nigerian-filmmakers-are-using-ai-tools-and-the-que/infographic.png" download aria-label="Download the infographic as PNG" title="Download the infographic as PNG"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg></a></p>
 
 ## Slide deck
 
 <iframe src="/assets/ai-in-nollywood-how-nigerian-filmmakers-are-using-ai-tools-and-the-que/deck.html" title="Slide deck: AI in Nollywood: how Nigerian filmmakers are using AI tools, and the questions they face" loading="lazy" style="width:100%;aspect-ratio:16/9;border:1px solid #C9CDE0"></iframe>
 
-[Open the deck full screen](/assets/ai-in-nollywood-how-nigerian-filmmakers-are-using-ai-tools-and-the-que/deck.html)
+<p class="asset-actions"><a class="icon-btn" href="/assets/ai-in-nollywood-how-nigerian-filmmakers-are-using-ai-tools-and-the-que/deck.html" target="_blank" rel="noopener" aria-label="Open the slide deck" title="Open the slide deck"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
 
 ## Full report
 

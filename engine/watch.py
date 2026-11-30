@@ -33,7 +33,28 @@ def read(page, url):
     page.wait_for_timeout(400)
     h1 = clean(page.locator('h1').first.inner_text()) if page.locator('h1').count() else ''
     title = clean(page.title()) or h1
-    return title, clean(page.locator('body').inner_text())
+    return title, clean(page.locator('body').inner_text()), action_links(page, url)
+
+
+CTA_RE = re.compile(r'\b(try|start|get started|sign ?up|join|register|apply|download|install|book|demo|request|pricing|plans?|buy|order|shop|subscribe|contact sales|waitlist|free trial|learn more|explore|products?|solutions?|services?)\b', re.I)
+
+
+def action_links(page, url):
+    """Links a reader can act on (Try, Get started, Pricing, Download...), on the company's own site or its app subdomains."""
+    try:
+        links = page.eval_on_selector_all('a[href]', 'els => els.map(e => [e.href, (e.innerText || e.getAttribute("aria-label") || "").trim()])')
+    except Exception:
+        return []
+    base = '.'.join(urlparse(url).netloc.split('.')[-2:])
+    out, seen = [], set()
+    for href, label in links:
+        label = clean(label)[:60]
+        u = urlparse(href)
+        if u.scheme != 'https' or not label or href in seen: continue
+        if not (u.netloc == base or u.netloc.endswith('.' + base)): continue
+        if not CTA_RE.search(label): continue
+        seen.add(href); out.append({'label': label, 'url': href.split('#')[0] or href})
+    return out[:12]
 
 
 def first_date(text):
@@ -43,23 +64,23 @@ def first_date(text):
     except ValueError: return None
 
 
-def emit(w, url, title, text, kind, published):
+def emit(w, url, title, text, kind, published, links=None):
     OUT.mkdir(exist_ok=True)
     key = hashlib.sha1((url + kind + text[:2000]).encode()).hexdigest()[:8]
     (OUT / f"{w['id']}-{key}.json").write_text(json.dumps({
         'id': w['id'], 'name': w['name'], 'url': url, 'title': title, 'text': text[:3500], 'kind': kind,
-        'publishedAt': published.isoformat(), 'topics': w.get('topics', [])}, indent=2), encoding='utf-8')
+        'publishedAt': published.isoformat(), 'topics': w.get('topics', []), 'links': links or []}, indent=2), encoding='utf-8')
 
 
 def do_page(page, w, state):
-    title, text = read(page, w['url'])
+    title, text, links = read(page, w['url'])
     if len(text) < 200:
         print(f"  {w['id']}: only {len(text)} readable characters, skipped"); return
     head, st = text[:4000], state.get(w['id'])
     if st is None:
-        emit(w, w['url'], title, text, 'profile', now()); print(f"  {w['id']}: new profile")
+        emit(w, w['url'], title, text, 'profile', now(), links); print(f"  {w['id']}: new profile")
     elif difflib.SequenceMatcher(None, st['head'], head).ratio() < 0.85:
-        emit(w, w['url'], title, text, 'update', now()); print(f"  {w['id']}: page changed, update queued")
+        emit(w, w['url'], title, text, 'update', now(), links); print(f"  {w['id']}: page changed, update queued")
     else:
         print(f"  {w['id']}: no significant change"); return
     state[w['id']] = {'head': head, 'seenAt': now().isoformat()}
@@ -76,11 +97,11 @@ def do_index(page, w, state):
     for u in urls[:20]:
         if u in st['articles']: continue
         st['articles'].append(u)
-        title, text = read(page, u)
+        title, text, links = read(page, u)
         d = first_date(text)
         if d and (now() - d).days > limit:
             print(f"  {w['id']}: skipped old article ({d.date()}): {u}"); continue
-        emit(w, u, title, text, 'article', d or now()); new += 1
+        emit(w, u, title, text, 'article', d or now(), links); new += 1
     print(f"  {w['id']}: {len(urls)} article link(s), {new} new")
 
 

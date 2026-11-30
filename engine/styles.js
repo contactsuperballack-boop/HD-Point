@@ -1,16 +1,20 @@
 // Writing styles. Four layouts learned from well-known tech publications, mapped to story types.
 // The layouts decide structure and tone only. The facts always come from the fact sheet, and every claim is cited.
 import { STORY_TYPES } from './schema.js';
+import { SPECIFIC, PLAIN, CTA_RULES } from './writing.js';
 
-const COMMON = `Rules for every post:
+const COMMON = () => `Rules for every post:
 - Use ONLY the claims in the fact sheet. Every sentence that states a fact, every bullet and every table row ends with its claim markers, like [c1].
 - Never add a number, date, name, quote, benchmark, price, link or call to action that is not in a claim. The Sources list is added automatically, so do not write one.
 - If there are no claims for a section, leave that section out. Do not write filler. Do not put quotation marks around spoken words.
 - Short paragraphs (1 to 3 sentences). Active verbs. Plain words. No hype words such as revolutionary, groundbreaking, game-changer or unprecedented.
+${SPECIFIC}
+${PLAIN}
+${CTA_RULES}
 - Attribute any claim whose basis is "company-stated" ("the company says").
 - Put a heading (## or ###) at least every 250 words.
 - Output JSON only: {"dek": "...", "body": "..."}.
-  dek = one sentence, at most 150 characters, stating the key fact or value. No claim markers in the dek.
+  dek = one sentence, at most 150 characters, stating the key fact with the company name, the place and the figure (with its symbol). No claim markers in the dek.
   body = Markdown without the title.`;
 
 export const STYLES = {
@@ -62,7 +66,7 @@ export const styleFor = type => Object.entries(STYLES).find(([, s]) => s.types.i
 
 export function draftPrompt(f, cfg = {}) {
   const key = styleFor(f.storyType), s = STYLES[key];
-  return `You write posts for ${cfg.siteName || 'a news site'}, which covers AI, innovation, leisure and lifestyle in Nigeria and across Africa.\nStyle: ${s.label}.\n${s.brief}\n\n${COMMON}`;
+  return `You write posts for ${cfg.siteName || 'a news site'}, which covers AI, innovation, leisure and lifestyle in Nigeria and across Africa.\nStyle: ${s.label}.\n${s.brief}\n\n${COMMON()}`;
 }
 
 // Offline stand-in for the model, used by --mock and tests. It follows the same layout.
