@@ -6,6 +6,7 @@ import { reportHtml } from './report.js';
 import { autoPublishStatus } from './gate.js';
 import { styleFor } from './styles.js';
 import { openLink } from './icons.js';
+import { figureText } from './format.js';
 
 export const slugify = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70);
 export const POSTS_DIR = 'src/content/posts';
@@ -28,7 +29,7 @@ export function publish(f, article, assetList, qa, cfg) {
     fs.writeFileSync(`${dir}/hero.svg`, heroCard(f));       // social preview card (has the headline); exported to hero.png
     fs.writeFileSync(`${dir}/thumb.svg`, thumbCard(f));     // calm card image for the site
     const topNum = f.claims.find(c => typeof c.value === 'number');
-    body += `![${topNum ? q(`Key figure: ${topNum.value.toLocaleString('en')} ${topNum.unit || ''}${topNum.label ? ', ' + topNum.label : ''}`) : ''}](/assets/${slug}/thumb.svg)\n\n`;
+    body += `![${topNum ? q(`Key figure: ${figureText(topNum.value, topNum.unit)}${topNum.label ? ', ' + topNum.label : ''}`) : ''}](/assets/${slug}/thumb.svg)\n\n`;
   }
   body += article.replace(/\[(c\d+)\]/g, (_, id) => `[[${id}]](#src-${id})`) + '\n\n';
   if (assetList.includes('infographic')) {

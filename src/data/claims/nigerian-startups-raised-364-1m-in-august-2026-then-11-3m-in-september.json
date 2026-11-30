@@ -1,0 +1,74 @@
+{
+  "slug": "nigerian-startups-raised-364-1m-in-august-2026-then-11-3m-in-september",
+  "title": "Nigerian startups raised $364.1M in August 2026, then $11.3M in September",
+  "type": "funding",
+  "topic": "startups",
+  "region": "Nigeria",
+  "date": "2026-11-30T23:49:59.967Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nigerian startups raised $635 million between January and September 2026, compared with $247 million in the same period of 2025, according to Africa: The Big Deal.",
+      "sourceUrl": "https://nairametrics.com/2026/10/21/nigeria-reclaims-africas-startup-funding-lead-as-investments-rise-to-635-million/",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "In August 2026, 20 Nigerian startups raised a combined $364.1 million.",
+      "value": 364.1,
+      "unit": "million dollars",
+      "label": "Raised in August 2026",
+      "sourceUrl": "https://nairametrics.com/2026/10/12/nigerian-startups-raise-11-3-million-in-september-2026-down-97-from-august/",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "In September 2026, nine Nigerian startups raised a combined $11.3 million, a 97% fall from August.",
+      "value": 11.3,
+      "unit": "million dollars",
+      "label": "Raised in September 2026",
+      "sourceUrl": "https://nairametrics.com/2026/10/12/nigerian-startups-raise-11-3-million-in-september-2026-down-97-from-august/",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "Deeptech startup Aeon raised $1 million in a pre-seed round from Terra Industries in September 2026, about 8.8% of that month's total.",
+      "sourceUrl": "https://nairametrics.com/2026/10/12/nigerian-startups-raise-11-3-million-in-september-2026-down-97-from-august/",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "Terra Industries is Nigeria's biggest fundraiser of 2026 so far, with $33.8 million across two funding rounds.",
+      "value": 33.8,
+      "unit": "million dollars",
+      "label": "Terra Industries, two rounds",
+      "sourceUrl": "https://nm-stag.nairametrics.com/top-10-best-funded-nigerian-startups-in-2026-so-far/",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "Digital asset infrastructure startup Checker raised $8 million in May 2026 for stablecoin-powered financial services.",
+      "sourceUrl": "https://nm-stag.nairametrics.com/top-10-best-funded-nigerian-startups-in-2026-so-far/",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "Deeptech startup Cybervergent raised $3 million in seed funding backed by Ventures Platform and Atlantica Ventures.",
+      "sourceUrl": "https://nm-stag.nairametrics.com/top-10-best-funded-nigerian-startups-in-2026-so-far/",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "Across Africa, logistics and transport overtook fintech as the largest recipient of startup funding in the first nine months of 2026, with $780 million against $760 million.",
+      "sourceUrl": "https://businessday.ng/?p=1207641",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the Nairametrics report",
+      "url": "https://nairametrics.com/2026/10/12/nigerian-startups-raise-11-3-million-in-september-2026-down-97-from-august/"
+    }
+  ]
+}

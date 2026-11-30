@@ -37,8 +37,13 @@ export function normalizeFactSheet(f, item) {
   return f;
 }
 
+export const MIN_NEW = 3;
+
 export async function extractFactSheet(item, cfg) {
   if (item.kind === 'submission' && item.factSheet) return normalizeFactSheet({ ...item.factSheet }, item);
-  const f = parseJson(await ask(cfg.model, SYSTEM, JSON.stringify(item)));
+  // Facts we have already published about this company: the model must bring new ones or none.
+  const input = item.prior?.length ? { ...item, alreadyPublished: item.prior } : item;
+  const sys = item.prior?.length ? SYSTEM + `\n- alreadyPublished lists facts HD Point has already reported about this company. Do not repeat any of them, even reworded. Use only facts that are new in the input (new products, figures, dates, places, people, partners, prices). If the input has fewer than ${MIN_NEW} new facts, return claims: [].` : SYSTEM;
+  const f = parseJson(await ask(cfg.model, sys, JSON.stringify(input)));
   return normalizeFactSheet(f, item);
 }

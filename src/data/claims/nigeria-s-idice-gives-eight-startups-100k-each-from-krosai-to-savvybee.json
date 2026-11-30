@@ -1,0 +1,80 @@
+{
+  "slug": "nigeria-s-idice-gives-eight-startups-100k-each-from-krosai-to-savvybee",
+  "title": "Nigeria's iDICE gives eight startups $100K each, from KrosAI to SavvyBee",
+  "type": "funding",
+  "topic": "startups",
+  "region": "Nigeria",
+  "date": "2026-11-30T23:49:40.559Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 19 November 2026, Nigeria's federal government selected eight startups for the iDICE Startup Bridge equity programme.",
+      "sourceUrl": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "Each startup receives $100,000 (about ₦134 million) plus growth and investor-readiness support.",
+      "value": 100000,
+      "unit": "dollars",
+      "label": "Equity per startup",
+      "sourceUrl": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "The cohort's equity pot is ₦1.07 billion, funded through the Growth Lab of the Bank of Industry-led iDICE programme.",
+      "value": 1.07,
+      "unit": "billion naira",
+      "label": "Cohort equity pot",
+      "sourceUrl": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "The eight startups are godash (last-mile logistics), Telios (energy), Vantrace (regulatory technology), KrosAI (artificial intelligence), Leaflet (agritech), Lenol (mobility), 360gadgetsafrica (e-commerce) and SavvyBee (fintech).",
+      "sourceUrl": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "The African Development Bank, Agence Française de Développement and the Islamic Development Bank co-finance iDICE, and the Bank of Industry runs it.",
+      "sourceUrl": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "iDICE is a $617 million initiative that targets at least 226 startups.",
+      "value": 617,
+      "unit": "million dollars",
+      "label": "iDICE programme size",
+      "sourceUrl": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "Founders began onboarding sessions in Lagos.",
+      "sourceUrl": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "iDICE national coordinator Ife Adebayo said each founder earned a place through a rigorous and transparent process.",
+      "sourceUrl": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c9",
+      "text": "Nigerian startups raised $635 million in the first nine months of 2026, more than double the same period of 2025.",
+      "sourceUrl": "https://nairametrics.com/2026/10/21/nigeria-reclaims-africas-startup-funding-lead-as-investments-rise-to-635-million/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the Dealroom report",
+      "url": "https://dealroom.co/news/174323-nigeria-backs-eight-startups-with-100k-each-in-idice-equity-push/"
+    }
+  ]
+}

@@ -15,7 +15,8 @@ export const PLAIN = `Write like a careful reporter, not a chatbot:
 - Use is, are and has instead of "serves as", "stands as", "boasts", "features".
 - No inflated significance ("marks a pivotal moment", "testament to", "the future looks bright"), no unnamed experts, no sales language ("nestled", "stunning", "renowned", "cutting-edge").
 - Do not group things in threes unless there are exactly three. Vary sentence length. No bold labels inside paragraphs, no emojis.
-- End each section on its last concrete fact.`;
+- End each section on its last concrete fact.
+- Do not repeat yourself. Cite each claim in one body section only; never restate the same figure or sentence in two sections. The key takeaways may summarise, but in different words. A short post with five distinct facts beats a long one that circles one fact.`;
 
 export const CTA_RULES = `Calls to action: the fact sheet may list "ctas" (real links found on the company's pages, such as Try it, Get started, Pricing, Download, Book a demo). Do not write links or calls to action in the body; the site adds the CTA buttons from the fact sheet.`;
 

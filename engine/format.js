@@ -14,6 +14,10 @@ export function formatFigure(value, unit = '') {
   if (sm) { scale = SCALE[sm[1]]; u = u.slice(sm[0].length); }
   const original = String(unit || '').trim().replace(/^(thousand|million|billion|trillion)\b\s*/i, '');
   const cur = CURRENCY[u];
+  if (cur && !scale && Math.abs(value) >= 1000) {          // $100,000 -> $100K, $2,500,000 -> $2.5M
+    const [d, s2] = Math.abs(value) >= 1e9 ? [1e9, 'B'] : Math.abs(value) >= 1e6 ? [1e6, 'M'] : [1e3, 'K'];
+    return { figure: cur + num(value / d) + s2, rest: '' };
+  }
   if (cur) return { figure: cur + num(value) + scale, rest: '' };
   if (/^[a-z]{3}$/.test(u) && u === u.toLowerCase() && original === original.toUpperCase()) return { figure: original + ' ' + num(value) + scale, rest: '' }; // AED 2.5M
   return { figure: num(value) + scale, rest: original };
@@ -21,8 +25,11 @@ export function formatFigure(value, unit = '') {
 
 export const figureText = (value, unit) => { const { figure, rest } = formatFigure(value, unit); return rest ? `${figure} ${rest}` : figure; };
 
-// Splits a formatted figure around its number, for count-up animations: $635M -> { prefix: '$', suffix: 'M' }.
+// Splits a formatted figure around its number, for count-up animations: $635M -> { prefix: '$', count: 635, suffix: 'M' }.
 export function figureParts(value, unit) {
-  const { figure, rest } = formatFigure(value, unit), n = num(value), i = figure.indexOf(n);
-  return { figure, rest, prefix: i > 0 ? figure.slice(0, i) : '', suffix: i >= 0 ? figure.slice(i + n.length) : '', decimals: Number.isInteger(value) ? 0 : String(value).split('.')[1].length };
+  const { figure, rest } = formatFigure(value, unit);
+  const m = figure.match(/^(.*?)(-?[\d,]+(?:\.\d+)?)(.*)$/);
+  if (!m) return { figure, rest, prefix: '', suffix: '', count: value, decimals: 0 };
+  const count = Number(m[2].replace(/,/g, ''));
+  return { figure, rest, prefix: m[1], suffix: m[3], count, decimals: (m[2].split('.')[1] || '').length };
 }

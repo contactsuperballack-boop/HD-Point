@@ -10,6 +10,13 @@ const today = new Date().toISOString().slice(0, 10);
 const upcoming = (events as any[])
   .filter((e) => (e.endDate ?? e.date) >= today)
   .sort((a, b) => a.date.localeCompare(b.date));
+// "28 to 29 Jan 2027" when both days share a month, else the full dates.
+const when = (e) => {
+  if (!e.endDate || e.endDate === e.date) return fmtDate(new Date(e.date));
+  const a = new Date(e.date), b = new Date(e.endDate);
+  return a.getUTCMonth() === b.getUTCMonth() && a.getUTCFullYear() === b.getUTCFullYear()
+    ? `${a.getUTCDate()} to ${fmtDate(b)}` : `${fmtDate(a)} to ${fmtDate(b)}`;
+};
 const safe = (u: string) => (/^https?:\/\//.test(u) ? u : undefined);
 ---
 <Base title="Events" description="Upcoming AI and startup events in Nigeria and across Africa.">
@@ -21,7 +28,7 @@ const safe = (u: string) => (/^https?:\/\//.test(u) ? u : undefined);
     <ul class="eventlist">
       {upcoming.map((e) => (
         <li class="event">
-          <time datetime={e.date}>{fmtDate(new Date(e.date))}{e.endDate && e.endDate !== e.date ? ` to ${fmtDate(new Date(e.endDate))}` : ''}</time>
+          <time datetime={e.date}>{when(e)}</time>
           <div>
             <h2>{safe(e.url) ? <a href={safe(e.url)} rel="noopener noreferrer">{e.title}</a> : e.title}</h2>
             <p>{[e.format, [e.city, e.country].filter(Boolean).join(', ')].filter(Boolean).join(', ')}</p>
