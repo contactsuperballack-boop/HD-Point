@@ -1,0 +1,75 @@
+{
+  "slug": "allenai-releases-olmicro-language-models-on-november-30-2026",
+  "title": "Allenai releases Olmicro language models on November 30, 2026",
+  "type": "model_launch",
+  "topic": "ai",
+  "region": "United States",
+  "date": "2026-11-30T18:02:42.490Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On November 30, 2026, the organization released Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters.",
+      "value": 5,
+      "unit": "models",
+      "label": "open base models suite",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "All five Olmicro models support context lengths of up to 64K tokens, and their hybrid architecture reduces the memory required to work with long inputs.",
+      "value": 64,
+      "unit": "thousand tokens",
+      "label": "maximum context length",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "Olmicro models share a hybrid architecture that combines 80 percent recurrent Gated DeltaNet layers with 20 percent full-attention layers.",
+      "value": 80,
+      "unit": "percent",
+      "label": "recurrent Gated DeltaNet layers",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Pretraining our smallest model, Olmicro 275M, takes about a day on a single eight-GPU NVIDIA B300 node.",
+      "value": 1,
+      "unit": "days",
+      "label": "Olmicro 275M pretraining time",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Training Olmicro 2.7B takes about a week on 16 such nodes.",
+      "value": 1,
+      "unit": "weeks",
+      "label": "Olmicro 2.7B training time",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "Olmicro 2.7B averages 56.5 across OlmoBaseEval's five task clusters, roughly matching SmolLM3 3B at 56.7 while using less than half the training tokens.",
+      "value": 56.5,
+      "unit": "score",
+      "label": "Olmicro 2.7B evaluation average",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "At 65,536 tokens, we estimate that Olmicro 2.7B requires just 1.55 gibibytes of context memory, roughly a fifth of what an equivalent all-attention model would require.",
+      "value": 1.55,
+      "unit": "gibibytes",
+      "label": "Olmicro 2.7B context memory",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": []
+}
