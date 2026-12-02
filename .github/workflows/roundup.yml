@@ -1,0 +1,40 @@
+name: Roundups
+on:
+  schedule:
+    - cron: '30 6 * * *'    # daily briefing, 07:30 Lagos
+    - cron: '0 7 * * 5'     # weekly roundup, Fridays 08:00 Lagos
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: 'daily or weekly'
+        default: 'daily'
+permissions:
+  contents: write
+concurrency:
+  group: roundup
+  cancel-in-progress: false
+jobs:
+  roundup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the roundup
+        env:
+          INPUT_KIND: ${{ github.event.inputs.kind }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          KIND="$INPUT_KIND"
+          if [ -z "$KIND" ]; then if [ "$SCHEDULE" = "0 7 * * 5" ]; then KIND=weekly; else KIND=daily; fi; fi
+          node engine/roundup.js "$KIND"
+      - name: Commit
+        run: |
+          git config user.name "blog-bot"
+          git config user.email "blog-bot@users.noreply.github.com"
+          git add -A src/content public/assets
+          if git diff --cached --quiet; then echo "No new roundup."; exit 0; fi
+          git commit -m "Add roundup"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push

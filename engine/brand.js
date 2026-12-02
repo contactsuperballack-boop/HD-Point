@@ -3,7 +3,7 @@ import fs from 'node:fs';
 export const SITE_NAME = JSON.parse(fs.readFileSync('config.json', 'utf8')).siteName ?? 'HD Point';
 
 export const TOPIC_LABEL = { ai: 'AI', innovation: 'Innovation', climate: 'Climate', lifestyle: 'Lifestyle', startups: 'Startups' };
-export const TYPE_LABEL = { model_launch: 'Model launch', product_launch: 'Product launch', startup_feature: 'Startup feature', funding: 'Funding', skills_guide: 'Skills guide', local_news: 'Local news', research: 'Research', ecosystem: 'Landscape' };
+export const TYPE_LABEL = { model_launch: 'Model launch', product_launch: 'Product launch', startup_feature: 'Startup feature', funding: 'Funding', skills_guide: 'Skills guide', local_news: 'Local news', research: 'Research', ecosystem: 'Landscape', roundup: 'Roundup' };
 
 // The HD Point monogram (same geometry as brand/build_logo.py), for use inside generated SVGs.
 // 116 x 100 units. `h` is the height you want it drawn at.

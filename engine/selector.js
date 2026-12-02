@@ -1,14 +1,15 @@
+import { chartKind, reelFigures } from './motion.js';
 // Deterministic: picks assets by story type AND by whether the data can support them.
 // Order = priority. Only `maxExtraAssets` non-hero assets are kept per post, so posts don't get every format.
 const PREFERRED = {
-  model_launch:   ['hero', 'deck', 'chart', 'embed', 'report'],
-  product_launch: ['hero', 'infographic', 'deck', 'embed'],
-  startup_feature:['hero', 'infographic', 'deck', 'embed', 'flashcards'],
-  funding:        ['hero', 'infographic', 'report', 'chart'],
+  model_launch:   ['hero', 'motion', 'deck', 'chart', 'embed', 'report'],
+  product_launch: ['hero', 'motion', 'chart', 'infographic', 'deck', 'embed'],
+  startup_feature:['hero', 'motion', 'chart', 'infographic', 'deck', 'embed', 'flashcards'],
+  funding:        ['hero', 'chart', 'motion', 'infographic', 'report'],
   skills_guide:   ['hero', 'flashcards', 'deck'],
-  local_news:     ['hero', 'embed', 'infographic'],
-  research:       ['hero', 'report', 'chart', 'flashcards', 'infographic'],
-  ecosystem:      ['hero', 'chart', 'infographic', 'report', 'deck']
+  local_news:     ['hero', 'chart', 'motion', 'embed', 'infographic'],
+  research:       ['hero', 'chart', 'motion', 'report', 'flashcards', 'infographic'],
+  ecosystem:      ['hero', 'chart', 'motion', 'infographic', 'report', 'deck']
 };
 
 export function chartable(f) {
@@ -21,7 +22,8 @@ export function chartable(f) {
 export function selectAssets(f, cfg) {
   const ok = a => {
     if (!cfg.assets[a]) return false;
-    if (a === 'chart') return !!chartable(f);
+    if (a === 'chart') return !!chartKind(f);
+    if (a === 'motion') return reelFigures(f).length >= 2;
     if (a === 'flashcards') return (f.flashcards || []).length >= 3;
     if (a === 'embed') return !!f.embedUrl;
     if (a === 'deck') return f.claims.length >= 4;

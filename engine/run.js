@@ -6,6 +6,7 @@ import { selectAssets } from './selector.js';
 import { draftArticle } from './draft.js';
 import { runQa } from './qa.js';
 import { publish, slugify, POSTS_DIR } from './publish.js';
+import { gatherMedia } from './media.js';
 import { missingCredentials, provider } from './llm.js';
 
 const cfg = JSON.parse(fs.readFileSync('config.json', 'utf8'));
@@ -72,6 +73,7 @@ for (const item of items) {
     if (errs.length) { console.log('SKIP (bad fact sheet):', errs.join('; ')); if (!mock) { archive(item, 'rejected', errs.join('\n')); discard(item); } if (isFeed(item)) seenUrls.add(normalizeUrl(item.url)); continue; }
     if (seen.has(slugify(f.title))) { console.log('SKIP (duplicate):', f.title); if (!mock) { archive(item, 'processed'); discard(item); } if (isFeed(item)) seenUrls.add(normalizeUrl(item.url)); continue; }
     const assets = selectAssets(f, cfg);
+    Object.assign(f, await gatherMedia(item, f, cfg, slugify(f.title), mock));
     const draft = await draftArticle(f, cfg, mock);
     f.dek = draft.dek;
     const qa = runQa(f, draft.body, cfg, draft.dek);
