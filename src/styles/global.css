@@ -362,3 +362,21 @@
 .fw__post { font-size: .78rem; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: .3rem; }
 table.data td.num, table.data th.num { text-align: right; font-variant-numeric: tabular-nums; }
 table.data td.nowrap { white-space: nowrap; }
+
+/* Photos, official videos and related posts */
+.prose .photo { margin: 1.5rem 0; }
+.prose .photo img { width: 100%; height: auto; border-radius: 10px; display: block; background: #141923; }
+.prose .photo figcaption { margin-top: .5rem; font-size: .8rem; color: var(--muted, #5b6478); }
+.prose .photo figcaption a { text-decoration: underline; }
+.prose a.yt { position: relative; display: block; max-width: 100%; aspect-ratio: 16 / 9; margin: 1rem 0; border-radius: 10px; overflow: hidden; background: #0E1118; text-decoration: none; }
+.prose a.yt img, .prose a.yt iframe { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; object-fit: cover; border: 0; }
+.prose a.yt .yt-play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(14,17,24,.82); box-shadow: 0 0 0 2px rgba(244,246,250,.9) inset; transition: transform .2s; }
+.prose a.yt .yt-play::after { content: ''; position: absolute; left: 26px; top: 19px; border-style: solid; border-width: 13px 0 13px 21px; border-color: transparent transparent transparent #F4F6FA; }
+.prose a.yt:hover .yt-play { transform: scale(1.08); }
+.prose a.yt .yt-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.5rem .9rem .7rem; font-size: .85rem; color: #F4F6FA; background: linear-gradient(transparent, rgba(14,17,24,.9)); }
+.related { margin: 2.5rem 0 1rem; padding-top: 1.25rem; border-top: 1px solid #C9CDE0; }
+.related h2 { font-size: 1rem; margin: 0 0 .75rem; }
+.related ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
+.related a { font-weight: 600; text-decoration: none; }
+.related a:hover { text-decoration: underline; }
+.related small { display: block; color: #5b6478; font-weight: 400; }

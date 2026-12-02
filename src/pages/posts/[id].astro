@@ -28,6 +28,11 @@ const d = post.data;
 // Social previews need a PNG; export.py creates it. Only reference it if it exists.
 const ogImage = fs.existsSync(`public/assets/${post.id}/hero.png`) ? `/assets/${post.id}/hero.png` : undefined;
 const fixes = (corrections as any[]).filter((c) => c.slug === post.id).sort((a, b) => b.date.localeCompare(a.date));
+// Related posts: same topic first, then same country, newest first, from the last 45 days. Never the post itself or a roundup of itself.
+const all = await visiblePosts();
+const country = (r: string) => (r || '').split(',').pop()!.trim();
+const near = all.filter((p) => p.id !== post.id && p.data.type !== 'roundup' && Math.abs(p.data.date.valueOf() - d.date.valueOf()) < 45 * 864e5);
+const related = [...near.filter((p) => p.data.topic === d.topic), ...near.filter((p) => p.data.topic !== d.topic && d.region && country(p.data.region) === country(d.region))].slice(0, 3);
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'NewsArticle', headline: d.title, description: d.summary, datePublished: d.date.toISOString(),
   publisher: { '@type': 'Organization', name: cfg.siteName, ...(Astro.site ? { logo: { '@type': 'ImageObject', url: abs('/brand/logo.png') } } : {}) },
@@ -54,12 +59,29 @@ const jsonLd = {
     <KeyFigures figures={figures} company={company} />
     <div class="prose"><Content /></div>
     <PostCtas ctas={d.ctas} company={company} sourceUrl={firstSource} variant="box" />
+    {related.length > 0 && (
+      <aside class="related" aria-labelledby="related-h">
+        <h2 id="related-h">Also on HD Point</h2>
+        <ul>{related.map((p) => <li><a href={`/posts/${p.id}/`}>{p.data.title}</a><small>{topicLabel(p.data.topic)}, {p.data.region || 'Africa'}, {fmtDate(p.data.date)}</small></li>)}</ul>
+      </aside>
+    )}
     <p><button type="button" class="share" data-title={d.title}>Share this post</button></p>
   </article>
   <Newsletter place="post" />
   <script is:inline>
     // Show the closing call to action right after the article body, above the Sources list.
     (function () { var box = document.querySelector('.cta-box'), src = document.querySelector('.prose h2#sources'); if (box && src) src.parentNode.insertBefore(box, src); })();
+    // Official videos load only when clicked: no YouTube cookies or tracking until the reader chooses to play.
+    document.querySelectorAll('a.yt').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&rel=0';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = a.textContent;
+        a.replaceChildren(f); a.removeAttribute('href');
+      });
+    });
     document.querySelectorAll('.share').forEach(function (b) {
       b.addEventListener('click', function () {
         var u = location.href, t = b.dataset.title;

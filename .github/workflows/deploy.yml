@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
   workflow_run:                      # pushes made with GITHUB_TOKEN don't trigger `push`, so chain after the generator and after approvals
-    workflows: ["Generate posts", "Approve posts"]
+    workflows: ["Generate posts", "Approve posts", "Roundups"]
     types: [completed]
   workflow_dispatch:
 permissions:

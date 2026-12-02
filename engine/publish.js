@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { barChart, heroCard, thumbCard, flashcardsMd, embedMd } from './assets.js';
+import { heroCard, thumbCard, flashcardsMd, embedMd } from './assets.js';
 import { deckHtml } from './deck.js';
 import { infographic } from './infographic.js';
 import { reportHtml } from './report.js';
@@ -7,6 +7,7 @@ import { autoPublishStatus } from './gate.js';
 import { styleFor } from './styles.js';
 import { openLink } from './icons.js';
 import { figureText } from './format.js';
+import { autoChart, motionReel } from './motion.js';
 
 export const slugify = t => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70);
 export const POSTS_DIR = 'src/content/posts';
@@ -31,12 +32,14 @@ export function publish(f, article, assetList, qa, cfg) {
     const topNum = f.claims.find(c => typeof c.value === 'number');
     body += `![${topNum ? q(`Key figure: ${figureText(topNum.value, topNum.unit)}${topNum.label ? ', ' + topNum.label : ''}`) : ''}](/assets/${slug}/thumb.svg)\n\n`;
   }
+  if (f.photo) body += `<figure class="photo"><img src="/assets/${slug}/photo.jpg" alt="${q('Photo of ' + f.photo.place)}" loading="lazy" width="1200" height="800"><figcaption>${q(f.photo.place)}. Photo by ${q(f.photo.artist)}, ${q(f.photo.licence)}, <a href="${q(f.photo.page)}" rel="noopener" target="_blank">via Wikimedia Commons</a>.</figcaption></figure>\n\n`;
   body += article.replace(/\[(c\d+)\]/g, (_, id) => `[[${id}]](#src-${id})`) + '\n\n';
   if (assetList.includes('infographic')) {
     fs.writeFileSync(`${dir}/infographic.svg`, infographic(f));
     body += `![${alt}](/assets/${slug}/infographic.svg)\n\n<p class="asset-actions">${openLink(`/assets/${slug}/infographic.svg`, 'infographic')}<!--dl:infographic--></p>\n\n`;
   }
-  if (assetList.includes('chart')) { fs.writeFileSync(`${dir}/chart.svg`, barChart(f)); body += `![Chart](/assets/${slug}/chart.svg)\n\n`; }
+  if (assetList.includes('chart')) { const svg = autoChart(f); if (svg) { fs.writeFileSync(`${dir}/chart.svg`, svg); body += `![Chart of the figures in this post](/assets/${slug}/chart.svg)\n\n`; } }
+  if (assetList.includes('motion')) { const svg = motionReel(f); if (svg) { fs.writeFileSync(`${dir}/motion.svg`, svg); body += `![Key figures from this post, animated](/assets/${slug}/motion.svg)\n\n`; } }
   if (assetList.includes('deck')) {
     fs.writeFileSync(`${dir}/deck.html`, deckHtml(f));
     body += `## Slide deck\n\n<iframe src="/assets/${slug}/deck.html" title="Slide deck: ${q(f.title)}" loading="lazy" style="width:100%;aspect-ratio:16/9;border:1px solid #C9CDE0"></iframe>\n\n<p class="asset-actions">${openLink(`/assets/${slug}/deck.html`, 'slide deck')}</p>\n\n`;
@@ -45,7 +48,8 @@ export function publish(f, article, assetList, qa, cfg) {
     fs.writeFileSync(`${dir}/report.html`, reportHtml(f));
     body += `## Full report\n\n[Open the report](/assets/${slug}/report.html). Use the button on that page to print or save it as a PDF. <!--dl:report-->\n\n`;
   }
-  if (assetList.includes('embed')) body += embedMd(f) + '\n\n';
+  if (assetList.includes('embed') && !(f.videos || []).length) body += embedMd(f) + '\n\n';
+  if ((f.videos || []).length) body += `## Watch\n\n` + f.videos.map(v => `<a class="yt" href="${v.url}" data-yt="${v.id}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt-play" aria-hidden="true"></span><span class="yt-cap">${q(v.title)}${v.channel ? ' · ' + q(v.channel) : ''}</span></a>`).join('\n') + '\n\n';
   if (assetList.includes('flashcards')) body += `## Flashcards\n${flashcardsMd(f)}\n\n`;
   body += `## Sources\n` + f.claims.map(c => `- <span id="src-${c.id}">[${c.id}]</span> ${c.basis === 'verified' ? 'Verified' : 'Company-stated'}: ${c.sourceUrl}`).join('\n') + '\n\n*AI-assisted. Every claim above is linked to a source.*\n';
   const verified = f.claims.filter(c => c.basis === 'verified').length;
