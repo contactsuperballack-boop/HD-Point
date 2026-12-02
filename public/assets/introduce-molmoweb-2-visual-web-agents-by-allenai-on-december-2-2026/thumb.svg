@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Inter,Arial,sans-serif">
+<defs><radialGradient id="tb" cx="72%" cy="0%" r="95%"><stop offset="0" stop-color="#2C3347"/><stop offset="1" stop-color="#0E1118"/></radialGradient><linearGradient id="tc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F6FA"/><stop offset="1" stop-color="#7D889F"/></linearGradient><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F6FA"/><stop offset="1" stop-color="#8D97AE"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#tb)"/><rect width="10" height="630" fill="url(#tc)"/>
+<circle cx="920" cy="300" r="160" fill="none" stroke="#2A3243" stroke-width="30"/><path d="M920 140A160 160 0 0 1 959.8 455.0" fill="none" stroke="url(#tg)" stroke-width="30" stroke-linecap="round"/><text x="920" y="314" font-size="40" font-weight="700" fill="#DDE3EF" text-anchor="middle">46%</text>
+<rect x="72" y="70" width="36" height="4" fill="#DDE3EF"/><text x="122" y="80" font-size="22" fill="#A5AEC0" letter-spacing="3">MODEL LAUNCH  ·  GLOBAL</text>
+<text x="66" y="370" font-size="200" font-weight="800" fill="#F4F6FA" letter-spacing="-4">46%</text><text x="72" y="440" font-size="30" fill="#A5AEC0">Odysseys task completion</text><text x="72" y="478" font-size="30" fill="#A5AEC0">rate</text>
+<line x1="72" y1="540" x2="1128" y2="540" stroke="#2A3243" stroke-width="2"/>
+<text x="72" y="588" font-size="22" fill="#A5AEC0" letter-spacing="2">AI</text>
+<text x="1078" y="590" font-size="26" font-weight="700" fill="#DDE3EF" text-anchor="end">HD Point</text><g transform="translate(1090 562) scale(0.36)"><g fill="none" stroke="#DDE3EF" stroke-width="14"><path d="M10 0V100"/><path d="M54 0V100"/><path d="M54 7H66A43 43 0 0 1 66 93H54"/><path d="M10 50H54"/></g><circle cx="32" cy="50" r="5.4" fill="#C7CFDD"/></g>
+</svg>

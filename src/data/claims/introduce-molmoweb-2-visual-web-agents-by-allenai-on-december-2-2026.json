@@ -1,0 +1,72 @@
+{
+  "slug": "introduce-molmoweb-2-visual-web-agents-by-allenai-on-december-2-2026",
+  "title": "Introduce MolmoWeb 2 visual web agents by AllenAI on December 2, 2026",
+  "type": "model_launch",
+  "topic": "ai",
+  "region": "Global",
+  "date": "2026-12-02T23:58:02.170Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "AllenAI introduced MolmoWeb 2 on December 2, 2026, as a family of visual web agents handling long-horizon browsing tasks.",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "MolmoWeb 2 27B perfectly completes 46.0% of complex browsing tasks on Odysseys.",
+      "value": 46,
+      "unit": "percent",
+      "label": "Odysseys task completion rate",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "MolmoWeb 2 27B refuses 95.5% of harmful requests on WebTailBench-Refusals.",
+      "value": 95.5,
+      "unit": "percent",
+      "label": "WebTailBench-Refusals refusal rate",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "MolmoWebMix 2 contains about 34,000 browsing trajectories in total.",
+      "value": 34000,
+      "unit": "browsing trajectories",
+      "label": "MolmoWebMix 2 dataset size",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Task success on Online-Mind2Web for the 27B model rose from 64.8% after supervised fine-tuning to 75.3% after reinforcement learning.",
+      "value": 75.3,
+      "unit": "percent",
+      "label": "Online-Mind2Web task success rate",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "The 4B model reaches 60.3% task success on Online-Mind2Web.",
+      "value": 60.3,
+      "unit": "percent",
+      "label": "4B model Online-Mind2Web task success",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "On WebVoyager, the 27B model scores 94.2%.",
+      "value": 94.2,
+      "unit": "percent",
+      "label": "WebVoyager score",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": []
+}

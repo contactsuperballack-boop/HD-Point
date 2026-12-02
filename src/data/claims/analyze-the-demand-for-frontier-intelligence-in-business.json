@@ -1,0 +1,30 @@
+{
+  "slug": "analyze-the-demand-for-frontier-intelligence-in-business",
+  "title": "Analyze the demand for frontier intelligence in business",
+  "type": "research",
+  "topic": "ai",
+  "region": "",
+  "date": "2026-12-02T23:57:51.211Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Between April 20 and November 22, weekly frontier-model requests per active business user increased 3.5x, while overall requests per active user increased 1.4x.",
+      "value": 3.5,
+      "unit": "x",
+      "label": "frontier model request increase",
+      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "Across the 19 studied departments, the correlation between capability growth and usage growth was 0.34.",
+      "value": 0.34,
+      "unit": "correlation",
+      "label": "capability and usage correlation",
+      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}

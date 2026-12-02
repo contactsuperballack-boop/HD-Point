@@ -85,5 +85,37 @@
     ],
     "warnings": [],
     "at": "2026-12-02T00:54:28.969Z"
+  },
+  {
+    "slug": "analyze-the-demand-for-frontier-intelligence-in-business",
+    "qaPass": false,
+    "fails": [
+      "needs 2 distinct source(s), has 1"
+    ],
+    "warnings": [],
+    "at": "2026-12-02T23:57:51.211Z"
+  },
+  {
+    "slug": "nigeria-begins-1-6bn-fibre-rollout-in-katsina",
+    "qaPass": false,
+    "fails": [
+      "needs 2 distinct source(s), has 1",
+      "number not in fact sheet: 2",
+      "uncited bullet: - The available evidence covers the proj",
+      "uncited paragraph 8",
+      "uncited paragraph 10",
+      "banned phrase: groundbreaking"
+    ],
+    "warnings": [],
+    "at": "2026-12-02T23:57:58.228Z"
+  },
+  {
+    "slug": "introduce-molmoweb-2-visual-web-agents-by-allenai-on-december-2-2026",
+    "qaPass": false,
+    "fails": [
+      "needs 2 distinct source(s), has 1"
+    ],
+    "warnings": [],
+    "at": "2026-12-02T23:58:02.170Z"
   }
 ]
