@@ -11,20 +11,6 @@
     "at": "2026-11-29T11:03:50.671Z"
   },
   {
-    "slug": "explore-bassitech-solutions-and-digital-services",
-    "qaPass": false,
-    "fails": [
-      "number not in fact sheet: 3",
-      "number not in fact sheet: 4",
-      "uncited bullet: * The Digital Wings Initiative is a 12-w",
-      "uncited paragraph 3",
-      "uncited paragraph 4",
-      "uncited paragraph 9"
-    ],
-    "warnings": [],
-    "at": "2026-11-29T11:03:59.958Z"
-  },
-  {
     "slug": "vodacom-plans-data-centre-infrastructure-in-kenya",
     "qaPass": false,
     "fails": [
@@ -32,29 +18,6 @@
     ],
     "warnings": [],
     "at": "2026-11-29T14:53:57.556Z"
-  },
-  {
-    "slug": "veltrum-technologies-builds-digital-systems-in-africa",
-    "qaPass": false,
-    "fails": [
-      "number not in fact sheet: 3",
-      "number not in fact sheet: 4",
-      "number not in fact sheet: 5",
-      "number not in fact sheet: 6",
-      "number not in fact sheet: 7",
-      "number not in fact sheet: 8",
-      "number not in fact sheet: 9",
-      "uncited bullet: - Co-founders and team members lead oper"
-    ],
-    "warnings": [],
-    "at": "2026-11-29T14:54:00.669Z"
-  },
-  {
-    "slug": "ignite-operates-as-an-si-native-digital-products-service",
-    "qaPass": true,
-    "fails": [],
-    "warnings": [],
-    "at": "2026-11-29T14:54:03.417Z"
   },
   {
     "slug": "allenai-releases-olmicro-language-models-on-november-30-2026",
@@ -85,37 +48,5 @@
     ],
     "warnings": [],
     "at": "2026-12-02T00:54:28.969Z"
-  },
-  {
-    "slug": "analyze-the-demand-for-frontier-intelligence-in-business",
-    "qaPass": false,
-    "fails": [
-      "needs 2 distinct source(s), has 1"
-    ],
-    "warnings": [],
-    "at": "2026-12-02T23:57:51.211Z"
-  },
-  {
-    "slug": "nigeria-begins-1-6bn-fibre-rollout-in-katsina",
-    "qaPass": false,
-    "fails": [
-      "needs 2 distinct source(s), has 1",
-      "number not in fact sheet: 2",
-      "uncited bullet: - The available evidence covers the proj",
-      "uncited paragraph 8",
-      "uncited paragraph 10",
-      "banned phrase: groundbreaking"
-    ],
-    "warnings": [],
-    "at": "2026-12-02T23:57:58.228Z"
-  },
-  {
-    "slug": "introduce-molmoweb-2-visual-web-agents-by-allenai-on-december-2-2026",
-    "qaPass": false,
-    "fails": [
-      "needs 2 distinct source(s), has 1"
-    ],
-    "warnings": [],
-    "at": "2026-12-02T23:58:02.170Z"
   }
 ]

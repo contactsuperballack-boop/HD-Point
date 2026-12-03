@@ -69,7 +69,8 @@ export async function gatherMedia(item, f, cfg, slug, mock = false) {
   const urls = [f.embedUrl, ...(item.videos || [])].filter(Boolean);
   if (cfg.videos !== false && urls.length) m.videos = await verifyVideos(urls, 2);
   const place = String(f.region || '').trim();
-  if (cfg.photos !== false && !GENERIC.test(place)) {
+  // Only a named place ("Katsina, Nigeria"), never a bare country, so the photo matches the story.
+  if (cfg.photos !== false && place.includes(',') && !GENERIC.test(place.split(',')[0].trim())) {
     const dir = `public/assets/${slug}`; fs.mkdirSync(dir, { recursive: true });
     const p = await commonsPhoto(place, `${dir}/photo.jpg`);
     if (p) m.photo = p;

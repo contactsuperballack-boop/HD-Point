@@ -65,7 +65,7 @@ export function publish(f, article, assetList, qa, cfg) {
   fs.mkdirSync('src/data/claims', { recursive: true });
   fs.writeFileSync(`src/data/claims/${slug}.json`, JSON.stringify({ slug, title: f.title, type: f.storyType, topic: f.topic || 'innovation', region: f.region || '', date, sponsored: !!f.sponsored, claims: f.claims.map(({ id, text, value, unit, label, sourceUrl, basis }) => ({ id, text, value, unit, label, sourceUrl, basis })), ctas: f.ctas || [] }, null, 2) + '\n');
   if (!live) {
-    const queue = fs.existsSync('review-queue.json') ? JSON.parse(fs.readFileSync('review-queue.json', 'utf8')) : [];
+    const queue = (fs.existsSync('review-queue.json') ? JSON.parse(fs.readFileSync('review-queue.json', 'utf8')) : []).filter(q => fs.existsSync(`src/content/posts/${q.slug}.md`)); // drop entries for deleted posts
     queue.push({ slug, qaPass: qa.pass, fails: qa.fails, warnings: qa.warnings || [], at: new Date().toISOString() });
     fs.writeFileSync('review-queue.json', JSON.stringify(queue, null, 2));
   }
