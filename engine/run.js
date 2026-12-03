@@ -70,6 +70,12 @@ for (const item of items) {
     const f = await extractFactSheet(item, cfg);
     const errs = validateFactSheet(f);
     if (item.prior && (f.claims || []).length < 3) errs.push('fewer than 3 new facts about an already-covered company');
+    // Too thin to publish: few facts, or fewer independent sources than QA will accept. Skipped instead of padded.
+    if (!mock && !errs.length) {
+      const need = (f.sponsored || f.selfReported) ? cfg.minSourcesPromo : cfg.minSourcesNews, have = new Set((f.claims || []).map(c => c.sourceUrl).filter(Boolean)).size;
+      if ((f.claims || []).length < (cfg.minClaims ?? 4)) errs.push(`only ${(f.claims || []).length} facts, needs ${cfg.minClaims ?? 4}`);
+      else if (have < need) errs.push(`only ${have} source(s), needs ${need}`);
+    }
     if (errs.length) { console.log('SKIP (bad fact sheet):', errs.join('; ')); if (!mock) { archive(item, 'rejected', errs.join('\n')); discard(item); } if (isFeed(item)) seenUrls.add(normalizeUrl(item.url)); continue; }
     if (seen.has(slugify(f.title))) { console.log('SKIP (duplicate):', f.title); if (!mock) { archive(item, 'processed'); discard(item); } if (isFeed(item)) seenUrls.add(normalizeUrl(item.url)); continue; }
     const assets = selectAssets(f, cfg);

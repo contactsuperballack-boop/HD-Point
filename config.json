@@ -284,5 +284,6 @@
       "windowDays": 7
     },
     "autoPublish": true
-  }
+  },
+  "minClaims": 4
 }
