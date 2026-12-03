@@ -1,0 +1,108 @@
+{
+  "slug": "zyvoltis-ev-deploys-smart-ev-charging-infrastructure-in-nigeria",
+  "title": "Zyvoltis EV deploys smart EV charging infrastructure in Nigeria",
+  "type": "startup_feature",
+  "topic": "startups",
+  "region": "Abuja, Lagos, Nigeria",
+  "date": "2026-12-03T05:17:21.106Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Zyvoltis EV deploys, owns, and maintains smart EV charging stations at hotels, malls, and fuel stations across Nigeria.",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "Zyvoltis EV serves Abuja and Lagos alongside 4 more cities.",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "Hosts can earn ₦750K–₦3M/month per location with no upfront investment through Zyvoltis EV.",
+      "value": 3000000,
+      "unit": "naira per month",
+      "label": "monthly host earnings",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Zyvoltis EV achieves 98.6% charger uptime.",
+      "value": 98.6,
+      "unit": "percent",
+      "label": "charger uptime",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Zyvoltis EV projects 150 locations.",
+      "value": 150,
+      "unit": "locations",
+      "label": "projected locations",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "Zyvoltis EV projects over ₦38M in host revenue.",
+      "value": 38000000,
+      "unit": "naira",
+      "label": "projected host revenue",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "Zyvoltis EV operates as West Africa's sole authorized distributor of Jiuroad EV charging hardware as an official exclusive distributor of Jiuroad Corp.",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c8",
+      "text": "Zyvoltis EV CPMS is live now.",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c9",
+      "text": "Under the Fully Managed CaaS model, hosts receive a 15-25% revenue share with ₦0 upfront.",
+      "value": 25,
+      "unit": "percent",
+      "label": "revenue share",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c10",
+      "text": "Under the Co-Investment model, hosts receive a 25-40% revenue share with shared upfront costs.",
+      "value": 40,
+      "unit": "percent",
+      "label": "revenue share",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c11",
+      "text": "Under the Private Ownership model, clients have full purchase with 100% revenue ownership.",
+      "value": 100,
+      "unit": "percent",
+      "label": "revenue ownership",
+      "sourceUrl": "https://zyvoltis.com",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Book a Demo",
+      "url": "https://zyvoltis.com/contact"
+    },
+    {
+      "label": "Explore Zyvoltis EV CPMS",
+      "url": "https://zyvoltis.com/products/charge-network"
+    }
+  ]
+}
