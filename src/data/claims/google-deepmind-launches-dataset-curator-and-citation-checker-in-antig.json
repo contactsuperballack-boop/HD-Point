@@ -1,0 +1,102 @@
+{
+  "slug": "google-deepmind-launches-dataset-curator-and-citation-checker-in-antig",
+  "title": "Google DeepMind launches Dataset Curator and Citation Checker in Antigravity",
+  "type": "product_launch",
+  "topic": "ai",
+  "region": "",
+  "date": "2026-12-03T05:23:39.536Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Gemini 4 Carbon on Google Antigravity achieves high overall accuracy at an average cost of ~$1.05 per paper with spectroscopic performance.",
+      "value": 0.65,
+      "unit": "F1",
+      "label": "Gemini 4 Carbon accuracy",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "Neon performing nearly as well for a fraction of the cost at 0.63 F1, ~$0.38 per paper.",
+      "value": 0.63,
+      "unit": "F1",
+      "label": "Neon performance",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "In 2021, we published RefPlantNLR, a database of 481 experimentally validated plant immune receptors that took a year to compile by hand.",
+      "value": 481,
+      "unit": "receptors",
+      "label": "RefPlantNLR original database size",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "With Dataset Curator, I added 410 receptors in less than a week, fitting the work around travel and meetings: 254 from five years of new papers and 156 from patent filings.",
+      "value": 410,
+      "unit": "receptors",
+      "label": "Added receptors",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "That’s an 85% expansion, bringing the total to 891 and extending coverage to previously unrepresented plant orders.",
+      "value": 85,
+      "unit": "percent",
+      "label": "RefPlantNLR expansion",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "We’ve been using Dataset Curator to expand our existing FoodSeq reference database (3,688 records / 3,618 species) with foods documented to be eaten by humans across peer-reviewed literature and institutional sources.",
+      "value": 3688,
+      "unit": "records",
+      "label": "Original FoodSeq records",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "Soon it was scanning a thousand papers without issue—extracting 18,574 records across 354 sources and adding 7,663 new species, bringing our combined database to 22,262 verified records across 11,281 unique biological species.",
+      "value": 18574,
+      "unit": "records",
+      "label": "Extracted records",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c8",
+      "text": "In our pilot evaluations on 26 development papers (with a view to eventually ingesting the full corpus of 10K papers once we get the extraction process working reliably), Gemini 4 Argon achieved 0.944 recall on primary trait records.",
+      "value": 0.944,
+      "unit": "recall",
+      "label": "Gemini 4 Argon recall",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c9s1",
+      "text": "On attributed-claim verification, Gemini 4 Carbon reached 95.1% precision and 86.0% accuracy.",
+      "value": 95.1,
+      "unit": "percent",
+      "label": "Carbon precision",
+      "sourceUrl": "https://www.techrepublic.com/article/news-google-antigravity-citation-checker-dataset-curator/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c9s2",
+      "text": "For reference-existence checks, Gemini 4 Argon posted 90.2% precision and 70.1% recall.",
+      "value": 90.2,
+      "unit": "percent",
+      "label": "Argon precision",
+      "sourceUrl": "https://www.techrepublic.com/article/news-google-antigravity-citation-checker-dataset-curator/",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": []
+}

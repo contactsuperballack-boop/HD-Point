@@ -48,5 +48,15 @@
     ],
     "warnings": [],
     "at": "2026-12-02T00:54:28.969Z"
+  },
+  {
+    "slug": "google-deepmind-launches-dataset-curator-and-citation-checker-in-antig",
+    "qaPass": false,
+    "fails": [
+      "number not in fact sheet: 0.65",
+      "uncited bullet: - Researchers can use the tools to extra"
+    ],
+    "warnings": [],
+    "at": "2026-12-03T05:23:39.536Z"
   }
 ]
