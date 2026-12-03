@@ -22,8 +22,6 @@ image: "/assets/zyvoltis-ev-deploys-smart-ev-charging-infrastructure-in-nigeria/
 
 ![Key figure: 3,000,000 naira per month, monthly host earnings](/assets/zyvoltis-ev-deploys-smart-ev-charging-infrastructure-in-nigeria/thumb.svg)
 
-<figure class="photo"><img src="/assets/zyvoltis-ev-deploys-smart-ev-charging-infrastructure-in-nigeria/photo.jpg" alt="Photo of Abuja, Lagos, Nigeria" loading="lazy" width="1200" height="800"><figcaption>Abuja, Lagos, Nigeria. Photo by Diliff, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Montreal_Twilight_Panorama_2006.jpg" rel="noopener" target="_blank">via Wikimedia Commons</a>.</figcaption></figure>
-
 > **Key takeaways**
 > - Zyvoltis EV deploys, owns, and maintains smart EV charging stations at hotels, malls, and fuel stations across Nigeria [[c1]](#src-c1).
 > - Hosts can earn ₦750K–₦3M/month per location with no upfront investment through Zyvoltis EV [[c3]](#src-c3).

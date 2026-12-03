@@ -36,11 +36,15 @@ export async function verifyVideos(urls, max = 2, fetchFn = fetch) {
 export const licenceOk = s => /^(public domain|pd\b|cc0|cc[ -]by(-sa)?[ -]\d(\.\d)?)/i.test(String(s || '').trim()) && !/-(nc|nd)\b/i.test(String(s));
 const plain = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
 
-export function pickCommons(pages) {
+export function pickCommons(pages, place = '') {
+  const city = String(place).split(',')[0].trim().toLowerCase();
   for (const p of Object.values(pages || {}).sort((a, b) => (a.index || 0) - (b.index || 0))) {
     const ii = p.imageinfo?.[0]; if (!ii) continue;
     const m = ii.extmetadata || {}, licence = plain(m.LicenseShortName?.value), artist = plain(m.Artist?.value);
-    if (ii.mime !== 'image/jpeg' || (ii.width || 0) < 1000 || ii.width < ii.height) continue;
+    if (ii.mime !== 'image/jpeg' || (ii.width || 0) < 1000 || ii.width < ii.height || ii.width / ii.height > 2.2) continue;
+    // The place must be named in the file title, description or categories, or the photo may show somewhere else entirely.
+    const about = (plain(p.title) + ' ' + plain(m.ImageDescription?.value) + ' ' + plain(m.Categories?.value)).toLowerCase();
+    if (city && !about.includes(city)) continue;
     if (!licenceOk(licence) || !artist || !ii.thumburl) continue;
     return { thumb: ii.thumburl, page: ii.descriptionurl, artist: artist.slice(0, 80), licence, title: plain(p.title).replace(/^File:/, '').replace(/\.\w+$/, '') };
   }
@@ -52,7 +56,7 @@ export async function commonsPhoto(place, destFile, fetchFn = fetch) {
     const q = new URLSearchParams({ action: 'query', format: 'json', generator: 'search', gsrnamespace: '6', gsrsearch: `${place} skyline OR cityscape OR street filetype:bitmap`, gsrlimit: '12', prop: 'imageinfo', iiprop: 'url|extmetadata|size|mime', iiurlwidth: '1200', origin: '*' });
     const r = await fetchFn('https://commons.wikimedia.org/w/api.php?' + q, { signal: AbortSignal.timeout(15000), headers: { 'user-agent': 'HDPoint/1.0 (info.hdpoint@gmail.com)' } });
     if (!r.ok) return null;
-    const pick = pickCommons((await r.json()).query?.pages); if (!pick) return null;
+    const pick = pickCommons((await r.json()).query?.pages, place); if (!pick) return null;
     const img = await fetchFn(pick.thumb, { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'HDPoint/1.0 (info.hdpoint@gmail.com)' } });
     if (!img.ok) return null;
     const buf = Buffer.from(await img.arrayBuffer());
@@ -70,7 +74,7 @@ export async function gatherMedia(item, f, cfg, slug, mock = false) {
   if (cfg.videos !== false && urls.length) m.videos = await verifyVideos(urls, 2);
   const place = String(f.region || '').trim();
   // Only a named place ("Katsina, Nigeria"), never a bare country, so the photo matches the story.
-  if (cfg.photos !== false && place.includes(',') && !GENERIC.test(place.split(',')[0].trim())) {
+  if (cfg.photos !== false && place.split(',').length === 2 && !GENERIC.test(place.split(',')[0].trim())) {
     const dir = `public/assets/${slug}`; fs.mkdirSync(dir, { recursive: true });
     const p = await commonsPhoto(place, `${dir}/photo.jpg`);
     if (p) m.photo = p;
