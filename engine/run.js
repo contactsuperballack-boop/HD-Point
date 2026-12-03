@@ -7,6 +7,7 @@ import { draftArticle } from './draft.js';
 import { runQa } from './qa.js';
 import { publish, slugify, POSTS_DIR } from './publish.js';
 import { gatherMedia } from './media.js';
+import { findSecondSources, thinReason } from './corroborate.js';
 import { missingCredentials, provider } from './llm.js';
 
 const cfg = JSON.parse(fs.readFileSync('config.json', 'utf8'));
@@ -67,15 +68,16 @@ for (const item of items) {
       const text = await fetchArticleText(item.url);
       if (text.length > (item.summary || '').length + 300) item.text = text;
     }
-    const f = await extractFactSheet(item, cfg);
+    let f = await extractFactSheet(item, cfg);
+    // One outlet is not enough for news: look for a second outlet on the same event and extract again with both.
+    if (!mock && isFeed(item) && !(f.sponsored || f.selfReported) && thinReason(f, cfg) && cfg.secondSources !== false) {
+      const extra = await findSecondSources(item, cfg);
+      if (extra.length) { item.extraSources = extra; f = await extractFactSheet(item, cfg); console.log(`Second source(s) for "${item.title}":`, extra.map(e => e.source).join(', ')); }
+    }
     const errs = validateFactSheet(f);
     if (item.prior && (f.claims || []).length < 3) errs.push('fewer than 3 new facts about an already-covered company');
     // Too thin to publish: few facts, or fewer independent sources than QA will accept. Skipped instead of padded.
-    if (!mock && !errs.length) {
-      const need = (f.sponsored || f.selfReported) ? cfg.minSourcesPromo : cfg.minSourcesNews, have = new Set((f.claims || []).map(c => c.sourceUrl).filter(Boolean)).size;
-      if ((f.claims || []).length < (cfg.minClaims ?? 4)) errs.push(`only ${(f.claims || []).length} facts, needs ${cfg.minClaims ?? 4}`);
-      else if (have < need) errs.push(`only ${have} source(s), needs ${need}`);
-    }
+    if (!mock && !errs.length) { const why = thinReason(f, cfg); if (why) errs.push(why); }
     if (errs.length) { console.log('SKIP (bad fact sheet):', errs.join('; ')); if (!mock) { archive(item, 'rejected', errs.join('\n')); discard(item); } if (isFeed(item)) seenUrls.add(normalizeUrl(item.url)); continue; }
     if (seen.has(slugify(f.title))) { console.log('SKIP (duplicate):', f.title); if (!mock) { archive(item, 'processed'); discard(item); } if (isFeed(item)) seenUrls.add(normalizeUrl(item.url)); continue; }
     const assets = selectAssets(f, cfg);

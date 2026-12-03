@@ -285,5 +285,7 @@
     },
     "autoPublish": true
   },
-  "minClaims": 4
+  "minClaims": 4,
+  "secondSources": true,
+  "maxSecondSources": 2
 }
