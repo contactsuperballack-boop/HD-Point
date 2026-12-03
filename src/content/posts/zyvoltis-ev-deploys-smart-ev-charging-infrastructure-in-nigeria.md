@@ -7,7 +7,7 @@ date: 2026-12-03T05:17:21.106Z
 type: startup_feature
 region: "Abuja, Lagos, Nigeria"
 sponsored: false
-draft: true
+draft: false
 verified: 0
 stated: 11
 topic: startups
