@@ -72,6 +72,8 @@ for (const item of items) {
     // One outlet is not enough for news: look for a second outlet on the same event and extract again with both.
     if (!mock && isFeed(item) && !(f.sponsored || f.selfReported) && thinReason(f, cfg) && cfg.secondSources !== false) {
       const extra = await findSecondSources(item, cfg);
+      const st = extra.stats || {};
+      console.log(`Second-source search for "${item.title}": ${st.status}, ${st.results} results, ${st.checked} checked, ${st.matched} matched`);
       if (extra.length) { item.extraSources = extra; f = await extractFactSheet(item, cfg); console.log(`Second source(s) for "${item.title}":`, extra.map(e => e.source).join(', ')); }
     }
     const errs = validateFactSheet(f);

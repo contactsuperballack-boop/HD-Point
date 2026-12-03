@@ -42,17 +42,18 @@ export function thinReason(f, cfg) {
 
 export async function findSecondSources(item, cfg, deps = {}) {
   const { fetchFn = fetch, article = fetchArticleText, max = cfg.maxSecondSources ?? 2 } = deps;
-  const own = host(item.url), found = [];
+  const own = host(item.url), found = [], stats = { status: 'ok', results: 0, checked: 0, matched: 0 };
+  found.stats = stats;
   try {
     const r = await fetchFn(`https://www.bing.com/news/search?format=rss&q=${encodeURIComponent(String(item.title).replace(/[^\w\s$.-]/g, ' '))}`, { headers: { 'user-agent': 'HDPoint-feedreader/1.0' }, signal: AbortSignal.timeout(15000) });
-    if (!r.ok) return [];
-    const seen = new Set([own]);
-    for (const url of parseBingNews(await r.text())) {
+    if (!r.ok) { stats.status = `search returned HTTP ${r.status}`; return found; }
+    const seen = new Set([own]), urls = parseBingNews(await r.text()); stats.results = urls.length;
+    for (const url of urls) {
       const h = host(url); if (!h || seen.has(h) || BLOCK.test(h)) continue; seen.add(h);
-      const text = await article(url, 5000);
-      if (text.length >= 600 && coversStory(text, item.title)) found.push({ url, source: h, text });
+      stats.checked++; const text = await article(url, 5000);
+      if (text.length >= 600 && coversStory(text, item.title)) { found.push({ url, source: h, text }); stats.matched++; }
       if (found.length >= max) break;
     }
-  } catch {}
+  } catch (e) { stats.status = 'search failed: ' + (e?.message || e); }
   return found;
 }
