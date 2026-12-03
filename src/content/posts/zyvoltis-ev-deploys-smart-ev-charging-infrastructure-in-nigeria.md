@@ -20,7 +20,7 @@ image: "/assets/zyvoltis-ev-deploys-smart-ev-charging-infrastructure-in-nigeria/
 
 > **From the company's own materials.** Claims marked "the company says" come from the company's website and were not independently verified.
 
-![Key figure: 3,000,000 naira per month, monthly host earnings](/assets/zyvoltis-ev-deploys-smart-ev-charging-infrastructure-in-nigeria/thumb.svg)
+![Key figure: ₦3M per month, monthly host earnings](/assets/zyvoltis-ev-deploys-smart-ev-charging-infrastructure-in-nigeria/thumb.svg)
 
 > **Key takeaways**
 > - Zyvoltis EV deploys, owns, and maintains smart EV charging stations at hotels, malls, and fuel stations across Nigeria [[c1]](#src-c1).
