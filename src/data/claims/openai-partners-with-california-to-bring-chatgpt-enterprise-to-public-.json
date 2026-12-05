@@ -1,0 +1,66 @@
+{
+  "slug": "openai-partners-with-california-to-bring-chatgpt-enterprise-to-public-",
+  "title": "OpenAI partners with California to bring ChatGPT Enterprise to public agencies",
+  "type": "ecosystem",
+  "topic": "ai",
+  "region": "California, USA",
+  "date": "2026-12-05T15:02:25.674Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment.",
+      "value": 50,
+      "unit": "percent",
+      "label": "usage discount",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "The statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home.",
+      "value": 40,
+      "unit": "million people",
+      "label": "California residents",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "In Minnesota, linguists use ChatGPT to draft translations that they review themselves.",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand.",
+      "value": 48,
+      "unit": "hours",
+      "label": "translation turnaround",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "In North Carolina, the state treasurer’s staff used ChatGPT to find businesses that might be holding money owed to residents.",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "This partnership builds on our broader efforts to expand access to AI across federal, state, local, and tribal governments through the OneGov 2.0 initiative.",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "The department is also investing in workforce readiness, reporting that it has trained more than 3,600 state employees in generative AI skills since 2024.",
+      "value": 3600,
+      "unit": "employees",
+      "label": "trained state employees",
+      "sourceUrl": "https://statescoop.com/california-expands-ai-access-statewide-through-new-agreement-with-openai/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}

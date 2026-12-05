@@ -58,5 +58,18 @@
     ],
     "warnings": [],
     "at": "2026-12-03T05:23:39.536Z"
+  },
+  {
+    "slug": "openai-partners-with-california-to-bring-chatgpt-enterprise-to-public-",
+    "qaPass": false,
+    "fails": [
+      "number not in fact sheet: 1",
+      "number not in fact sheet: 7",
+      "uncited bullet: * Activity concentrates in public admini",
+      "uncited bullet: * The available evidence does not cover ",
+      "uncited paragraph 8"
+    ],
+    "warnings": [],
+    "at": "2026-12-05T15:02:25.675Z"
   }
 ]
