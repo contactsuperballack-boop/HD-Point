@@ -7,7 +7,7 @@ date: 2026-12-03T05:23:39.536Z
 type: product_launch
 region: ""
 sponsored: false
-draft: true
+draft: false
 verified: 0
 stated: 10
 topic: ai
