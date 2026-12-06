@@ -1,0 +1,48 @@
+{
+  "slug": "openai-and-anthropic-report-internet-cryptography-weaknesses",
+  "title": "OpenAI and Anthropic report internet cryptography weaknesses",
+  "type": "research",
+  "topic": "ai",
+  "region": "United States",
+  "date": "2026-12-06T15:01:42.222Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "On December 2, 2026 (US time), nine major US tech companies—Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle—issued an unprecedented joint statement.",
+      "value": 9,
+      "unit": "companies",
+      "label": "US tech companies",
+      "sourceUrl": "https://note.com/studio_yebisu/n/ne40385c67147?hl=en",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "Bitcoin fell below $50,000, briefly plummeting to around $41,285 on December 5.",
+      "value": 41285,
+      "unit": "USD",
+      "label": "Bitcoin price",
+      "sourceUrl": "https://note.com/studio_yebisu/n/ne40385c67147?hl=en",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}

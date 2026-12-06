@@ -61,5 +61,18 @@
     ],
     "warnings": [],
     "at": "2026-12-05T15:02:25.675Z"
+  },
+  {
+    "slug": "openai-and-anthropic-report-internet-cryptography-weaknesses",
+    "qaPass": false,
+    "fails": [
+      "number not in fact sheet: 3",
+      "number not in fact sheet: 9",
+      "uncited bullet: - What is the research question? Did AI ",
+      "uncited bullet: - What is the key finding? OpenAI and An",
+      "uncited bullet: - Why does it matter? Nine major US tech"
+    ],
+    "warnings": [],
+    "at": "2026-12-06T15:01:42.222Z"
   }
 ]
