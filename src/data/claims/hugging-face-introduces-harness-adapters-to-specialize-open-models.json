@@ -1,0 +1,57 @@
+{
+  "slug": "hugging-face-introduces-harness-adapters-to-specialize-open-models",
+  "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models",
+  "type": "ecosystem",
+  "topic": "ai",
+  "region": "",
+  "date": "2026-12-07T18:09:19.292Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On Terminal-Bench 2.1, the Inkling 2 Mini Pi adapter solved 70.8% of the 89 tasks in at least one of three attempts, compared with 56.2% for the base model.",
+      "value": 70.8,
+      "unit": "percent",
+      "label": "adapter pass rate",
+      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "With a four-hour limit, the base model caught up to a similar pass rate, but the adapter still solved the same tasks using 38% fewer output tokens and 22% fewer tool calls.",
+      "value": 38,
+      "unit": "percent",
+      "label": "output token reduction",
+      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "Given two hours per attempt on the 50 SWE-bench Pro hard tasks in the comparison, the adapter solved 42 tasks in at least one of three tries, compared with 36 for the base model.",
+      "value": 42,
+      "unit": "tasks",
+      "label": "solved tasks",
+      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "In Figure 3, 17.1% of scored tasks failed on every GLM-5.3 attempt, and 36.5% passed every time.",
+      "value": 17.1,
+      "unit": "percent",
+      "label": "failed task share",
+      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Qwen3.8-27B scores 39% pass@1 on Terminal-Bench 2.1 under Pi and uses about 2.9K tokens per task; a LoRA trained inside that harness reaches 55% at 1.5K tokens, mainly by calling fewer tools and succeeding on the first attempt.",
+      "value": 39,
+      "unit": "percent",
+      "label": "base pass rate",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}

@@ -74,5 +74,16 @@
     ],
     "warnings": [],
     "at": "2026-12-06T15:01:42.222Z"
+  },
+  {
+    "slug": "hugging-face-introduces-harness-adapters-to-specialize-open-models",
+    "qaPass": false,
+    "fails": [
+      "uncited bullet: - The evidence relies on company-stated ",
+      "uncited paragraph 7",
+      "uncited paragraph 8"
+    ],
+    "warnings": [],
+    "at": "2026-12-07T18:09:19.292Z"
   }
 ]
