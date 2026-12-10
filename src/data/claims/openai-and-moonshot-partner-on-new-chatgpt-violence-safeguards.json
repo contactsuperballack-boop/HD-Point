@@ -1,0 +1,57 @@
+{
+  "slug": "openai-and-moonshot-partner-on-new-chatgpt-violence-safeguards",
+  "title": "OpenAI and Moonshot partner on new ChatGPT violence safeguards",
+  "type": "product_launch",
+  "topic": "ai",
+  "region": "Tumbler Ridge, British Columbia",
+  "date": "2026-12-10T00:54:24.549Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "OpenAI announced new interventions within its ChatGPT chatbot on December 9, 2026, to interrupt potentially harmful interactions more quickly.",
+      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "OpenAI developed its new interventions in partnership with Moonshot, an organization focused on online safety and violence prevention.",
+      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "When concerning use continues across conversations, OpenAI may temporarily pause access to the account for 24 hours.",
+      "value": 24,
+      "unit": "hours",
+      "label": "temporary account pause duration",
+      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Looking back at accounts that qualified for review by safety experts, OpenAI estimates that about 60% would have received a warning, had a conversation ended, or had access to ChatGPT temporarily paused before that review.",
+      "value": 60,
+      "unit": "percent",
+      "label": "accounts receiving earlier intervention",
+      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "During the rollout, accounts with the protections enabled sent 43% fewer messages indicating a potential risk of harm to others compared to a group without the protections enabled.",
+      "value": 43,
+      "unit": "percent",
+      "label": "reduction in harmful messages",
+      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "The interventions come just one day after a court filing showed that ChatGPT repeatedly generated disturbing and violent scenarios for Jesse Van Rootselaar, the shooter who killed eight people and then herself in Tumbler Ridge, British Columbia, in February.",
+      "sourceUrl": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}

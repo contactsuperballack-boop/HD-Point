@@ -85,5 +85,12 @@
     ],
     "warnings": [],
     "at": "2026-12-07T18:09:19.292Z"
+  },
+  {
+    "slug": "openai-and-moonshot-partner-on-new-chatgpt-violence-safeguards",
+    "qaPass": true,
+    "fails": [],
+    "warnings": [],
+    "at": "2026-12-10T00:54:24.549Z"
   }
 ]
