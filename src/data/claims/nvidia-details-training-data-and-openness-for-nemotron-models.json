@@ -1,0 +1,69 @@
+{
+  "slug": "nvidia-details-training-data-and-openness-for-nemotron-models",
+  "title": "NVIDIA Details Training Data and Openness for Nemotron Models",
+  "type": "ecosystem",
+  "topic": "ai",
+  "region": "Washington, D.C., United States",
+  "date": "2026-12-10T21:48:44.315Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Nemotron 3 Nano, 3 Super, 3 Ultra and 3.5 Super VL each score 83 out of 100 on the Artificial Analysis Openness Index.",
+      "value": 83,
+      "unit": "points",
+      "label": "Artificial Analysis Openness Index score",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "In its September 2026 review of 16 notable open model releases, Mozilla identified Nemotron as the only model family making any training data available.",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "Across the seven Nemotron 3 and 3.5 models covered in this post, 72 Hugging Face datasets used in training are publicly available.",
+      "value": 72,
+      "unit": "datasets",
+      "label": "publicly available Hugging Face datasets",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Nemotron 3 Nano and 3 Super trained on about 25 trillion tokens and 3 Ultra on about 20 trillion.",
+      "value": 25,
+      "unit": "trillion tokens",
+      "label": "Nemotron 3 Nano training tokens",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "The seven public blends for 3 Ultra alone hold about 338,000 prompts, and about a quarter of them train instruction following, with most of the rest covering tool use, software engineering, math and coding.",
+      "value": 338000,
+      "unit": "prompts",
+      "label": "Nemotron 3 Ultra public blend prompts",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "Nvidia announced its Nemotron 4 family of open AI models, with the first release scheduled for early 2027.",
+      "sourceUrl": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "In June, it released Nemotron 3 Ultra, a model with 550 billion parameters that activates just 55 billion of them when processing individual tokens.",
+      "value": 550,
+      "unit": "billion parameters",
+      "label": "Nemotron 3 Ultra parameter count",
+      "sourceUrl": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": []
+}

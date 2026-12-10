@@ -92,5 +92,14 @@
     "fails": [],
     "warnings": [],
     "at": "2026-12-10T00:54:24.549Z"
+  },
+  {
+    "slug": "nvidia-details-training-data-and-openness-for-nemotron-models",
+    "qaPass": false,
+    "fails": [
+      "uncited bullet: - Activity concentrates on public Huggin"
+    ],
+    "warnings": [],
+    "at": "2026-12-10T21:48:44.315Z"
   }
 ]
