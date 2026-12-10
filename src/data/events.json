@@ -18,5 +18,35 @@
     "format": "In person",
     "url": "https://www.africatechsummit.com/nairobi/register/",
     "description": "Ninth edition at Sarit Expo Centre, Westlands, with four tracks (Money & DeFi, AI & Digital, Climate Tech & Investment, Startups), a Founders Day on 9 February and the Africa Tech Summit Awards on 11 February."
+  },
+  {
+    "title": "National ICT Summit 2027 (Kenya)",
+    "date": "2027-02-15",
+    "endDate": "2027-02-16",
+    "city": "",
+    "country": "Kenya",
+    "format": "In person",
+    "url": "https://techtrendske.co.ke/2026/11/30/kenya-to-host-national-ict-summit-and-connected-africa-summit-in-feb-2027/",
+    "description": "Run by the ICT ministry around the African Digital Transformation Scorecard, with a Nairobi Declaration and Delivery Compact. Venue not yet named; Kenya announced it on 30 November 2026."
+  },
+  {
+    "title": "Connected Africa Summit 2027",
+    "date": "2027-02-17",
+    "endDate": "2027-02-18",
+    "city": "",
+    "country": "Kenya",
+    "format": "In person",
+    "url": "https://tech-ish.com/2026/12/01/kenya-national-ict-summit-2027-connected-africa/",
+    "description": "Held yearly by Kenya's ICT ministry and the ICT Authority, straight after the National ICT Summit. Venue not yet named."
+  },
+  {
+    "title": "InnovateAI Africa 2027",
+    "date": "2027-04-29",
+    "endDate": "2027-04-30",
+    "city": "Lagos",
+    "country": "Nigeria",
+    "format": "Online and in person",
+    "url": "https://techeconomy.ng/nigerias-flagship-ai-conference-goes-continental-as-innovateai-africa-2027",
+    "description": "AI in Nigeria's conference goes continental: a virtual conference on 29 April and an in-person exhibition and demo day in Lagos on 30 April."
   }
 ]

@@ -1,0 +1,71 @@
+{
+  "slug": "chowdeck-raises-21m-series-b-to-expand-delivery-in-nigeria-and-ghana",
+  "title": "Chowdeck raises $21M Series B to expand delivery in Nigeria and Ghana",
+  "type": "funding",
+  "topic": "startups",
+  "region": "Nigeria",
+  "date": "2026-12-10T00:56:22.174Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Chowdeck, a Nigerian food delivery startup, raised a $21 million Series B equity round announced on 1 December 2026.",
+      "value": 21,
+      "unit": "million dollars",
+      "label": "Series B",
+      "sourceUrl": "https://allafrica.com/stories/202612020033.html",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "Novastar Ventures and Norrsken22 co-led the round, with TLcom, Endeavor Catalyst, AAIC, GFR Fund, Unpopular Ventures, Monex Ventures and Resilience17 taking part.",
+      "sourceUrl": "https://allafrica.com/stories/202612020033.html",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "CEO and co-founder Femi Aluko says Chowdeck has 3.5 million users across 20 cities and processes more than 100,000 orders per day.",
+      "value": 100000,
+      "unit": "orders per day",
+      "label": "orders processed daily",
+      "sourceUrl": "https://allafrica.com/stories/202612020033.html",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Order volumes rose tenfold in just over two years, and the company raised a $9 million Series A led by Novastar Ventures in August 2025.",
+      "value": 9,
+      "unit": "million dollars",
+      "label": "Series A in August 2025",
+      "sourceUrl": "https://allafrica.com/stories/202612020033.html",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Chowdeck runs one app for food delivery and quick commerce. Its Chowstore arm delivers groceries and essentials from dark stores and fulfilment hubs, and its Chowscore programme offers tiered rewards, discounts and free deliveries.",
+      "sourceUrl": "https://arabfounders.net/en/nigerian-quick-commerce-chowdeck-raises-21m-series-b-funding/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "The money goes to four priorities: upgrading operational infrastructure, expanding Chowstore's dark stores and fulfilment hubs, launching financial services such as cash flow tools for vendors and delivery riders, and growing within Nigeria and Ghana while laying groundwork for other African and emerging markets.",
+      "sourceUrl": "https://arabfounders.net/en/nigerian-quick-commerce-chowdeck-raises-21m-series-b-funding/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "A three-day promotion in November produced more than 300,000 orders.",
+      "value": 300000,
+      "unit": "orders",
+      "label": "orders in a three-day promotion",
+      "sourceUrl": "https://allafrica.com/stories/202612020033.html",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the report on AllAfrica",
+      "url": "https://allafrica.com/stories/202612020033.html"
+    }
+  ]
+}
