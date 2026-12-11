@@ -101,5 +101,14 @@
     ],
     "warnings": [],
     "at": "2026-12-10T21:48:44.315Z"
+  },
+  {
+    "slug": "openai-introduces-gpt-6-3-astra",
+    "qaPass": false,
+    "fails": [
+      "uncited paragraph 3"
+    ],
+    "warnings": [],
+    "at": "2026-12-11T22:45:06.464Z"
   }
 ]

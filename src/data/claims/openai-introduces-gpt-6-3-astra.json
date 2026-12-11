@@ -1,0 +1,66 @@
+{
+  "slug": "openai-introduces-gpt-6-3-astra",
+  "title": "OpenAI introduces GPT-6.3 Astra",
+  "type": "model_launch",
+  "topic": "ai",
+  "region": "",
+  "date": "2026-12-11T22:45:06.464Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On Terminal-Bench 4.1, GPT-6.3 Astra scores 67.3% at an average cost of $4.40 per task.",
+      "value": 67.3,
+      "unit": "percent",
+      "label": "Terminal-Bench 4.1 score",
+      "sourceUrl": "https://cryptobriefing.com/openai-gpt-6-3-astra-chatgpt-codex/",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "On the Artificial Analysis Intelligence Index, GPT-6.3 Astra scored 64.",
+      "value": 64,
+      "unit": "points",
+      "label": "Artificial Analysis Intelligence Index",
+      "sourceUrl": "https://cryptobriefing.com/openai-gpt-6-3-astra-chatgpt-codex/",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "GPT-6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration benchmark.",
+      "value": 89.6,
+      "unit": "percent",
+      "label": "Vals AI Code Migration score",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "GPT-6.3 Astra scored 64.7% on the Julius DeepFinance benchmark.",
+      "value": 64.7,
+      "unit": "percent",
+      "label": "Julius DeepFinance score",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "OpenAI is increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users.",
+      "value": 3,
+      "unit": "x",
+      "label": "usage increase",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "In the API, OpenAI is increasing the speeds at which it serves both standard and fast modes by 25%.",
+      "value": 25,
+      "unit": "percent",
+      "label": "API speed increase",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": []
+}
