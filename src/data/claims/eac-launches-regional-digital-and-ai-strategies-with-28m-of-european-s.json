@@ -1,0 +1,92 @@
+{
+  "slug": "eac-launches-regional-digital-and-ai-strategies-with-28m-of-european-s",
+  "title": "EAC launches regional digital and AI strategies with €28M of European support",
+  "type": "ecosystem",
+  "topic": "innovation",
+  "region": "Tanzania",
+  "date": "2026-12-14T07:37:55.973Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The East African Community launched regional Digital Transformation and Artificial Intelligence strategies on 7 December 2026 at the East Africa Digital Leaders Forum in Dar es Salaam.",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "The strategies aim to link the economies of the EAC's eight partner states and remove cross-border digital barriers by harmonising regulations, setting common technical standards and making digital systems work across borders.",
+      "value": 8,
+      "unit": "partner states",
+      "label": "EAC partner states",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "The forum ran on 7 and 8 December alongside the 2nd Tanzania AI and Cybersecurity Forum.",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "The launch is backed by €28 million from the European Union, Germany, France and Estonia, channelled through the EU-EAC Global Gateway initiative on Digital Economy, E-Commerce, E-Payments and Public E-Services (DEEP).",
+      "value": 28,
+      "unit": "million euros",
+      "label": "European support",
+      "sourceUrl": "https://techtrendske.co.ke/2026/12/11/eac-digital-transformation-ai-strategies-european-funding/",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "DEEP targets digital infrastructure, electronic payments, e-commerce and public digital services through investment and technical assistance, with GIZ, Expertise France and the Estonian Centre for International Development coordinating implementation.",
+      "sourceUrl": "https://techtrendske.co.ke/2026/12/11/eac-digital-transformation-ai-strategies-european-funding/",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "EAC Deputy Secretary General Andrea Malueth said the full potential of the EAC Common Market cannot be realised without digital integration.",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "Tanzania added three tools to its Jamii Stack digital public infrastructure: Jamii LLM, Jamii App and Jamii Pay, aimed at local AI solutions, access to government services and digital payments.",
+      "value": 3,
+      "unit": "tools",
+      "label": "new Jamii Stack tools",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "The EAC AI Alliance, implemented by GIZ for Germany's development ministry BMZ, works with all eight partner states on research, skills, innovation and private-sector collaboration.",
+      "sourceUrl": "https://techtrendske.co.ke/2026/12/11/eac-digital-transformation-ai-strategies-european-funding/",
+      "basis": "verified"
+    },
+    {
+      "id": "c9",
+      "text": "Pooled regional investment through the AI Alliance is meant to give universities and startups affordable AI infrastructure for agriculture, health and education.",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade",
+      "basis": "verified"
+    },
+    {
+      "id": "c10",
+      "text": "Prioritised national and regional digital projects can receive investment-readiness support through the EAC Digital Public Infrastructure Acceleration Mechanism.",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade",
+      "basis": "verified"
+    },
+    {
+      "id": "c11",
+      "text": "In a deal announced at the forum, Tanzania's Novaya Technologies partnered with Germany's AP Sensing GmbH to deploy fibre-optic sensing that monitors airports, mines and other critical infrastructure.",
+      "sourceUrl": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the report on The Standard",
+      "url": "https://www.standardmedia.co.ke/business/article/2001563974/eac-rolls-out-digital-and-ai-strategies-to-boost-cross-border-trade"
+    }
+  ]
+}
