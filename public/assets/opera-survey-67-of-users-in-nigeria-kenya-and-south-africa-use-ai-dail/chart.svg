@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 730" font-family="Inter,Arial,sans-serif"><style>
+.rise{opacity:0;animation:rise .8s ease-out forwards}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.grow{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:grow 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes grow{to{transform:scaleX(1)}}
+.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.5s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.rise,.grow,.draw{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+</style><rect width="960" height="730" rx="10" fill="#141923"/><text x="24" y="40" font-size="21" font-weight="700" fill="#E8ECF4">Opera survey: 67% of users in Nigeria, Kenya and South Africa use AI daily</text><g class="rise" style="animation-delay:0.00s"><text x="24" y="98" font-size="17" fill="#E8ECF4">use AI daily</text></g>
+<rect class="grow" style="animation-delay:0.20s" x="260" y="74" width="426" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:0.90s" x="694" y="99" font-size="17" font-weight="700" fill="#F4F6FA">67%</text><g class="rise" style="animation-delay:0.18s"><text x="24" y="160" font-size="17" fill="#E8ECF4">South Africans using AI daily</text></g>
+<rect class="grow" style="animation-delay:0.38s" x="260" y="136" width="337" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:1.08s" x="605" y="161" font-size="17" font-weight="700" fill="#F4F6FA">53%</text><g class="rise" style="animation-delay:0.36s"><text x="24" y="222" font-size="17" fill="#E8ECF4">expect AI to improve earnings or jobs</text></g>
+<rect class="grow" style="animation-delay:0.56s" x="260" y="198" width="401" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:1.26s" x="669" y="223" font-size="17" font-weight="700" fill="#F4F6FA">63%</text><g class="rise" style="animation-delay:0.54s"><text x="24" y="284" font-size="17" fill="#E8ECF4">Nigerian AI users who study with AI</text></g>
+<rect class="grow" style="animation-delay:0.74s" x="260" y="260" width="522" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:1.44s" x="790" y="285" font-size="17" font-weight="700" fill="#F4F6FA">82%</text><g class="rise" style="animation-delay:0.72s"><text x="24" y="346" font-size="17" fill="#E8ECF4">would trust AI with a payment</text></g>
+<rect class="grow" style="animation-delay:0.92s" x="260" y="322" width="165" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:1.62s" x="433" y="347" font-size="17" font-weight="700" fill="#F4F6FA">26%</text><g class="rise" style="animation-delay:0.90s"><text x="24" y="408" font-size="17" fill="#E8ECF4">paid from abroad in the past year</text></g>
+<rect class="grow" style="animation-delay:1.10s" x="260" y="384" width="267" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:1.80s" x="535" y="409" font-size="17" font-weight="700" fill="#F4F6FA">42%</text><g class="rise" style="animation-delay:1.08s"><text x="24" y="470" font-size="17" fill="#E8ECF4">Nigerians saving in stablecoins</text></g>
+<rect class="grow" style="animation-delay:1.28s" x="260" y="446" width="261" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:1.98s" x="529" y="471" font-size="17" font-weight="700" fill="#F4F6FA">41%</text><g class="rise" style="animation-delay:1.26s"><text x="24" y="532" font-size="17" fill="#E8ECF4">Opera Mini users running out of data monthly</text></g>
+<rect class="grow" style="animation-delay:1.46s" x="260" y="508" width="433" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:2.16s" x="701" y="533" font-size="17" font-weight="700" fill="#F4F6FA">68%</text><g class="rise" style="animation-delay:1.44s"><text x="24" y="594" font-size="17" fill="#E8ECF4">cite power cuts or data cost</text></g>
+<rect class="grow" style="animation-delay:1.64s" x="260" y="570" width="216" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:2.34s" x="484" y="595" font-size="17" font-weight="700" fill="#F4F6FA">34%</text><g class="rise" style="animation-delay:1.62s"><text x="24" y="656" font-size="17" fill="#E8ECF4">Nigerians who used AI in 12 months</text></g>
+<rect class="grow" style="animation-delay:1.82s" x="260" y="632" width="560" height="34" rx="4" fill="#C7CFDD"/>
+<text class="rise" style="animation-delay:2.52s" x="828" y="657" font-size="17" font-weight="700" fill="#F4F6FA">88%</text>
+<text x="24" y="716" font-size="12" fill="#A5AEC0">Claims c2, c3, c4, c5, c7, c8, c9, c10, c11, c13. Sources are listed under the article.</text></svg>
