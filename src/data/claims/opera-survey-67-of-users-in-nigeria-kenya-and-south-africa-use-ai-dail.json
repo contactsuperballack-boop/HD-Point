@@ -1,0 +1,128 @@
+{
+  "slug": "opera-survey-67-of-users-in-nigeria-kenya-and-south-africa-use-ai-dail",
+  "title": "Opera survey: 67% of users in Nigeria, Kenya and South Africa use AI daily",
+  "type": "research",
+  "topic": "ai",
+  "region": "Nigeria",
+  "date": "2026-12-14T07:34:31.075Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Opera published State of the Mobile Web: Africa 2026 on 10 December 2026, built on nearly 68,000 respondents in Nigeria, Kenya, South Africa, Ghana and Tanzania.",
+      "value": 68000,
+      "unit": "respondents",
+      "label": "survey respondents",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "67% of internet users surveyed in Kenya, Nigeria and South Africa use AI every day.",
+      "value": 67,
+      "unit": "percent",
+      "label": "use AI daily",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "South Africa has the lowest daily use of the three at 53%, and it is the most likely of the three to call AI overhyped.",
+      "value": 53,
+      "unit": "percent",
+      "label": "South Africans using AI daily",
+      "sourceUrl": "https://businessday.co.za/economy/2026-12-11-why-sa-is-most-sceptical-of-ai-of-africas-three-largest-mobile-markets",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "63% of respondents say they expect AI to help them earn more or find a better job within three years.",
+      "value": 63,
+      "unit": "percent",
+      "label": "expect AI to improve earnings or jobs",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Studying or understanding something is the top AI use in Kenya (83%) and Nigeria (82%).",
+      "value": 82,
+      "unit": "percent",
+      "label": "Nigerian AI users who study with AI",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "Six in ten Nigerian AI users use it for work, and more than half of Kenyan AI users have used it to look for a job.",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "Only 26% of respondents would trust AI with a payment: 36% in Nigeria, 24% in Kenya and 19% in South Africa.",
+      "value": 26,
+      "unit": "percent",
+      "label": "would trust AI with a payment",
+      "sourceUrl": "https://businessday.co.za/economy/2026-12-11-why-sa-is-most-sceptical-of-ai-of-africas-three-largest-mobile-markets",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "42% of respondents were paid by someone in another country in the past year, including 46% in Nigeria.",
+      "value": 42,
+      "unit": "percent",
+      "label": "paid from abroad in the past year",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c9",
+      "text": "In Nigeria, 41% have saved in stablecoins, against 23% who used a dollar bank account or cash.",
+      "value": 41,
+      "unit": "percent",
+      "label": "Nigerians saving in stablecoins",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c10",
+      "text": "68% of Opera Mini users run out of data before renewal at least a few times a month, and 45% say it happens daily.",
+      "value": 68,
+      "unit": "percent",
+      "label": "Opera Mini users running out of data monthly",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c11",
+      "text": "Power cuts and data cost are tied at 34% each as the reasons people are not online more.",
+      "value": 34,
+      "unit": "percent",
+      "label": "cite power cuts or data cost",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c12",
+      "text": "Opera notes that neither sample is nationally representative, and in-app figures describe what respondents say, not actual product use.",
+      "sourceUrl": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c13",
+      "text": "A separate Google and Ipsos survey of 21 countries found that 88% of Nigerian respondents had used AI in the preceding 12 months, against 72% in South Africa.",
+      "value": 88,
+      "unit": "percent",
+      "label": "Nigerians who used AI in 12 months",
+      "sourceUrl": "https://techeconomy.ng/state-of-the-mobile-web-africa-2026-by-opera",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the Opera report",
+      "url": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/"
+    }
+  ]
+}
