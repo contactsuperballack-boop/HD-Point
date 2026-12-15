@@ -110,5 +110,14 @@
     ],
     "warnings": [],
     "at": "2026-12-11T22:45:06.464Z"
+  },
+  {
+    "slug": "openai-and-norad-collaborate-on-norad-tracks-santa-for-the-holidays",
+    "qaPass": false,
+    "fails": [
+      "uncited bullet: - Trackers can call 1-877-HI-NORAD to as"
+    ],
+    "warnings": [],
+    "at": "2026-12-15T00:10:32.257Z"
   }
 ]

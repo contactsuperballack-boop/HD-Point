@@ -1,0 +1,42 @@
+{
+  "slug": "openai-and-norad-collaborate-on-norad-tracks-santa-for-the-holidays",
+  "title": "OpenAI and NORAD collaborate on NORAD Tracks Santa for the holidays",
+  "type": "product_launch",
+  "topic": "innovation",
+  "region": "Colorado, United States",
+  "date": "2026-12-15T00:10:32.256Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On 30 November 2026, John Ingle reported that the North American Aerospace Defense Command prepares to track Santa on Dec. 24 for the 71st consecutive year.",
+      "value": 71,
+      "unit": "years",
+      "label": "consecutive tracking years",
+      "sourceUrl": "https://www.dvidshub.net/news/580425/norad-ready-track-santas-flight-71st-year",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "On 14 December 2026, OpenAI announced a collaboration with the North American Aerospace Defense Command to bring three holiday activities to ChatGPT in the Holiday Workshop.",
+      "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "On 30 November 2026, John Ingle reported that the official North American Aerospace Defense Command Tracks Santa website is available in nine languages.",
+      "value": 9,
+      "unit": "languages",
+      "label": "website languages",
+      "sourceUrl": "https://www.dvidshub.net/news/580425/norad-ready-track-santas-flight-71st-year",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "On 30 November 2026, John Ingle reported that trackers worldwide can call 1-877-HI-NORAD to ask live operators about Santa’s location from 4 a.m. to midnight MST on Dec. 24.",
+      "sourceUrl": "https://www.dvidshub.net/news/580425/norad-ready-track-santas-flight-71st-year",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}
