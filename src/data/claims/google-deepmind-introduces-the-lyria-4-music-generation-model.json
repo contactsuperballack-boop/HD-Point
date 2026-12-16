@@ -1,0 +1,45 @@
+{
+  "slug": "google-deepmind-introduces-the-lyria-4-music-generation-model",
+  "title": "Google DeepMind introduces the Lyria 4 music generation model",
+  "type": "model_launch",
+  "topic": "ai",
+  "region": "",
+  "date": "2026-12-16T01:49:38.994Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Google DeepMind announced Lyria 4 on 15 December 2026 as its newest music generation model designed for studio co-production.",
+      "value": 4,
+      "unit": "model version",
+      "label": "Lyria 4 music model",
+      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "Lyria 4 generates audio tracks in lengths up to five minutes in 48kHz audio.",
+      "value": 5,
+      "unit": "minutes",
+      "label": "maximum track length",
+      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "Every track generated or edited using Lyria 4 carries an imperceptible SynthID audio watermark.",
+      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Standalone subscriptions for Flow Music cost between $6 and $48 per month according to Ars Technica.",
+      "value": 6,
+      "unit": "dollars per month",
+      "label": "Flow Music pricing",
+      "sourceUrl": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}

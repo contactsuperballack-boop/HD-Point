@@ -119,5 +119,12 @@
     ],
     "warnings": [],
     "at": "2026-12-15T00:10:32.257Z"
+  },
+  {
+    "slug": "google-deepmind-introduces-the-lyria-4-music-generation-model",
+    "qaPass": true,
+    "fails": [],
+    "warnings": [],
+    "at": "2026-12-16T01:49:38.994Z"
   }
 ]
