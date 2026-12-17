@@ -126,5 +126,14 @@
     "fails": [],
     "warnings": [],
     "at": "2026-12-16T01:49:38.994Z"
+  },
+  {
+    "slug": "google-announces-gemini-live-1-and-gemini-live-duplex-1-models",
+    "qaPass": false,
+    "fails": [
+      "uncited paragraph 2"
+    ],
+    "warnings": [],
+    "at": "2026-12-17T12:15:05.867Z"
   }
 ]

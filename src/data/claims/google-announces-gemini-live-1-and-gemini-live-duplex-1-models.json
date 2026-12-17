@@ -1,0 +1,66 @@
+{
+  "slug": "google-announces-gemini-live-1-and-gemini-live-duplex-1-models",
+  "title": "Google announces Gemini Live 1 and Gemini Live Duplex 1 models",
+  "type": "model_launch",
+  "topic": "ai",
+  "region": "Global",
+  "date": "2026-12-17T12:15:05.866Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Gemini Live 1 supports voice agents at global scale across 70+ languages and 2000+ voices.",
+      "value": 70,
+      "unit": "languages",
+      "label": "languages supported",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "Gemini Live Duplex 1 debuts at #1 overall on the Artificial Analysis Speech-to-Speech Index.",
+      "value": 1,
+      "unit": "rank",
+      "label": "Speech-to-Speech Index rank",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "Gemini Live 1 climbs to #3 on the Artificial Analysis Speech-to-Speech Index.",
+      "value": 3,
+      "unit": "rank",
+      "label": "Speech-to-Speech Index rank",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Implicit context caching is now supported on both models with a 95% discount on cached input tokens.",
+      "value": 95,
+      "unit": "percent",
+      "label": "cached input discount",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Gemini Live Duplex 1 leads Full-Duplex-Bench v1.5 with an 88.4% average.",
+      "value": 88.4,
+      "unit": "percent",
+      "label": "Full-Duplex-Bench average",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "Gemini Live 1 achieves an 88.0% task completion rate on Tau-Bench 3.0 Voice, up from 79.2% for its previous model.",
+      "value": 88,
+      "unit": "percent",
+      "label": "Tau-Bench 3.0 Voice rate",
+      "sourceUrl": "https://www.fonearena.com/blog/498927/google-introduces-gemini-live-1-duplex-1-features.html",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}
