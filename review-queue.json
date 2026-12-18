@@ -135,5 +135,12 @@
     ],
     "warnings": [],
     "at": "2026-12-17T12:15:05.867Z"
+  },
+  {
+    "slug": "nvidia-releases-nemotron-3-5-transcribe-audio-model",
+    "qaPass": true,
+    "fails": [],
+    "warnings": [],
+    "at": "2026-12-18T11:52:49.430Z"
   }
 ]

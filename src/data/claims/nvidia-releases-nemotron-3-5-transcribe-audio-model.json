@@ -1,0 +1,81 @@
+{
+  "slug": "nvidia-releases-nemotron-3-5-transcribe-audio-model",
+  "title": "Nvidia releases Nemotron 3.5 Transcribe audio model",
+  "type": "product_launch",
+  "topic": "ai",
+  "region": "",
+  "date": "2026-12-18T11:52:49.430Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction.",
+      "value": 19.9,
+      "unit": "percent",
+      "label": "WER reduction with Arabic instruction",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "The manifests used in this evaluation contain 46,757 clips, roughly 60 hours of audio.",
+      "value": 46757,
+      "unit": "clips",
+      "label": "evaluation manifest clips",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "Nvidia Corp. today released a leaderboard-winning open artificial intelligence model for multilingual audio transcription and translation, along with an open data pipeline for fine-tuning Nemotron 3.5 Transcribe .",
+      "sourceUrl": "https://siliconangle.com/2026/10/28/nvidia-releases-all-in-one-adaptable-nemotron-3-5-audio-transcription-and-translation-model/",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "It’s an open-weight, 30-billion parameter mixture-of-experts model with 4 billion active parameters.",
+      "value": 30,
+      "unit": "billion parameters",
+      "label": "total model parameters",
+      "sourceUrl": "https://siliconangle.com/2026/10/28/nvidia-releases-all-in-one-adaptable-nemotron-3-5-audio-transcription-and-translation-model/",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "Nvidia said a Blackwell Server Edition GPU with NVFP4 precision and one-quarter model compression processes 100 hours of audio in under three minutes.",
+      "value": 100,
+      "unit": "hours",
+      "label": "audio processing capacity",
+      "sourceUrl": "https://siliconangle.com/2026/10/28/nvidia-releases-all-in-one-adaptable-nemotron-3-5-audio-transcription-and-translation-model/",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "According to the company, Transcribe hits a high accuracy benchmark for getting words right, with 30.8% error rates out of the box, which can be reduced to 20.8% with careful prompting.",
+      "value": 30.8,
+      "unit": "percent",
+      "label": "out of the box error rate",
+      "sourceUrl": "https://siliconangle.com/2026/10/28/nvidia-releases-all-in-one-adaptable-nemotron-3-5-audio-transcription-and-translation-model/",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "Fine-tuned for specialized work, for example, on the Eka Care Indian medical speech benchmark, the model hit 11.8% word error rate, a substantial reduction.",
+      "value": 11.8,
+      "unit": "percent",
+      "label": "medical benchmark error rate",
+      "sourceUrl": "https://siliconangle.com/2026/10/28/nvidia-releases-all-in-one-adaptable-nemotron-3-5-audio-transcription-and-translation-model/",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "The public manifest covers 463,062 hours across 48 languages and 16 source corpora, up from 25 languages in Granary v1.",
+      "value": 463062,
+      "unit": "hours",
+      "label": "Granary v2 dataset hours",
+      "sourceUrl": "https://siliconangle.com/2026/10/28/nvidia-releases-all-in-one-adaptable-nemotron-3-5-audio-transcription-and-translation-model/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}
