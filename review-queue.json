@@ -142,5 +142,18 @@
     "fails": [],
     "warnings": [],
     "at": "2026-12-18T11:52:49.430Z"
+  },
+  {
+    "slug": "openai-measures-human-oversight-of-agent-mediated-ai-research",
+    "qaPass": false,
+    "fails": [
+      "uncited bullet: - What is the question: How well do huma",
+      "uncited bullet: - What is the key finding: Researchers c",
+      "table row 1 has no citation"
+    ],
+    "warnings": [
+      "write percentages with the % symbol"
+    ],
+    "at": "2026-12-19T11:22:52.375Z"
   }
 ]

@@ -1,0 +1,57 @@
+{
+  "slug": "openai-measures-human-oversight-of-agent-mediated-ai-research",
+  "title": "OpenAI measures human oversight of agent-mediated AI research",
+  "type": "research",
+  "topic": "ai",
+  "region": "",
+  "date": "2026-12-19T11:22:52.375Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "OpenAI says the number of research design decisions Codex made increased 16× from April to November, compared with an 8× increase in traffic.",
+      "value": 16,
+      "unit": "times",
+      "label": "design decision increase",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "OpenAI says that for decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time.",
+      "value": 51,
+      "unit": "percent",
+      "label": "correct identification rate",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "OpenAI says a random baseline would yield 33 percent correct.",
+      "value": 33,
+      "unit": "percent",
+      "label": "random baseline correct",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "OpenAI says 94 OpenAI researchers answered a total of 540 comprehension questions.",
+      "value": 94,
+      "unit": "researchers",
+      "label": "survey participants",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Blockchain.news reports that between April and November 2026, the number of research design decisions made by Codex increased 16×, outpacing an 8× rise in overall traffic.",
+      "value": 16,
+      "unit": "times",
+      "label": "Codex decision increase",
+      "sourceUrl": "https://blockchain.news/news/openai-human-oversight-ai-research",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}
