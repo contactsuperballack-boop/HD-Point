@@ -1,0 +1,113 @@
+{
+  "slug": "shekel-mobility-secures-40m-to-finance-car-dealers-in-nigeria-and-keny",
+  "title": "Shekel Mobility secures $40M to finance car dealers in Nigeria and Kenya",
+  "type": "funding",
+  "topic": "startups",
+  "region": "Nigeria",
+  "date": "2026-12-21T23:47:37.461Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Shekel Mobility, a Y Combinator-backed company building financial and trade infrastructure for Africa's auto sector, secured $40 million in financing facilities to expand dealer working capital in Nigeria and Kenya.",
+      "value": 40,
+      "unit": "million dollars",
+      "label": "financing facilities",
+      "sourceUrl": "https://thefintechtimes.com/lending/shekel-mobility-secures-40m-scale-auto-dealer-lending-africa",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "The $40 million is split into two equal tranches of $20 million each.",
+      "value": 20,
+      "unit": "million dollars",
+      "label": "each tranche",
+      "sourceUrl": "https://thefintechtimes.com/lending/shekel-mobility-secures-40m-scale-auto-dealer-lending-africa",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "SixPoint Capital provides a $20 million forward-flow receivables purchase facility, its first investment in either country and its first deal with this structure.",
+      "sourceUrl": "https://thefintechtimes.com/lending/shekel-mobility-secures-40m-scale-auto-dealer-lending-africa",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "The other $20 million comes from credit facilities with Absa Bank Kenya, VFD Microfinance Bank, Dash Microfinance Bank, Zedvance, Lenco and Glep.",
+      "sourceUrl": "https://pulse2.com/shekel-mobility-secures-40-million-financing-facilities-from-sixpoint-capital-and-absa-bank-kenya/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Under forward-flow, SixPoint commits to buy receivables as Shekel originates them, rather than funding a fixed pool, which the Fintech Times says gives Shekel continuous, off-balance-sheet liquidity.",
+      "sourceUrl": "https://thefintechtimes.com/lending/shekel-mobility-secures-40m-scale-auto-dealer-lending-africa",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "Shekel launched in 2022 and says it has facilitated more than $300 million in gross transaction value across more than 14,100 vehicles.",
+      "value": 300,
+      "unit": "million dollars",
+      "label": "gross transaction value",
+      "sourceUrl": "https://pulse2.com/shekel-mobility-secures-40-million-financing-facilities-from-sixpoint-capital-and-absa-bank-kenya/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "Gross transaction value was $56 million in November 2023, which Shekel says is growth of more than 435%.",
+      "value": 435,
+      "unit": "percent",
+      "label": "growth in gross transaction value",
+      "sourceUrl": "https://pulse2.com/shekel-mobility-secures-40-million-financing-facilities-from-sixpoint-capital-and-absa-bank-kenya/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c8",
+      "text": "Shekel has more than 2,000 registered local and agent dealers in Nigeria and Kenya.",
+      "value": 2000,
+      "unit": "dealers",
+      "label": "registered dealers",
+      "sourceUrl": "https://pulse2.com/shekel-mobility-secures-40-million-financing-facilities-from-sixpoint-capital-and-absa-bank-kenya/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c9",
+      "text": "Its platform combines a digital dealership management system, cross-border vehicle sourcing and embedded financing, because dealers otherwise use separate providers for sourcing, financing, supplier payments, shipping and inventory.",
+      "sourceUrl": "https://pulse2.com/shekel-mobility-secures-40-million-financing-facilities-from-sixpoint-capital-and-absa-bank-kenya/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c10",
+      "text": "A South Korea supplier API integration is live, integrations for the U.S., Canada and Japan are in development, and AI tools that compare inventory and pricing across connected suppliers are being built.",
+      "sourceUrl": "https://pulse2.com/shekel-mobility-secures-40-million-financing-facilities-from-sixpoint-capital-and-absa-bank-kenya/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c11",
+      "text": "Shekel's investors include Y Combinator, MaC Venture Capital and Ventures Platform.",
+      "sourceUrl": "https://pulse2.com/shekel-mobility-secures-40-million-financing-facilities-from-sixpoint-capital-and-absa-bank-kenya/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c12",
+      "text": "Africa's passenger car market is valued at $116 billion and projected to reach $375 billion by 2031.",
+      "value": 116,
+      "unit": "billion dollars",
+      "label": "Africa passenger car market",
+      "sourceUrl": "https://pulse2.com/shekel-mobility-secures-40-million-financing-facilities-from-sixpoint-capital-and-absa-bank-kenya/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c13",
+      "text": "The Fintech Times lists three markers to watch: whether the capital turns into dealer credit growth fast enough to justify its cost, the pace of international supplier integrations, and whether the model expands beyond Nigeria and Kenya.",
+      "sourceUrl": "https://thefintechtimes.com/lending/shekel-mobility-secures-40m-scale-auto-dealer-lending-africa",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the Fintech Times report",
+      "url": "https://thefintechtimes.com/lending/shekel-mobility-secures-40m-scale-auto-dealer-lending-africa"
+    }
+  ]
+}
