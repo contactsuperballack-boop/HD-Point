@@ -1,0 +1,92 @@
+{
+  "slug": "ncc-restricts-1-58m-fake-or-cloned-phone-ids-on-new-sims-in-nigeria",
+  "title": "NCC restricts 1.58M fake or cloned phone IDs on new SIMs in Nigeria",
+  "type": "local_news",
+  "topic": "innovation",
+  "region": "Nigeria",
+  "date": "2026-12-25T08:41:18.243Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Nigerian Communications Commission (NCC) says more than 1.58 million distinct fake or cloned IMEIs were restricted on new SIM cards between 1 and 24 November 2026.",
+      "value": 1.58,
+      "unit": "million",
+      "label": "fake or cloned IMEIs restricted",
+      "sourceUrl": "https://guardian.ng/?p=2964507",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "More than 2.8 million older phones with fake or invalid IMEIs that moved to new SIMs were restricted after a 24-hour grace period, and 742,749 devices were restricted outright for fake or invalid IMEIs.",
+      "value": 2.8,
+      "unit": "million",
+      "label": "older phones restricted",
+      "sourceUrl": "https://guardian.ng/?p=2964507",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "By network, MTN had about 1.86 million restrictions (52%), Airtel about 1.38 million (39%), Glo 309,000 and T2 13,000.",
+      "sourceUrl": "https://www.legit.ng/business-economy/technology/1743839-ncc-flags-158-million-fake-phone-ids-unveils-code-nigerians-verify-devices/",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "The registration drive has logged about 6.95 million devices and 14.5 million IMEIs, counting dual-SIM phones, with 2.11 million devices added since late October, about 16,400 a day.",
+      "value": 6.95,
+      "unit": "million",
+      "label": "devices registered",
+      "sourceUrl": "https://guardian.ng/?p=2964507",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "Importers ran 8.8 million IMEI checks before uploading, and the system stopped over 607,000 irregularities, including 10,721 fake IMEIs not in the GSMA database.",
+      "sourceUrl": "https://guardian.ng/?p=2964507",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "The NCC has onboarded 874 importer and dealer accounts since October, 537 of them actively uploading, with 586 accounts in Kano and 77 in Lagos across 31 states.",
+      "sourceUrl": "https://www.legit.ng/business-economy/technology/1743839-ncc-flags-158-million-fake-phone-ids-unveils-code-nigerians-verify-devices/",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "The NCC sent 5.46 million SMS notices between 15 and 24 November, after which 75,357 phones became verified and 10,737 older phones were confirmed and whitelisted.",
+      "sourceUrl": "https://guardian.ng/?p=2964507",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "Mobile lines linked to fake handsets were highest in Kano (42,297), Kaduna (31,043), Bauchi (28,067) and Lagos (23,055).",
+      "sourceUrl": "https://www.legit.ng/business-economy/technology/1743839-ncc-flags-158-million-fake-phone-ids-unveils-code-nigerians-verify-devices/",
+      "basis": "verified"
+    },
+    {
+      "id": "c9",
+      "text": "IMEI cloning incidents were highest on smartphones (18,128), followed by Wi-Fi routers (6,532) and feature phones (6,342).",
+      "sourceUrl": "https://www.legit.ng/business-economy/technology/1743839-ncc-flags-158-million-fake-phone-ids-unveils-code-nigerians-verify-devices/",
+      "basis": "verified"
+    },
+    {
+      "id": "c10",
+      "text": "Buyers can dial *#06# to get a phone's IMEI and use the NCC's *315# USSD service to check its verification status, and are advised to keep their receipts.",
+      "sourceUrl": "https://www.legit.ng/business-economy/technology/1743839-ncc-flags-158-million-fake-phone-ids-unveils-code-nigerians-verify-devices/",
+      "basis": "verified"
+    },
+    {
+      "id": "c11",
+      "text": "Ayemo Omu, the NCC's Head of Compliance Analytics and Intelligence Unit, spoke to journalists in Lagos, and Kings Adeyemi of the NCC said pre-upload IMEI checks and *315# verification are live across all networks.",
+      "sourceUrl": "https://guardian.ng/?p=2964507",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the Guardian report",
+      "url": "https://guardian.ng/?p=2964507"
+    }
+  ]
+}
