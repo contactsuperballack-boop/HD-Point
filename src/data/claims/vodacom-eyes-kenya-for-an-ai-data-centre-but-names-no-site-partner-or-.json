@@ -1,0 +1,86 @@
+{
+  "slug": "vodacom-eyes-kenya-for-an-ai-data-centre-but-names-no-site-partner-or-",
+  "title": "Vodacom eyes Kenya for an AI data centre but names no site, partner or cost",
+  "type": "ecosystem",
+  "topic": "ai",
+  "region": "Kenya",
+  "date": "2026-12-25T08:41:18.312Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Vodacom Group CEO Shameel Joosub said the company looks at South Africa, Kenya and Egypt as its three big markets for AI data centre hubs, and that planning for South Africa and Kenya is still very early.",
+      "value": 3,
+      "unit": "markets",
+      "label": "big AI data centre markets",
+      "sourceUrl": "https://techcentral.co.za/vodacom-ai-data-centre-hubs-south-africa-kenya-egypt/288232/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "In Egypt, Vodafone Egypt plans a sovereign AI data centre with Elsewedy Electric and Cassava Technologies at a total cost of about $1B over the next couple of years, with Vodafone Egypt owning about 30%.",
+      "value": 1,
+      "unit": "billion dollars",
+      "label": "Egypt project cost",
+      "sourceUrl": "https://techcentral.co.za/vodacom-ai-data-centre-hubs-south-africa-kenya-egypt/288232/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "The Egyptian facility will be built in modules, and Joosub said new builds elsewhere would follow that model: secure the property, then build in stages as demand grows.",
+      "sourceUrl": "https://techcentral.co.za/vodacom-ai-data-centre-hubs-south-africa-kenya-egypt/288232/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Joosub said power is the priority and that Vodacom wants partners to share costs, because existing Vodacom data centres were not built for hyperscalers.",
+      "sourceUrl": "https://techcentral.co.za/vodacom-ai-data-centre-hubs-south-africa-kenya-egypt/288232/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Vodafone's half-year results, published 10 November 2026, say it is making targeted investments in data centres in Egypt, Kenya and Türkiye, the only sentence about a Kenyan data centre in the 64-page document.",
+      "sourceUrl": "https://tech-ish.com/2026/11/27/vodafone-kenya-data-centres-safaricom/",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "No site, partner, size, cost or date has been named for Kenya, and Safaricom's half-year results do not use the phrase data centre.",
+      "sourceUrl": "https://tech-ish.com/2026/11/27/vodafone-kenya-data-centres-safaricom/",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "In Egypt, about 70% of the money would be borrowed and kept off Vodafone Egypt's accounts, with hyperscalers such as AWS, Microsoft and Google as target buyers.",
+      "value": 70,
+      "unit": "percent",
+      "label": "Egypt project funded by debt",
+      "sourceUrl": "https://tech-ish.com/2026/11/27/vodafone-kenya-data-centres-safaricom/",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "Airtel's Nxtra is building a 44 MW site at Tatu City near Nairobi, now aiming to finish in July 2027, and the Microsoft and G42 Olkaria project stalled in May 2026.",
+      "sourceUrl": "https://tech-ish.com/2026/11/27/vodafone-kenya-data-centres-safaricom/",
+      "basis": "verified"
+    },
+    {
+      "id": "c9",
+      "text": "Regulation 26 of Kenya's Data Protection (General) Regulations 2021 requires data handled for ID registration, elections, public finance, schools and health care to be processed through a server and data centre in Kenya, or to have at least one copy kept there.",
+      "sourceUrl": "https://tech-ish.com/2026/11/27/vodafone-kenya-data-centres-safaricom/",
+      "basis": "verified"
+    },
+    {
+      "id": "c10",
+      "text": "Vodacom completed buying an effective 20% of Safaricom on 30 June 2026, taking its stake to 55%, but the High Court declared the sale null and void on 15 September 2026 and the Court of Appeal has kept the status quo pending a fast-tracked appeal.",
+      "sourceUrl": "https://tech-ish.com/2026/11/27/vodafone-kenya-data-centres-safaricom/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the TechCentral report",
+      "url": "https://techcentral.co.za/vodacom-ai-data-centre-hubs-south-africa-kenya-egypt/288232/"
+    }
+  ]
+}
