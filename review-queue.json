@@ -155,5 +155,12 @@
       "write percentages with the % symbol"
     ],
     "at": "2026-12-19T11:22:52.375Z"
+  },
+  {
+    "slug": "liquid-ai-releases-dflash2-drafters-for-4-bit-lfm3-on-edge-devices",
+    "qaPass": true,
+    "fails": [],
+    "warnings": [],
+    "at": "2026-12-25T12:56:39.193Z"
   }
 ]

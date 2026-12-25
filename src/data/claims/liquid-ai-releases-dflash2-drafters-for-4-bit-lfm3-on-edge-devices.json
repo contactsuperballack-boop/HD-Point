@@ -1,0 +1,69 @@
+{
+  "slug": "liquid-ai-releases-dflash2-drafters-for-4-bit-lfm3-on-edge-devices",
+  "title": "Liquid AI Releases DFlash2 Drafters for 4-bit LFM3 on Edge Devices",
+  "type": "product_launch",
+  "topic": "ai",
+  "region": "Global",
+  "date": "2026-12-25T12:56:39.193Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Liquid AI released the LFM3-DFlash2 drafter family on 21 December 2026, featuring LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 speculative-decoding draft models.",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "Each drafter has 338.8M parameters and drafts the next 15 tokens in one pass.",
+      "value": 338.8,
+      "unit": "million parameters",
+      "label": "drafter parameters",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "On an Apple M5 Max, LFM3-1.7B generates 1,353 tokens per second with the recommended sampling, 3.4x faster than without a drafter.",
+      "value": 1353,
+      "unit": "tokens per second",
+      "label": "M5 Max LFM3-1.7B generation speed",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "On a Samsung Galaxy S26 Ultra, LFM3-1.7B generates 178 tokens per second, 4.5x faster than without a drafter.",
+      "value": 178,
+      "unit": "tokens per second",
+      "label": "Galaxy S26 Ultra LFM3-1.7B generation speed",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "LFM3-VL-2B reaches 1,283 tokens per second on the Apple M5 Max, 3.0x its baseline of 426.",
+      "value": 1283,
+      "unit": "tokens per second",
+      "label": "M5 Max LFM3-VL-2B generation speed",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "LFM3-VL-2B reaches 195 tokens per second on the Samsung Galaxy S26 Ultra, 3.8x its baseline of 51.",
+      "value": 195,
+      "unit": "tokens per second",
+      "label": "Galaxy S26 Ultra LFM3-VL-2B speed",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "Liquid AI released the models on December 21, 2026, pairing them with an Apple silicon reference engine and a decoding method that preserves the target model’s output distribution under sampling.",
+      "sourceUrl": "https://www.unite.ai/liquid-ai-releases-dflash2-drafters-for-4-bit-lfm3-on-edge-devices/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}
