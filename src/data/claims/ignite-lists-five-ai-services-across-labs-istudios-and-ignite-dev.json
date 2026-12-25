@@ -1,0 +1,112 @@
+{
+  "slug": "ignite-lists-five-ai-services-across-labs-istudios-and-ignite-dev",
+  "title": "Ignite lists five AI services across Labs, iStudios and Ignite Dev",
+  "type": "startup_feature",
+  "topic": "startups",
+  "region": "Africa",
+  "date": "2026-10-30T19:41:48.070Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Ignite describes itself as an SI-native company and says it is part of TrustBridge Corp, which provides its ownership, governance and long-term direction.",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c2",
+      "text": "Ignite lists five services, each sold as a service: SI Products, Data, Experts, Evaluation and Benchmark.",
+      "value": 5,
+      "unit": "services",
+      "label": "services offered",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c3",
+      "text": "It says it works through three arms: Ignite Labs, iStudios and Ignite Dev.",
+      "value": 3,
+      "unit": "arms",
+      "label": "Ignite arms",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c4",
+      "text": "Ignite says it works remotely from Africa so that teams anywhere can work with it, and the site names no city or country, no prices and no team members.",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c5",
+      "text": "Ignite Labs lists five offerings: AI assistants and agents, product design and development, MCPs, skills and plugins, data models, and knowledge and RAG systems.",
+      "value": 5,
+      "unit": "offerings",
+      "label": "Ignite Labs offerings",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/labs/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c6",
+      "text": "Labs says it has built HAIRE, a hiring product that turns hiring needs into structured profiles, evaluates applicants through evidence and assessment, and produces shortlists for human decision-makers, and a Smart CRM with reply detection and AI-drafted replies.",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/labs/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c7",
+      "text": "Labs describes a three-step process: listen, shape, then build and deliver.",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/labs/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c8",
+      "text": "iStudios, which the site calls the creative engine, works remotely with teams in Nigeria and offers iCreate (motion graphics, UI/UX and graphic design, scripting and strategy, image and video production, sound and voice) and iMedia (branding, sales and affiliate marketing, automated systems and agents).",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/studios/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c9",
+      "text": "iStudios says it has more than 30 happy clients and has completed more than 20 projects, and it names Ajiya Urban Rise, Crafted Spaces and Sub-Saharan Papers as clients.",
+      "value": 30,
+      "unit": "clients",
+      "label": "happy clients",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/studios/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c10",
+      "text": "Ignite Dev is the learning and careers arm, with Cohort 1, Cohort 2 and Cohort 3, each marked \"Dates and fees to be announced\".",
+      "value": 3,
+      "unit": "cohorts",
+      "label": "Ignite Dev cohorts",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/dev/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c11",
+      "text": "Its core technology tracks cover AI models and workflow, prompt and context engineering, cybersecurity and cloud computing, and agentic AI, alongside professional tracks in web and app development, design, data, product, and marketing and content.",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/dev/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c12",
+      "text": "Participants build a portfolio with an on-page builder, and the site says sending it to Ignite does not guarantee a gig.",
+      "sourceUrl": "https://ignite-website-murex.vercel.app/dev/",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Visit Ignite",
+      "url": "https://ignite-website-murex.vercel.app/"
+    },
+    {
+      "label": "See Ignite Labs",
+      "url": "https://ignite-website-murex.vercel.app/labs/"
+    },
+    {
+      "label": "Join Ignite Dev",
+      "url": "https://ignite-website-murex.vercel.app/dev/"
+    }
+  ]
+}
