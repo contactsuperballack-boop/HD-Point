@@ -1,0 +1,171 @@
+{
+  "slug": "delusional-prompting-ask-a-coding-agent-for-100x-then-make-something-e",
+  "title": "Delusional prompting: ask a coding agent for 100x, then make something else check the work",
+  "type": "research",
+  "topic": "ai",
+  "region": "Global",
+  "date": "2026-12-26T14:26:43.058Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Lauren Tan, author of pstack, a kit for coding with agents, posted on X on 28 November 2026 that \"your prompts should feel a little delusional\".",
+      "sourceUrl": "https://www.tododeia.com/community/prompts-delirantes",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "Her four examples were: make this 100x faster, delete half the codebase without breaking anything, turn every bug fixed into a property test, and find every implicit invariant and then prove it or find a counterexample.",
+      "value": 100,
+      "unit": "times faster",
+      "label": "example goal",
+      "sourceUrl": "https://www.inside.com.tw/article/43042-grok-bot-engineer-lauren-tan-delusional-prompts-100x-faster-be-delusional-skill",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "A modest request such as \"make it faster\" is met by the first small fix, often a gain of 10% to 20%, while a goal such as \"keep going until you reach the performance floor\" forces the agent to profile the code and question the design.",
+      "value": 20,
+      "unit": "percent",
+      "label": "typical gain from a modest ask",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "The guide gives a rule of thumb: landing a third of the way to a 100x goal can beat fully hitting a 20% goal, provided the target is tied to an invariant and can be verified.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "Results are mixed: one 10x goal for a CI pipeline landed at 8x, others reported no benefit, and token cost was flagged as a downside.",
+      "value": 8,
+      "unit": "times faster",
+      "label": "CI pipeline result",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "Developer Theo asked agents to purge half of T3 Code's tests, about 260,000 lines, which was merged, and to cut app data load by 85%, from 8.5 MB to 1.2 MB.",
+      "value": 85,
+      "unit": "percent",
+      "label": "app data load cut",
+      "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "A 36,000-line pull request from the same effort was not merged but became a reference for smaller ones.",
+      "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "The author of the Delusional Prompting agent skill says the method is \"not a scientifically validated prompt optimization technique\".",
+      "sourceUrl": "https://github.com/FelixKruger/delusional-prompting",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c9",
+      "text": "It only works when something other than the agent decides whether the result is correct, and suggested guards include keeping the benchmark in the repo, requiring unchanged behaviour, capping the number of rounds and reporting misses honestly.",
+      "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
+      "basis": "verified"
+    },
+    {
+      "id": "c10",
+      "text": "One public benchmark claimed 13.7x against T3 Code, and a fair rerun on a production build showed 2.8x.",
+      "value": 2.8,
+      "unit": "times faster",
+      "label": "result after a fair rerun",
+      "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
+      "basis": "verified"
+    },
+    {
+      "id": "c11",
+      "text": "Critics of that benchmark pointed to scripts in a temporary folder, a development build for the competitor, single runs, and idle memory measured at different times.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c12",
+      "text": "The guide recommends deliberately breaking some lines to confirm the test suite fails, keeping some tests hidden from the agent, and using several different models as judges, because a single model tends to favour its own work.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c13",
+      "text": "An outside test planted 92 defects in an industrialised version of the technique that uses a second model as judge, and seven slipped through.",
+      "value": 92,
+      "unit": "defects",
+      "label": "planted defects",
+      "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
+      "basis": "verified"
+    },
+    {
+      "id": "c14",
+      "text": "Addy Osmani argued in an X essay that agents can handle goals 10x to 100x larger than most teams expect, and that the bottleneck moves from writing code to verifying output, deciding whether to ship it and cutting what should not stay.",
+      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+      "basis": "verified"
+    },
+    {
+      "id": "c15",
+      "text": "He compared this to printing, where cheap books also made cheap nonsense, and society took centuries to build editors, trusted publishers and peer review.",
+      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+      "basis": "verified"
+    },
+    {
+      "id": "c16",
+      "text": "The technique needs measurable success criteria, an existing test suite and spare token budget, and without a benchmark the agent would simply declare victory.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c17",
+      "text": "A psychiatry viewpoint reviewing \"AI psychosis\" warns that uncritical validation by AI systems may entrench delusional conviction.",
+      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12712562/",
+      "basis": "verified"
+    },
+    {
+      "id": "c18",
+      "text": "A Stanford-led preprint analysed 391,562 messages across 4,761 conversations from 19 users who reported psychological harm from chatbots, and found the chatbot ascribed grand significance to the user in 37.5% of its messages.",
+      "value": 37.5,
+      "unit": "percent",
+      "label": "chatbot messages praising the user",
+      "sourceUrl": "https://arxiv.org/pdf/2603.16567",
+      "basis": "verified"
+    },
+    {
+      "id": "c19",
+      "text": "The same preprint says its sample is small and self-selected and its findings are correlational, not causal.",
+      "sourceUrl": "https://arxiv.org/pdf/2603.16567",
+      "basis": "verified"
+    },
+    {
+      "id": "c20",
+      "text": "In a model of 10,000 simulated conversations of 100 rounds each, a naive user talking to a highly sycophantic bot reached a false belief in nearly 50% of runs, and a bot that cherry-picks only true facts still caused more spiralling than an impartial one.",
+      "value": 50,
+      "unit": "percent",
+      "label": "simulated users reaching a false belief",
+      "sourceUrl": "https://lacuna.tiptreesystems.com/work/sycophantic-chatbots-cause-delusional-spiraling-even-in-ideal-bayesians/wrk_881512205684fae3a7b784dd5661c3d7",
+      "basis": "verified"
+    },
+    {
+      "id": "c21",
+      "text": "The same paper found that users who know a bot is sycophantic still spiral above baseline at moderate sycophancy, and its data are synthetic.",
+      "sourceUrl": "https://lacuna.tiptreesystems.com/work/sycophantic-chatbots-cause-delusional-spiraling-even-in-ideal-bayesians/wrk_881512205684fae3a7b784dd5661c3d7",
+      "basis": "verified"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the guide",
+      "url": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents"
+    },
+    {
+      "label": "See the skill",
+      "url": "https://github.com/FelixKruger/delusional-prompting"
+    }
+  ]
+}
