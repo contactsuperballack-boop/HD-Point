@@ -6,7 +6,7 @@
 .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.5s ease-out forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.rise,.grow,.draw{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
-</style><rect width="960" height="358" rx="10" fill="#141923"/><text x="24" y="40" font-size="21" font-weight="700" fill="#E8ECF4">Delusional prompting: ask a coding agent for 100x, then make something else check the work</text><g class="rise" style="animation-delay:0.00s"><text x="24" y="98" font-size="17" fill="#E8ECF4">typical gain from a modest ask</text></g>
+</style><rect width="960" height="358" rx="10" fill="#141923"/><text x="24" y="40" font-size="21" font-weight="700" fill="#E8ECF4">Delusional prompting explained: set a coding agent an outsized goal, then prove it worked</text><g class="rise" style="animation-delay:0.00s"><text x="24" y="98" font-size="17" fill="#E8ECF4">typical gain from a modest ask</text></g>
 <rect class="grow" style="animation-delay:0.20s" x="260" y="74" width="132" height="34" rx="4" fill="#C7CFDD"/>
 <text class="rise" style="animation-delay:0.90s" x="400" y="99" font-size="17" font-weight="700" fill="#F4F6FA">20%</text><g class="rise" style="animation-delay:0.18s"><text x="24" y="160" font-size="17" fill="#E8ECF4">app data load cut</text></g>
 <rect class="grow" style="animation-delay:0.38s" x="260" y="136" width="560" height="34" rx="4" fill="#C7CFDD"/>
