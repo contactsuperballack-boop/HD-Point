@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Inter,Arial,sans-serif" role="img" aria-label="Delusional prompting loop: outsized goal, benchmark in the repo, capped agent rounds, judges from different models, honest report, human review">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6578"/></marker></defs>
+<rect width="960" height="420" rx="18" fill="#F4F6FA"/>
+<text x="40" y="38" font-size="15" font-weight="700" fill="#141923" letter-spacing="1.5">THE LOOP</text>
+<rect x="40" y="60" width="250" height="118" rx="14" fill="#FFFFFF" stroke="#C7CFDD" stroke-width="1.5"/>
+<circle cx="68" cy="90" r="14" fill="#141923"/><text x="68" y="95" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="92" y="96" font-size="18" font-weight="700" fill="#141923">Outsized goal</text>
+<text x="62" y="128" font-size="14.5" fill="#3A4254">One lever, one number,</text>
+<text x="62" y="150" font-size="14.5" fill="#3A4254">a baseline</text>
+<rect x="355" y="60" width="250" height="118" rx="14" fill="#FFFFFF" stroke="#C7CFDD" stroke-width="1.5"/>
+<circle cx="383" cy="90" r="14" fill="#141923"/><text x="383" y="95" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="407" y="96" font-size="18" font-weight="700" fill="#141923">Benchmark in repo</text>
+<text x="377" y="128" font-size="14.5" fill="#3A4254">Baseline recorded on a</text>
+<text x="377" y="150" font-size="14.5" fill="#3A4254">production build</text>
+<rect x="670" y="60" width="250" height="118" rx="14" fill="#FFFFFF" stroke="#C7CFDD" stroke-width="1.5"/>
+<circle cx="698" cy="90" r="14" fill="#141923"/><text x="698" y="95" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="722" y="96" font-size="18" font-weight="700" fill="#141923">Agent rounds</text>
+<text x="692" y="128" font-size="14.5" fill="#3A4254">Behaviour unchanged,</text>
+<text x="692" y="150" font-size="14.5" fill="#3A4254">number of rounds capped</text>
+<rect x="670" y="250" width="250" height="118" rx="14" fill="#FFFFFF" stroke="#C7CFDD" stroke-width="1.5"/>
+<circle cx="698" cy="280" r="14" fill="#141923"/><text x="698" y="285" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="722" y="286" font-size="18" font-weight="700" fill="#141923">Judges</text>
+<text x="692" y="318" font-size="14.5" fill="#3A4254">Different models rerun it,</text>
+<text x="692" y="340" font-size="14.5" fill="#3A4254">hidden tests, broken-line check</text>
+<rect x="355" y="250" width="250" height="118" rx="14" fill="#FFFFFF" stroke="#C7CFDD" stroke-width="1.5"/>
+<circle cx="383" cy="280" r="14" fill="#141923"/><text x="383" y="285" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="407" y="286" font-size="18" font-weight="700" fill="#141923">Honest report</text>
+<text x="377" y="318" font-size="14.5" fill="#3A4254">Best measured result and</text>
+<text x="377" y="340" font-size="14.5" fill="#3A4254">what was never verified</text>
+<rect x="40" y="250" width="250" height="118" rx="14" fill="#FFFFFF" stroke="#C7CFDD" stroke-width="1.5"/>
+<circle cx="68" cy="280" r="14" fill="#141923"/><text x="68" y="285" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="92" y="286" font-size="18" font-weight="700" fill="#141923">Human review</text>
+<text x="62" y="318" font-size="14.5" fill="#3A4254">You decide whether</text>
+<text x="62" y="340" font-size="14.5" fill="#3A4254">to merge</text>
+<path d="M290 119H349" stroke="#5B6578" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M605 119H664" stroke="#5B6578" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M740 178V244" stroke="#5B6578" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M670 309H611" stroke="#5B6578" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M355 309H296" stroke="#5B6578" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M880 250 V186" stroke="#A5AEC0" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<text x="810" y="208" font-size="12.5" fill="#5B6578" text-anchor="middle">Check fails:</text><text x="810" y="226" font-size="12.5" fill="#5B6578" text-anchor="middle">next round</text>
+<text x="480" y="402" font-size="13" fill="#5B6578" text-anchor="middle">Assembled from the guards in the MindStudio guide, the daily.dev digest and the be-delusional playbook</text>
+</svg>
