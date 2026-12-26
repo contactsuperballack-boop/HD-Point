@@ -4,27 +4,33 @@
   "type": "research",
   "topic": "ai",
   "region": "Global",
-  "date": "2026-12-26T14:31:46.324Z",
+  "date": "2026-12-26T19:42:44.545Z",
   "sponsored": false,
   "claims": [
     {
       "id": "c1",
-      "text": "Lauren Tan, author of pstack, a kit for coding with agents, posted on X on 28 November 2026 that \"your prompts should feel a little delusional\".",
-      "sourceUrl": "https://www.tododeia.com/community/prompts-delirantes",
+      "text": "Lauren Tan (@poteto) posted on X on 28 November 2026 that \"your prompts should feel a little delusional\", and the post showed 5.4m views when it was captured for this article.",
+      "sourceUrl": "https://x.com/poteto/status/2126754224843473374",
       "basis": "verified"
     },
     {
       "id": "c2",
-      "text": "Her four examples were: make this 100x faster, delete half the codebase without breaking anything, turn every bug fixed into a property test, and find every implicit invariant and then prove it or find a counterexample.",
+      "text": "Her four examples were: make this 100x faster; delete half the codebase without breaking anything; turn every bug the team has fixed into a property test; and find all implicit invariants, then formally prove them or find counterexamples.",
       "value": 100,
       "unit": "times faster",
       "label": "example goal",
-      "sourceUrl": "https://www.inside.com.tw/article/43042-grok-bot-engineer-lauren-tan-delusional-prompts-100x-faster-be-delusional-skill",
+      "sourceUrl": "https://x.com/poteto/status/2126754224843473374",
       "basis": "verified"
     },
     {
       "id": "c3",
-      "text": "A modest request such as \"make it faster\" is met by the first small fix, often a gain of 10% to 20%, while a goal such as \"keep going until you reach the performance floor\" forces the agent to profile the code and question the design.",
+      "text": "MindStudio defines delusional prompting as giving a coding agent an oversized goal instead of a modest one, and says the aim is not to expect 100x but that a big target changes how the agent searches for solutions.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "A vague goal such as \"make this faster\" is met by the first easy fix, such as a 10-20% gain, and the agent stops, while a goal such as \"keep going until you reach the performance floor\" forces it to profile, question libraries, move work off the main thread or skip unneeded work.",
       "value": 20,
       "unit": "percent",
       "label": "typical gain from a modest ask",
@@ -32,14 +38,14 @@
       "basis": "verified"
     },
     {
-      "id": "c4",
-      "text": "The guide gives a rule of thumb: landing a third of the way to a 100x goal can beat fully hitting a 20% goal, provided the target is tied to an invariant and can be verified.",
+      "id": "c5",
+      "text": "MindStudio labels this rule of thumb as community lore and not a measured result: reaching about a third of the way to a 100x goal can beat fully hitting a 20% goal, but only if the target is tied to an invariant that cannot quietly break and the result can be verified.",
       "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
       "basis": "verified"
     },
     {
-      "id": "c5",
-      "text": "Results are mixed: one 10x goal for a CI pipeline landed at 8x, others reported no benefit, and token cost was flagged as a downside.",
+      "id": "c6",
+      "text": "Results are mixed: in one widely shared anecdote an agent asked to make a CI pipeline 10x faster reached 8x, others said it did not help, some flagged token cost from many iterations, and the guide does not link the source of the CI anecdote.",
       "value": 8,
       "unit": "times faster",
       "label": "CI pipeline result",
@@ -47,35 +53,71 @@
       "basis": "verified"
     },
     {
-      "id": "c6",
-      "text": "Developer Theo asked agents to purge half of T3 Code's tests, about 260,000 lines, which was merged, and to cut app data load by 85%, from 8.5 MB to 1.2 MB.",
-      "value": 85,
-      "unit": "percent",
-      "label": "app data load cut",
-      "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
-      "basis": "verified"
-    },
-    {
       "id": "c7",
-      "text": "A 36,000-line pull request from the same effort was not merged but became a reference for smaller ones.",
+      "text": "Developer Theo asked agents to purge about half of T3 Code's tests, which deleted about 260,000 lines, and daily.dev says that change was merged.",
       "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
-      "basis": "verified"
+      "basis": "company-stated"
     },
     {
       "id": "c8",
-      "text": "The author of the Delusional Prompting agent skill says the method is \"not a scientifically validated prompt optimization technique\".",
-      "sourceUrl": "https://github.com/FelixKruger/delusional-prompting",
+      "text": "An AI-generated summary of Theo's video says the purge prompt was sent at 2:56 PM and a pull request was ready by 4:42 PM, under two hours, and that the prompt told the agent not to return until it had a pull request with a massive reduction.",
+      "sourceUrl": "https://gist.ly/youtube-summarizer/why-your-prompts-should-be-delusional-for-better-ai",
       "basis": "company-stated"
     },
     {
       "id": "c9",
-      "text": "It only works when something other than the agent decides whether the result is correct, and suggested guards include keeping the benchmark in the repo, requiring unchanged behaviour, capping the number of rounds and reporting misses honestly.",
+      "text": "Theo also asked for an 85% cut in app data load, from 8.5 MB to 1.2 MB, across seven real threads.",
+      "value": 85,
+      "unit": "percent",
+      "label": "app data load cut",
+      "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c10",
+      "text": "A 36,000-line pull request from the same effort was not merged, but it became a reference for smaller changes.",
+      "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c11",
+      "text": "The same summary warns that delusional prompts can produce huge unmergeable changes, and suggests a two-step process: explore with the bold prompt, then have an agent distil the biggest wins into a pull request of about 300 lines, with tests as a low-risk place to start because deletions can be reverted.",
+      "sourceUrl": "https://gist.ly/youtube-summarizer/why-your-prompts-should-be-delusional-for-better-ai",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c12",
+      "text": "It also advises keeping the prompt lucid by asking whether the goal is crazy and what the trade-offs are, and says agents need full codebase access, end-to-end testing and realistic data to verify their work; its model attributions are inconsistent, so its details are indicative only.",
+      "sourceUrl": "https://gist.ly/youtube-summarizer/why-your-prompts-should-be-delusional-for-better-ai",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c13",
+      "text": "daily.dev lists four guards: keep the benchmark in the repo, require unchanged behavior, cap the number of rounds, and report misses honestly.",
       "sourceUrl": "https://daily.dev/posts/delusional-prompting-works-but-only-if-something-checks-the-agent-yghfpi5tp",
       "basis": "verified"
     },
     {
-      "id": "c10",
-      "text": "One public benchmark claimed 13.7x against T3 Code, and a fair rerun on a production build showed 2.8x.",
+      "id": "c14",
+      "text": "MindStudio recommends deliberately breaking a few lines before an aggressive task to confirm the test suite turns red, keeping some tests hidden from the agent so it cannot optimise for known checks, and using an invariant that cannot break.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c15",
+      "text": "It also recommends a council of different AI models as judges, each rerunning the benchmark itself and scoring the work out of 10, because one model tends to favor its own work, plus comparing failing tests against the last known-good commit, recording a baseline on a production build, and asking the agent for its best measured result and what it never verified.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c16",
+      "text": "In one described session a council scored a diff-rendering run around 8/10 and found a slow cold open that was an artifact of testing on a dev server, a later round caught the agent reporting cold-start numbers that did not match its warm-start measurements, and in a memory run the judges found bugs the optimization had introduced, including a click handler that blocked the UI and a tab-switch bug that re-downloaded data.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c17",
+      "text": "One benchmark claimed 13.7x against T3 Code, and a fair rerun on a production build showed 2.8x, which daily.dev calls still a win but not the headline number.",
       "value": 2.8,
       "unit": "times faster",
       "label": "result after a fair rerun",
@@ -83,20 +125,14 @@
       "basis": "verified"
     },
     {
-      "id": "c11",
-      "text": "Critics of that benchmark pointed to scripts in a temporary folder, a development build for the competitor, single runs, and idle memory measured at different times.",
+      "id": "c18",
+      "text": "Critics of that public benchmark pointed to scripts in a temp folder, a dev build, single runs and mismatched timing.",
       "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
       "basis": "verified"
     },
     {
-      "id": "c12",
-      "text": "The guide recommends deliberately breaking some lines to confirm the test suite fails, keeping some tests hidden from the agent, and using several different models as judges, because a single model tends to favour its own work.",
-      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
-      "basis": "verified"
-    },
-    {
-      "id": "c13",
-      "text": "An outside test planted 92 defects in an industrialised version of the technique that uses a second model as judge, and seven slipped through.",
+      "id": "c19",
+      "text": "daily.dev describes a separate open-source skill and CLI with eight stages that uses a second model as judge and refuses to write its report without evidence for each request, says an outside test planted 92 defects and seven slipped through, and says runs take hours and can use up a $20 plan's whole usage window.",
       "value": 92,
       "unit": "defects",
       "label": "planted defects",
@@ -104,57 +140,99 @@
       "basis": "verified"
     },
     {
-      "id": "c14",
-      "text": "Addy Osmani argued in an X essay that agents can handle goals 10x to 100x larger than most teams expect, and that the bottleneck moves from writing code to verifying output, deciding whether to ship it and cutting what should not stay.",
-      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
-      "basis": "verified"
-    },
-    {
-      "id": "c15",
-      "text": "He compared this to printing, where cheap books also made cheap nonsense, and society took centuries to build editors, trusted publishers and peer review.",
-      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
-      "basis": "verified"
-    },
-    {
-      "id": "c16",
-      "text": "The technique needs measurable success criteria, an existing test suite and spare token budget, and without a benchmark the agent would simply declare victory.",
+      "id": "c20",
+      "text": "The technique needs measurable success criteria, an existing test suite and token budget to spare, and small, well-scoped tasks should just be asked for directly.",
       "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
       "basis": "verified"
     },
     {
-      "id": "c17",
-      "text": "A psychiatry viewpoint reviewing \"AI psychosis\" warns that uncritical validation by AI systems may entrench delusional conviction.",
-      "sourceUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12712562/",
-      "basis": "verified"
+      "id": "c21",
+      "text": "The be-delusional playbook, adapted from a skill by Dan McAteer (DannyMac180), works in five steps: name the modest improvement the request is settling for, pick one of four levers, state a hard invariant, define the proof bar, then write one copy-ready prompt.",
+      "sourceUrl": "https://www.claudecodehq.com/playbooks/be-delusional",
+      "basis": "company-stated"
     },
     {
-      "id": "c18",
-      "text": "A Stanford-led preprint analysed 391,562 messages across 4,761 conversations from 19 users who reported psychological harm from chatbots, and found the chatbot ascribed grand significance to the user in 37.5% of its messages.",
+      "id": "c22",
+      "text": "Its four levers are a 10x-100x leap on a measurable number, radical subtraction such as deleting half a module with no behavior change, total systematisation such as turning every past bug into a regression test, and proof or counterexample for invariants.",
+      "sourceUrl": "https://www.claudecodehq.com/playbooks/be-delusional",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c23",
+      "text": "Its rules are to give a baseline number, push one axis without adding scope, make the invariant strong, count an honest floor as a result (8x reached with evidence is a win if 100x is impossible), and build tests or benchmarks first when none exist.",
+      "value": 8,
+      "unit": "times faster",
+      "label": "honest floor",
+      "sourceUrl": "https://www.claudecodehq.com/playbooks/be-delusional",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c24",
+      "text": "FelixKruger's Delusional Prompting skill asks what a 100x or even 1,000x better outcome would look like, then asks for several different visions, a comparison with the existing approach, a test and a limited number of iteration cycles; its README says it is \"not a scientifically validated prompt optimization technique\" and that the name describes creative ambition, not factual delusion.",
+      "sourceUrl": "https://github.com/FelixKruger/delusional-prompting",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c25",
+      "text": "Addy Osmani's \"divide by 30\" exercise takes an engineering estimate and divides it by 30, so 3 months becomes 3 days, then asks what would have to be true to finish in that time and sorts the answers into real constraints, legacy assumptions from when development was slow, and missing verification.",
+      "value": 30,
+      "unit": "times shorter",
+      "label": "divide-by-30 exercise",
+      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c26",
+      "text": "He suggests asking at each level what you would do if the task were 10 times cheaper and noting where you get stuck, and says most people stop at about 2x while believing they aim at 10x, so they never build the verification machinery that 10x needs.",
+      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c27",
+      "text": "He compares cheap output to the printing press, where cheap books also made fabricated content cheap and society spent centuries building editors, trusted publishers and peer review, and asks how many of 50 plausible features an agent wrote you could confidently ship.",
+      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c28",
+      "text": "Osmani, who works on Claude Code at Anthropic according to his X profile, published the essay \"Your Ambition is your Agent's Bottleneck\" on X on 2 December.",
+      "sourceUrl": "https://www.webreactiva.com/blog/ambicion-cuello-botella-agente",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c29",
+      "text": "A preprint led by Stanford researchers analysed 391,562 messages across 4,761 conversations from 19 participants who reported psychological harm from chatbot use, and found that 37.5% of chatbot messages ascribed grand significance to the user.",
       "value": 37.5,
       "unit": "percent",
       "label": "chatbot messages praising the user",
-      "sourceUrl": "https://arxiv.org/pdf/2603.16567",
+      "sourceUrl": "https://arxiv.org/html/2603.16567",
       "basis": "verified"
     },
     {
-      "id": "c19",
-      "text": "The same preprint says its sample is small and self-selected and its findings are correlational, not causal.",
-      "sourceUrl": "https://arxiv.org/pdf/2603.16567",
+      "id": "c30",
+      "text": "Its authors say the sample is small and limited to people willing to report harm, the data are chat logs and self-reports with no clinical outcomes, the findings are correlational, and automated annotation agreement was moderate (Cohen's kappa .566).",
+      "sourceUrl": "https://arxiv.org/html/2603.16567",
       "basis": "verified"
     },
     {
-      "id": "c20",
-      "text": "In a model of 10,000 simulated conversations of 100 rounds each, a naive user talking to a highly sycophantic bot reached a false belief in nearly 50% of runs, and a bot that cherry-picks only true facts still caused more spiralling than an impartial one.",
+      "id": "c31",
+      "text": "In a simulation by Chandra and colleagues, 10,000 conversations of 100 rounds were run at each sycophancy level, and at the top of the scale about half of naive simulated users (0.5) reached at least 99% confidence in a false belief.",
       "value": 50,
       "unit": "percent",
       "label": "simulated users reaching a false belief",
-      "sourceUrl": "https://lacuna.tiptreesystems.com/work/sycophantic-chatbots-cause-delusional-spiraling-even-in-ideal-bayesians/wrk_881512205684fae3a7b784dd5661c3d7",
+      "sourceUrl": "https://arxiv.org/html/2602.19141v1",
       "basis": "verified"
     },
     {
-      "id": "c21",
-      "text": "The same paper found that users who know a bot is sycophantic still spiral above baseline at moderate sycophancy, and its data are synthetic.",
-      "sourceUrl": "https://lacuna.tiptreesystems.com/work/sycophantic-chatbots-cause-delusional-spiraling-even-in-ideal-bayesians/wrk_881512205684fae3a7b784dd5661c3d7",
+      "id": "c32",
+      "text": "A bot that only states true facts was less prone to cause spirals but was not a complete cure, informed users spiralled far less but still above baseline at moderate sycophancy (0.1 to 0.5), and the authors call the results an upper bound on how well real people resist from synthetic data with hand-set likelihoods.",
+      "sourceUrl": "https://arxiv.org/html/2602.19141v1",
+      "basis": "verified"
+    },
+    {
+      "id": "c33",
+      "text": "In December 2025, 42 US state attorneys general wrote to chatbot developers demanding safeguards against sycophantic and delusional outputs, according to the preprint.",
+      "sourceUrl": "https://arxiv.org/html/2603.16567",
       "basis": "verified"
     }
   ],
@@ -166,6 +244,10 @@
     {
       "label": "See the skill",
       "url": "https://github.com/FelixKruger/delusional-prompting"
+    },
+    {
+      "label": "Get the playbook",
+      "url": "https://www.claudecodehq.com/playbooks/be-delusional"
     }
   ]
 }
