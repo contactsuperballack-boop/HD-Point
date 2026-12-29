@@ -1,0 +1,39 @@
+{
+  "slug": "nigeria-digital-infrastructure-coalition-forms-ahead-of-cbn-deadline",
+  "title": "Nigeria Digital Infrastructure Coalition forms ahead of CBN deadline",
+  "type": "ecosystem",
+  "topic": "startups",
+  "region": "Nigeria",
+  "date": "2026-12-29T14:23:57.535Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Fifteen of Nigeria’s leading data centre and cloud providers formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria’s 1 January 2027 deadline for localising payment data.",
+      "sourceUrl": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "On Tuesday 22 December 2026 regulators inspected data centres in Lagos, including sites run by Digital Realty, Equinix and MTN.",
+      "sourceUrl": "https://www.riotimesonline.com/nigeria-inspects-data-centres-payment-data-rule-jan-2027/",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "The Central Bank of Nigeria issued a circular on 15 June 2026, reference PSS/DIR/PUB/CIR/001/004, requiring payments data generated in Nigeria to be stored and managed in Nigeria with full compliance from 1 January 2027.",
+      "sourceUrl": "https://www.riotimesonline.com/nigeria-inspects-data-centres-payment-data-rule-jan-2027/",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "A joint Central Bank of Nigeria and National Information Technology Development Agency survey of 44 responding financial institutions, taken from 13 to 27 October 2026, found that 18% had begun moving systems and 23% had signed local providers.",
+      "value": 44,
+      "unit": "financial institutions",
+      "label": "survey respondents",
+      "sourceUrl": "https://www.riotimesonline.com/nigeria-inspects-data-centres-payment-data-rule-jan-2027/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}
