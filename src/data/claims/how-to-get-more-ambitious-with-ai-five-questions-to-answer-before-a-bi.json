@@ -4,7 +4,7 @@
   "type": "skills_guide",
   "topic": "ai",
   "region": "Nigeria",
-  "date": "2027-01-01T20:12:05.743Z",
+  "date": "2027-01-02T18:47:47.583Z",
   "sponsored": false,
   "claims": [
     {
@@ -78,7 +78,7 @@
     },
     {
       "id": "c12",
-      "text": "MindStudio labels the rule of thumb that reaching about a third of the way to a 100x goal can beat fully hitting a 20% goal as community lore and not a measured result, and says it holds only if the target is tied to an invariant that cannot quietly break and the result can be verified.",
+      "text": "MindStudio labels the rule of thumb that reaching about a third of the way to a 100x goal can beat fully hitting a 20% goal as community lore and not a measured result, and says it holds only if the target is tied to an invariant (a condition that must stay true, such as passing tests) that cannot quietly break and the result can be verified.",
       "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
       "basis": "verified"
     },
@@ -120,7 +120,7 @@
     },
     {
       "id": "c19",
-      "text": "Claude wrote the search software, removed starlight, tested it on artificial objects inserted into real TESS telescope images, and searched up to 25,000 possible paths per patch of sky.",
+      "text": "Claude wrote the search software, removed starlight, tested it on artificial objects inserted into real images from the NASA TESS telescope, and searched up to 25,000 possible paths per patch of sky.",
       "sourceUrl": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/",
       "basis": "company-stated"
     },

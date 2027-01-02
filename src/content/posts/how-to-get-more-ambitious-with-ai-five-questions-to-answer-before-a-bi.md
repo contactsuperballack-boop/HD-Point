@@ -3,11 +3,11 @@ title: "How to get more ambitious with AI: five questions to answer before a big
 summary: "Nigerian firms went from under 5% AI use in 2022 to about 40% in 2025. Depth is the gap, and five questions help close it."
 description: "Nigerian firms went from under 5% AI use in 2022 to about 40% in 2025. Depth is the gap, and five questions help close it."
 style: launch
-date: 2027-01-01T20:12:05.743Z
+date: 2027-01-02T18:47:47.583Z
 type: skills_guide
 region: "Nigeria"
 sponsored: false
-draft: true
+draft: false
 verified: 14
 stated: 11
 topic: ai
@@ -22,20 +22,20 @@ image: "/assets/how-to-get-more-ambitious-with-ai-five-questions-to-answer-befor
 
 AI use among Nigerian formal firms rose from under 5% in 2022 to about 40% in 2025, according to the World Bank's Enterprise Survey on AI Adoption as reported by Nairametrics [[c1]](#src-c1). The same report adds that matching adoption rates does not mean matching depth or sophistication of use [[c2]](#src-c2).
 
-Depth is where ambition lives. A September Gallup and Microsoft survey found that 68% of AI-aware Nigerians expect AI to help their country, 20% had used it and 8.5% used it daily, against 22.8% of Americans [[c5]](#src-c5). PwC said on 18 May 2026 that African organisations show strong intent but fall behind global leaders in turning it into measurable returns [[c4]](#src-c4).
+Depth of use, meaning how far AI changes the way you work, is the subject of this guide. The two figures above measure different groups, formal firms in one and AI-aware Nigerians in the other [[c1]](#src-c1)[[c5]](#src-c5). A September Gallup and Microsoft survey found that 68% of AI-aware Nigerians expect AI to help their country, 20% had used it and 8.5% used it daily, against 22.8% of Americans [[c5]](#src-c5). PwC said on 18 May 2026 that African organisations show strong intent but fall behind global leaders in turning it into measurable returns [[c4]](#src-c4).
 
-This guide offers five questions to answer before you ask a model for something bigger than a single task. They draw on goal-setting research, an astronomy case, the delusional prompting debate and the limits Nigerian users report: data costs, power cuts and language coverage [[c9]](#src-c9)[[c18]](#src-c18)[[c11]](#src-c11)[[c7]](#src-c7)[[c24]](#src-c24).
+This guide offers five questions to answer before you ask a model for something bigger than a single task. They draw on goal-setting research, an astronomy case, the delusional prompting debate (asking a model for an oversized goal on purpose) and the limits Nigerian users report: data costs, power cuts and language coverage [[c9]](#src-c9)[[c18]](#src-c18)[[c11]](#src-c11)[[c7]](#src-c7)[[c24]](#src-c24).
 
 > **Key takeaways**
 > - Adoption is rising fast in Nigeria, but surveys show use and depth are different measures [[c1]](#src-c1)[[c2]](#src-c2)[[c3]](#src-c3).
 > - Specific, difficult goals beat "do your best" in 2002 goal-setting research, until ability runs out or commitment lapses [[c9]](#src-c9)[[c10]](#src-c10).
-> - Every bigger ask needs a floor that counts as partial success, and a check that does not rely on the model grading itself [[c18]](#src-c18)[[c20]](#src-c20)[[c22]](#src-c22).
+> - Every bigger ask needs a floor (the partial result you would still accept), and a check that does not rely on the model grading itself [[c18]](#src-c18)[[c20]](#src-c20)[[c22]](#src-c22).
 > - Data costs, power cuts and language coverage are planning inputs for African users, not footnotes [[c7]](#src-c7)[[c24]](#src-c24).
 > - Delusional prompting is community lore and not a validated method, so treat it as a hypothesis to test [[c12]](#src-c12)[[c15]](#src-c15).
 
 ## Use is not the same as ambition
 
-Several 2026 surveys measure AI use in Africa, and they disagree because they ask different people different questions [[c5]](#src-c5)[[c6]](#src-c6). The table puts them side by side.
+Several recent surveys measure AI use in Africa, and they disagree because they ask different people different questions [[c5]](#src-c5)[[c6]](#src-c6). The table puts them side by side.
 
 | Survey | Finding | Source |
 |---|---|---|
@@ -58,7 +58,7 @@ The AI version of this idea is called delusional prompting. MindStudio defines i
 
 The evidence is thin. MindStudio labels the rule that reaching a third of the way to a 100x goal can beat fully hitting a 20% goal as community lore and not a measured result [[c12]](#src-c12). The FelixKruger skill that popularised the idea says in its README that it is "not a scientifically validated prompt optimization technique" [[c15]](#src-c15). Results are mixed, and one widely shared anecdote had an agent asked for a 10x faster CI pipeline reach 8x [[c13]](#src-c13).
 
-Addy Osmani offers a calmer version, the "divide by 30" exercise: take an estimate of 3 months, divide it by 30, and ask what would have to be true to finish in 3 days [[c16]](#src-c16). He sorts the answers into real constraints, legacy assumptions and missing verification [[c16]](#src-c16).
+Addy Osmani offers a practical version, the "divide by 30" exercise: take an estimate of 3 months, divide it by 30, and ask what would have to be true to finish in 3 days [[c16]](#src-c16). He sorts the answers into real constraints, legacy assumptions and missing verification [[c16]](#src-c16).
 
 ## The five questions
 
@@ -74,15 +74,15 @@ Each question below names the evidence behind it and one exercise you can run on
 
 ### 1. What result would prove it worked?
 
-A target you can measure turns a request into a goal in the sense the research uses [[c9]](#src-c9). Compare two asks for a restaurant's WhatsApp ordering: "improve our replies" and "bring reply times from 15-20 minutes to under 5 minutes" [[c25]](#src-c25). The second is the shape of the result Grace AI Lab's Lagos restaurant customer reportedly recorded, alongside a 30% drop in order errors, though the article does not say who measured it [[c25]](#src-c25).
+A target you can measure turns a request into a goal in the sense the research uses [[c9]](#src-c9). Compare two asks for a restaurant's WhatsApp ordering: "improve our replies" and "bring reply times from 15-20 minutes to under 5 minutes" [[c25]](#src-c25). The second is the shape of one vendor-reported result from a Lagos restaurant using Grace AI Lab's system, which reportedly recorded a 30% drop in order errors; the article does not say who measured it [[c25]](#src-c25).
 
-Bigger is not the only direction. Terence Tao argues that AI used with more imagination than pointing an agent at open problems can reward exposition, community building and new directions [[c23]](#src-c23). A goal can be better aimed as well as larger [[c23]](#src-c23).
+Terence Tao argues that AI used with more imagination than pointing an agent at open problems can reward exposition, community building and new directions [[c23]](#src-c23). A goal can be better aimed as well as larger [[c23]](#src-c23).
 
-Exercise: pick a task you repeat weekly. Write the current result as a number, then write the number you would be proud of, and ask the model what would have to be true to reach it [[c16]](#src-c16).
+Exercise: pick a task you repeat weekly. Write the current result as a number, then write the number you would be proud of, and ask the model what would have to be true to reach it [[c16]](#src-c16). Turn each answer into a line of your prompt, and drop the ones you cannot do [[c16]](#src-c16).
 
 ### 2. What counts as partial success?
 
-Koblischke asked Claude to find Planet Nine and added that a new dwarf planet candidate would do [[c18]](#src-c18). The fallback kept a very large goal useful: the search produced a promising candidate in just under five hours [[c18]](#src-c18).
+Koblischke, an astrophysics PhD student, asked Claude to find Planet Nine and added that a new dwarf planet candidate would do [[c18]](#src-c18). The fallback kept a very large goal useful: the search produced a promising candidate in just under five hours [[c18]](#src-c18).
 
 MindStudio's rule of thumb points the same way, with the caveat that it is lore and needs an invariant that cannot quietly break [[c12]](#src-c12). Write down the floor before you start, so a partial result is recorded as progress and not as a failure [[c12]](#src-c12).
 
@@ -106,21 +106,21 @@ MindStudio recommends deliberately breaking a few lines to confirm the test suit
 
 Osmani says most people stop at about 2x while believing they aim at 10x, so they never build the verification machinery that 10x needs [[c17]](#src-c17). Students in the Opera survey show the same instinct: 61% worry about convincing but incorrect answers [[c8]](#src-c8).
 
-Exercise: name the person, dataset or second tool that will check the result, and write what a failing result would look like [[c14]](#src-c14)[[c20]](#src-c20).
+Exercise: name the person, dataset or second tool that will check the result, and write what a failing result would look like [[c14]](#src-c14)[[c20]](#src-c20). A small trader can read each drafted reply against the real order before sending it [[c14]](#src-c14).
 
 ### 5. When do you stop?
 
 Ability limits are real [[c10]](#src-c10). MindStudio says the technique needs measurable success criteria, some users flagged token cost from many iterations and small, well-scoped tasks should just be asked for directly [[c13]](#src-c13).
 
-Set a cap before you begin: a limit on attempts, a time limit or a data budget [[c13]](#src-c13). When the cap arrives, compare the result with the floor from question 2 and decide whether to continue [[c10]](#src-c10)[[c12]](#src-c12).
+Set a cap before you begin: a limit on attempts, a time limit or a data budget [[c13]](#src-c13). When the cap arrives, continue only if the result is above your floor from question 2 and the check from question 4 passed; otherwise stop and ask what input was missing [[c10]](#src-c10)[[c12]](#src-c12).
 
 ## A worked example for a small business
 
-This illustration is assembled from the five questions and is not a quote from any source [[c9]](#src-c9)[[c18]](#src-c18). A Lagos food seller replies to orders on WhatsApp and wants a bigger result than faster typing.
+This illustration is assembled from the five questions and is not a quote from any source [[c9]](#src-c9)[[c18]](#src-c18). A Lagos food seller replies to orders on WhatsApp and wants a bigger result than faster typing. Remove customers' names and phone numbers from the messages before attaching them [[c25]](#src-c25).
 > 
-> I run a food business in Lagos and take orders on WhatsApp. Reply times are now between 15 and 20 minutes. Goal: under 5 minutes, with fewer wrong orders. If you cannot reach that, give me the best result you can and tell me what you could not do. I am attaching real customer messages in English and Pidgin. Test your draft replies on them and list the ones you are least sure about. Tell me what I should check myself before I use this with customers. Give me a single draft and wait for my review.
+> I run a food business in Lagos and take orders on WhatsApp. Reply times are now between 15 and 20 minutes. Goal: under 5 minutes, and fewer wrong orders than now. If you cannot reach that, give me the best result you can and tell me what you could not do. I am attaching real customer messages in English and Pidgin. Test your draft replies on them and list the ones you are least sure about. Tell me what I should check myself before I use this with customers. Give me one set of draft replies with your test results, then stop.
 
-The prompt states the result, the floor, the raw material, the language, the check and the stop rule in turn [[c9]](#src-c9)[[c18]](#src-c18)[[c24]](#src-c24)[[c25]](#src-c25). Grace AI Lab's Lagos case is the reported benchmark for this kind of goal, and the article notes the figures are not independently verified [[c25]](#src-c25).
+The prompt states the result, the floor, the raw material, the language, the check and the stop rule in turn [[c9]](#src-c9)[[c18]](#src-c18)[[c24]](#src-c24)[[c25]](#src-c25). Grace AI Lab's Lagos case is a vendor-reported example of this kind of goal, and the figures are not independently verified [[c25]](#src-c25).
 
 ## Where ambitious asks go wrong
 
