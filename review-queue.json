@@ -169,5 +169,15 @@
     "fails": [],
     "warnings": [],
     "at": "2026-12-29T14:23:57.535Z"
+  },
+  {
+    "slug": "cbn-extends-payment-data-localisation-deadline-to-september-2027",
+    "qaPass": false,
+    "fails": [
+      "number not in fact sheet: 9",
+      "uncited bullet: - The figures cover regulatory timelines"
+    ],
+    "warnings": [],
+    "at": "2027-01-02T12:54:08.285Z"
   }
 ]

@@ -1,0 +1,51 @@
+{
+  "slug": "cbn-extends-payment-data-localisation-deadline-to-september-2027",
+  "title": "CBN extends payment data localisation deadline to September 2027",
+  "type": "ecosystem",
+  "topic": "innovation",
+  "region": "Nigeria",
+  "date": "2027-01-02T12:54:08.285Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The Central Bank of Nigeria extended the deadline for financial institutions and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1, 2027, to September 30, 2027.",
+      "value": 9,
+      "unit": "months",
+      "label": "deadline extension",
+      "sourceUrl": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "The Central Bank of Nigeria stated in a circular dated December 31, 2026, titled “Extension of Compliance Deadline on Localisation of Payment Transaction Data”, that the extension is conditional on institutions meeting requirements set out in CBN Circular No. PSS/DIR/PUB/CIR/001/005.",
+      "sourceUrl": "https://www.arise.tv/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "The extension applies strictly to Item 2 of the Central Bank of Nigeria Circular No. PSS/DIR/PUB/CIR/001/004 issued on June 15, 2026.",
+      "sourceUrl": "https://www.arise.tv/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "Michael Akuka, Director of the Corporate Communications and Investor Relations Department at the Central Bank of Nigeria, warned that the extension does not amount to a relaxation of regulatory expectations.",
+      "sourceUrl": "https://www.arise.tv/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "Compliance verification will commence on October 1, 2027, with sanctions imposed on institutions failing to meet requirements.",
+      "sourceUrl": "https://www.arise.tv/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "The Central Bank of Nigeria confirmed that the Ultimate Beneficial Ownership disclosure and market structure requirements, including the market structure deadline of December 31, 2026, remain in force.",
+      "sourceUrl": "https://www.arise.tv/cbn-extends-payment-data-localisation-deadline-to-september-30-2027/",
+      "basis": "verified"
+    }
+  ],
+  "ctas": []
+}
