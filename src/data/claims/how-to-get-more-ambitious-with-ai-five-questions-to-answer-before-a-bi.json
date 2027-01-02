@@ -1,0 +1,174 @@
+{
+  "slug": "how-to-get-more-ambitious-with-ai-five-questions-to-answer-before-a-bi",
+  "title": "How to get more ambitious with AI: five questions to answer before a bigger ask",
+  "type": "skills_guide",
+  "topic": "ai",
+  "region": "Nigeria",
+  "date": "2027-01-02T18:47:47.583Z",
+  "sponsored": false,
+  "claims": [
+    {
+      "id": "c1",
+      "text": "The World Bank's World Development Report 2026 says AI adoption among Nigerian formal firms with at least 5 employees rose from under 5% in 2022 to about 40% in 2025, and Kenya recorded a similar rise; the data come from the World Bank Enterprise Survey on AI Adoption (as reported by Nairametrics on 4 August 2026).",
+      "value": 40,
+      "unit": "percent",
+      "label": "Nigerian formal firms using AI in 2025",
+      "sourceUrl": "https://nairametrics.com/2026/08/04/world-bank-ai-adoption-among-nigerian-firms-jumps-to-40-matching-us-levels/",
+      "basis": "verified"
+    },
+    {
+      "id": "c2",
+      "text": "The World Bank says matching adoption rates does not mean matching depth or sophistication of AI use, and that 21% of Nigerian firms relying mainly on handwritten records have adopted AI in some form, mostly through mobile chatbot apps.",
+      "sourceUrl": "https://nairametrics.com/2026/08/04/world-bank-ai-adoption-among-nigerian-firms-jumps-to-40-matching-us-levels/",
+      "basis": "verified"
+    },
+    {
+      "id": "c3",
+      "text": "In the PwC Africa Workforce Hopes & Fears Survey 2025 (1,753 workers in Algeria, Kenya, Morocco, Nigeria and South Africa), 64% of African workers reported using AI at some point in the past year, and TechCabal notes this headline figure masks wide differences in how frequently and deeply it is used.",
+      "sourceUrl": "https://techcabal.com/?p=175213",
+      "basis": "verified"
+    },
+    {
+      "id": "c4",
+      "text": "PwC said on 18 May 2026 that organisations across Africa show strong intent to adopt AI but are falling behind global leaders in turning that ambition into measurable returns.",
+      "sourceUrl": "https://www.pwc.com/ng/en/press-room/pwc-ai-performance-findings.html",
+      "basis": "verified"
+    },
+    {
+      "id": "c5",
+      "text": "A September Gallup and Microsoft survey found that 68% of AI-aware Nigerians expect AI to help their country, but only 20% had used it and 8.5% used it daily, against 22.8% of Americans who use AI daily (sample size not given in the WeeTracker article).",
+      "sourceUrl": "https://weetracker.com/2026/12/17/africa-ai-adoption-data-costs-old-phones/",
+      "basis": "verified"
+    },
+    {
+      "id": "c6",
+      "text": "Opera's State of the Mobile Web Africa 2026 report, a survey of nearly 68,000 respondents, found that 67% of internet users surveyed in Nigeria, Kenya and South Africa use AI tools daily.",
+      "sourceUrl": "https://weetracker.com/2026/12/17/africa-ai-adoption-data-costs-old-phones/",
+      "basis": "verified"
+    },
+    {
+      "id": "c7",
+      "text": "In the same Opera report, 68% of Opera Mini users run out of mobile data before their bundle renews at least a few times a month and 45% say it happens daily, while power cuts are cited as a barrier by 39% of internet users in Nigeria, 36% in Kenya and 27% in South Africa.",
+      "sourceUrl": "https://weetracker.com/2026/12/17/africa-ai-adoption-data-costs-old-phones/",
+      "basis": "verified"
+    },
+    {
+      "id": "c8",
+      "text": "Students, assumed to be the most eager adopters, were the most sceptical group in the Opera report: only 42% use AI daily and 61% worry about convincing but incorrect answers.",
+      "sourceUrl": "https://weetracker.com/2026/12/17/africa-ai-adoption-data-costs-old-phones/",
+      "basis": "verified"
+    },
+    {
+      "id": "c9",
+      "text": "Locke and Latham's 2002 review of goal-setting research says specific, difficult goals consistently led to higher performance than urging people to do their best, with meta-analysis effect sizes ranging from .42 to .80.",
+      "sourceUrl": "https://home.ubalt.edu/tmitch/642/articles syllabus/locke pract goal setting 2002 am psy.pdf",
+      "basis": "verified"
+    },
+    {
+      "id": "c10",
+      "text": "The same 2002 review says performance levelled off or decreased only when the limits of ability were reached or when commitment to a highly difficult goal lapsed.",
+      "sourceUrl": "https://goal-lab.psych.umn.edu/orgpsych/2020/readings/5.%20Motivation/Locke%20&%20Latham%20(2002).pdf",
+      "basis": "verified"
+    },
+    {
+      "id": "c11",
+      "text": "MindStudio defines delusional prompting as giving a coding agent an oversized goal instead of a modest one, and says a vague goal such as \"make this faster\" is met by the first easy fix, such as a 10-20% gain, after which the agent stops.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c12",
+      "text": "MindStudio labels the rule of thumb that reaching about a third of the way to a 100x goal can beat fully hitting a 20% goal as community lore and not a measured result, and says it holds only if the target is tied to an invariant (a condition that must stay true, such as passing tests) that cannot quietly break and the result can be verified.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c13",
+      "text": "Results are mixed: in one widely shared anecdote an agent asked to make a CI pipeline 10x faster reached 8x, others said the approach did not help, some flagged token cost from many iterations, and MindStudio says the technique needs measurable success criteria while small, well-scoped tasks should just be asked for directly.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c14",
+      "text": "MindStudio recommends deliberately breaking a few lines before an aggressive task to confirm the test suite turns red, keeping some tests hidden from the agent so it cannot optimise for known checks, and using a council of different AI models as judges because one model tends to favor its own work.",
+      "sourceUrl": "https://www.mindstudio.ai/blog/delusional-prompting-ai-agents",
+      "basis": "verified"
+    },
+    {
+      "id": "c15",
+      "text": "FelixKruger's Delusional Prompting skill asks what a 100x or even 1,000x better outcome would look like, and its README says it is \"not a scientifically validated prompt optimization technique\".",
+      "sourceUrl": "https://github.com/FelixKruger/delusional-prompting",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c16",
+      "text": "Addy Osmani's \"divide by 30\" exercise takes an engineering estimate and divides it by 30, so 3 months becomes 3 days, then asks what would have to be true to finish in that time and sorts the answers into real constraints, legacy assumptions from when development was slow, and missing verification.",
+      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c17",
+      "text": "Osmani says most people stop at about 2x while believing they aim at 10x, so they never build the verification machinery that 10x needs.",
+      "sourceUrl": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c18",
+      "text": "An astrophysics PhD student, Koblischke, asked Claude to find Planet Nine and added that a new dwarf planet candidate would do as a fallback; the search produced a promising candidate in just under five hours (The Neuron; the account originates with Anthropic).",
+      "sourceUrl": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c19",
+      "text": "Claude wrote the search software, removed starlight, tested it on artificial objects inserted into real images from the NASA TESS telescope, and searched up to 25,000 possible paths per patch of sky.",
+      "sourceUrl": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c20",
+      "text": "A Subaru telescope image not used in the orbit computation showed the object where predicted, a team at MIT led by Te Han posted a 13 November preprint listing eleven unknown objects, and Koblischke matched one of them to his candidate on 16 November, which improved the combined orbit about fourfold.",
+      "sourceUrl": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c21",
+      "text": "The object is a dwarf planet candidate and not a confirmed discovery; its estimated diameter of 700-900 km depends on an assumed reflectivity, and the account comes from Anthropic.",
+      "sourceUrl": "https://letsdatascience.com/news/claude-finds-bright-dwarf-planet-candidate-in-public-telescope-a83105f3",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c22",
+      "text": "Felix Rieseberg, an engineering manager at Anthropic, wrote in October 2026 that models should not grade their own work and that an outside judge should review important results.",
+      "sourceUrl": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c23",
+      "text": "Mathematician Terence Tao argues that mathematics in the AI era should reward exposition, community building and new directions and not only the first solver, and that AI can help if used with more imagination than pointing an agent at open problems.",
+      "sourceUrl": "https://ai-tldr.dev/releases/terry-tao-math-2-0-oct06/",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c24",
+      "text": "Lelapa AI's AfroBench benchmark covers 64 African languages, 15 tasks and 22 datasets, and Lelapa reports that performance correlates strongly with the amount of digital text available for a language; the page is a vendor blog post and gives no per-language scores.",
+      "sourceUrl": "https://lelapa.ai/blog/how-well-do-llms-understand-your-home-language",
+      "basis": "company-stated"
+    },
+    {
+      "id": "c25",
+      "text": "Vanguard reported on 28 March 2026 that Lagos-based Grace AI Lab's systems support English, Pidgin, Yoruba, Hausa and Igbo in a WhatsApp-based environment, and that a Lagos restaurant using the system for order management reportedly recorded a 30% reduction in order errors while response times fell from 15-20 minutes to under 5 minutes; the article does not say who measured the figures.",
+      "sourceUrl": "https://www.vanguardngr.com/?p=2850068",
+      "basis": "company-stated"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "Read the goal-setting review",
+      "url": "https://home.ubalt.edu/tmitch/642/articles syllabus/locke pract goal setting 2002 am psy.pdf"
+    },
+    {
+      "label": "Read the Planet Nine story",
+      "url": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/"
+    }
+  ]
+}
